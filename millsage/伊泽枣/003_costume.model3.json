@@ -9,7 +9,7 @@
     "CenterY": 2.7981
   },
   "FileReferences": {
-    "Moc": "assets/models/eaf27610c05a7c89aaaa3c830bf69d0e.moc3",
+    "Moc": "assets/models/upstream_a81eae7cc0d3461cca7be94f.moc3",
     "Textures": [
       "assets/anchor/transparent.png",
       "assets/anchor/transparent.png"
@@ -232,6 +232,17 @@
         {
           "Name": "motion_018",
           "File": "assets/motions/a8b84c3022d8168aa1f86d612ec6177b.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "NextMtn": "Idle",
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_natsume ws_manual_action_finished_3#9"
+        },
+        {
+          "Name": "source_99b3664cbde61d6b",
+          "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -918,7 +929,7 @@
         },
         {
           "Name": "exp_036",
-          "Command": "clear_exp; set_exp assets/expressions/355779f6fe536c8bec3128b6ed8e7ce4.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_32ea4568601a1f7f3daa689d.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -936,6 +947,13 @@
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
+        },
+        {
+          "Name": "source_5f4ceeed0bff3534",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_5a8a835afb93aac011dae607.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
         }
       ],
       "Start": [
@@ -945,7 +963,7 @@
           "Priority": 9,
           "Interruptable": false,
           "Command": "stop_all_sounds; parameters unlock; parts unlock; animations unlock; clear_exp",
-          "PostCommand": "replace_tex 0 assets/textures/69154443a9aaa16dd84143702c939427.png; replace_tex 1 assets/textures/8a1fb87db00705c92abaa32d90f539d1.png; start_mtn ui_heart_boot#6",
+          "PostCommand": "replace_tex 0 assets/textures/upstream_473fa8d07bd4aec983914ac8.png; replace_tex 1 assets/textures/8a1fb87db00705c92abaa32d90f539d1.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/9a3e41a7a6d1a41c521100a56735984f.motion3.json",
           "FileLoop": true,
           "NextMtn": "Idle",
@@ -1922,6 +1940,18 @@
         {
           "Name": "action_56",
           "File": "assets/motions/3a3bccea537890d8427a5151700d3e3f.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "FileLoop": false,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_natsume ws_action_finished_3#9; start_mtn ws_action_gap#8",
+          "WrapMode": 0
+        },
+        {
+          "Name": "action_source_57",
+          "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -3192,7 +3222,7 @@
       },
       {
         "Name": "exp_kime03.exp3",
-        "File": "assets/expressions/355779f6fe536c8bec3128b6ed8e7ce4.exp3.json"
+        "File": "assets/expressions/upstream_32ea4568601a1f7f3daa689d.exp3.json"
       },
       {
         "Name": "exp_pale02.exp3",
@@ -3201,6 +3231,10 @@
       {
         "Name": "exp_shadow01.exp3",
         "File": "assets/expressions/3e8c79831081c4dc491050b619300115.exp3.json"
+      },
+      {
+        "Name": "exp_smile04",
+        "File": "assets/expressions/upstream_5a8a835afb93aac011dae607.exp3.json"
       }
     ]
   },

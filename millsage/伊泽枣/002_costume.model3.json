@@ -936,6 +936,13 @@
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
+        },
+        {
+          "Name": "source_5f4ceeed0bff3534",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_5a8a835afb93aac011dae607.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
         }
       ],
       "Start": [
@@ -3201,6 +3208,10 @@
       {
         "Name": "exp_shadow01.exp3",
         "File": "assets/expressions/3e8c79831081c4dc491050b619300115.exp3.json"
+      },
+      {
+        "Name": "exp_smile04",
+        "File": "assets/expressions/upstream_5a8a835afb93aac011dae607.exp3.json"
       }
     ]
   },

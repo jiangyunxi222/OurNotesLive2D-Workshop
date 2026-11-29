@@ -9,7 +9,7 @@
     "CenterY": 2.7522
   },
   "FileReferences": {
-    "Moc": "assets/models/upstream_d9e25b5a8c6aa31b3d74f3c0.moc3",
+    "Moc": "assets/models/upstream_c6f000bd6992fc8cf0814e47.moc3",
     "Textures": [
       "assets/anchor/transparent.png",
       "assets/anchor/transparent.png",
@@ -976,6 +976,27 @@
         {
           "Name": "exp_044",
           "Command": "clear_exp; set_exp assets/expressions/4beda5e26c6fe6e2cf0e403d9bbb9435.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_a157fb0d17bf9a0d",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_442492ff54670ca99c35625b.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_098d6543e659a005",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_5bb5683dfb1375d05677c09f.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_bd000119b173da23",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_7803928851ba4d9cb3c72bbd.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -3268,6 +3289,18 @@
       {
         "Name": "exp_smile08.exp3",
         "File": "assets/expressions/4beda5e26c6fe6e2cf0e403d9bbb9435.exp3.json"
+      },
+      {
+        "Name": "exp_question02",
+        "File": "assets/expressions/upstream_442492ff54670ca99c35625b.exp3.json"
+      },
+      {
+        "Name": "exp_smile09",
+        "File": "assets/expressions/upstream_5bb5683dfb1375d05677c09f.exp3.json"
+      },
+      {
+        "Name": "exp_smile10",
+        "File": "assets/expressions/upstream_7803928851ba4d9cb3c72bbd.exp3.json"
       }
     ]
   },

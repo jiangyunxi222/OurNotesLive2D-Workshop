@@ -110,7 +110,7 @@
         },
         {
           "Name": "motion_007",
-          "File": "assets/motions/8c90790f893460779821db5e6004a75e.motion3.json",
+          "File": "assets/motions/upstream_2e7ada98e28c35a2cf4aa9e6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -165,7 +165,7 @@
         },
         {
           "Name": "motion_012",
-          "File": "assets/motions/86a41e0ccea3bee14b13a349bd5a79e0.motion3.json",
+          "File": "assets/motions/upstream_8cbf1d1a17090cf9fb7dce46.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -209,7 +209,7 @@
         },
         {
           "Name": "motion_016",
-          "File": "assets/motions/f8eee5e4f422a9756a33f3c3e5670eb9.motion3.json",
+          "File": "assets/motions/upstream_dd9d4539c745c850b532ed5e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -220,7 +220,7 @@
         },
         {
           "Name": "motion_017",
-          "File": "assets/motions/e01335ab8f2d3b5afe88229783b02a60.motion3.json",
+          "File": "assets/motions/upstream_8954a0fd757f245b2feab752.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -232,6 +232,17 @@
         {
           "Name": "motion_018",
           "File": "assets/motions/b4856b319c07691d9b4989d60fbb040b.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "NextMtn": "Idle",
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_natsume ws_manual_action_finished_5#9"
+        },
+        {
+          "Name": "source_03bfdd1c2bec5609",
+          "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -321,7 +332,7 @@
         },
         {
           "Name": "motion_007",
-          "File": "assets/motions/0eb40c1f26723fba63d31ab7b59d7314.motion3.json",
+          "File": "assets/motions/upstream_07362bbcffa577c57886aeef.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -376,7 +387,7 @@
         },
         {
           "Name": "motion_012",
-          "File": "assets/motions/df9195efa3a2dd3e683dabeaff96a0c9.motion3.json",
+          "File": "assets/motions/upstream_0214363394b4e8a962e06cb4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -387,7 +398,7 @@
         },
         {
           "Name": "motion_013",
-          "File": "assets/motions/7ed271bd6400a321115f064d89f76059.motion3.json",
+          "File": "assets/motions/upstream_9eb12263894604eb825adf47.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -587,7 +598,7 @@
         },
         {
           "Name": "motion_012",
-          "File": "assets/motions/e17f4100665b3132168a6392ffa05887.motion3.json",
+          "File": "assets/motions/upstream_be388af87b689a4734e822f4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -631,7 +642,7 @@
         },
         {
           "Name": "motion_016",
-          "File": "assets/motions/0af00c9e72751c5daa0292c0dfcd4ac4.motion3.json",
+          "File": "assets/motions/upstream_5c1c201033a6a1f6b2601365.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -918,7 +929,7 @@
         },
         {
           "Name": "exp_036",
-          "Command": "clear_exp; set_exp assets/expressions/355779f6fe536c8bec3128b6ed8e7ce4.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_32ea4568601a1f7f3daa689d.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -933,6 +944,13 @@
         {
           "Name": "exp_038",
           "Command": "clear_exp; set_exp assets/expressions/3e8c79831081c4dc491050b619300115.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_5f4ceeed0bff3534",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_5a8a835afb93aac011dae607.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -1333,7 +1351,7 @@
         },
         {
           "Name": "action_7",
-          "File": "assets/motions/8c90790f893460779821db5e6004a75e.motion3.json",
+          "File": "assets/motions/upstream_2e7ada98e28c35a2cf4aa9e6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1393,7 +1411,7 @@
         },
         {
           "Name": "action_12",
-          "File": "assets/motions/86a41e0ccea3bee14b13a349bd5a79e0.motion3.json",
+          "File": "assets/motions/upstream_8cbf1d1a17090cf9fb7dce46.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1441,7 +1459,7 @@
         },
         {
           "Name": "action_16",
-          "File": "assets/motions/f8eee5e4f422a9756a33f3c3e5670eb9.motion3.json",
+          "File": "assets/motions/upstream_dd9d4539c745c850b532ed5e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1453,7 +1471,7 @@
         },
         {
           "Name": "action_17",
-          "File": "assets/motions/e01335ab8f2d3b5afe88229783b02a60.motion3.json",
+          "File": "assets/motions/upstream_8954a0fd757f245b2feab752.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1561,7 +1579,7 @@
         },
         {
           "Name": "action_26",
-          "File": "assets/motions/0eb40c1f26723fba63d31ab7b59d7314.motion3.json",
+          "File": "assets/motions/upstream_07362bbcffa577c57886aeef.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1621,7 +1639,7 @@
         },
         {
           "Name": "action_31",
-          "File": "assets/motions/df9195efa3a2dd3e683dabeaff96a0c9.motion3.json",
+          "File": "assets/motions/upstream_0214363394b4e8a962e06cb4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1633,7 +1651,7 @@
         },
         {
           "Name": "action_32",
-          "File": "assets/motions/7ed271bd6400a321115f064d89f76059.motion3.json",
+          "File": "assets/motions/upstream_9eb12263894604eb825adf47.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1849,7 +1867,7 @@
         },
         {
           "Name": "action_50",
-          "File": "assets/motions/e17f4100665b3132168a6392ffa05887.motion3.json",
+          "File": "assets/motions/upstream_be388af87b689a4734e822f4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1897,7 +1915,7 @@
         },
         {
           "Name": "action_54",
-          "File": "assets/motions/0af00c9e72751c5daa0292c0dfcd4ac4.motion3.json",
+          "File": "assets/motions/upstream_5c1c201033a6a1f6b2601365.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1922,6 +1940,18 @@
         {
           "Name": "action_56",
           "File": "assets/motions/7fdfb06738b865e2f882c31bdfe989e9.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "FileLoop": false,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_natsume ws_action_finished_5#9; start_mtn ws_action_gap#8",
+          "WrapMode": 0
+        },
+        {
+          "Name": "action_source_57",
+          "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -3192,7 +3222,7 @@
       },
       {
         "Name": "exp_kime03.exp3",
-        "File": "assets/expressions/355779f6fe536c8bec3128b6ed8e7ce4.exp3.json"
+        "File": "assets/expressions/upstream_32ea4568601a1f7f3daa689d.exp3.json"
       },
       {
         "Name": "exp_pale02.exp3",
@@ -3201,6 +3231,10 @@
       {
         "Name": "exp_shadow01.exp3",
         "File": "assets/expressions/3e8c79831081c4dc491050b619300115.exp3.json"
+      },
+      {
+        "Name": "exp_smile04",
+        "File": "assets/expressions/upstream_5a8a835afb93aac011dae607.exp3.json"
       }
     ]
   },

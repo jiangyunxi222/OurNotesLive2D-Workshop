@@ -9,7 +9,7 @@
     "CenterY": 2.7477
   },
   "FileReferences": {
-    "Moc": "assets/models/200e160d0194568a3f9402aac5cab574.moc3",
+    "Moc": "assets/models/upstream_d6e5632d4899a79c6a740ab2.moc3",
     "Textures": [
       "assets/anchor/transparent.png",
       "assets/anchor/transparent.png"
@@ -44,7 +44,7 @@
         },
         {
           "Name": "motion_001",
-          "File": "assets/motions/5cbc8594735d703efd4b18f2d166c12a.motion3.json",
+          "File": "assets/motions/upstream_4933d5f1dea0ff37e16260db.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -110,7 +110,7 @@
         },
         {
           "Name": "motion_007",
-          "File": "assets/motions/3343c966cc24d1593d22e78e3c993b30.motion3.json",
+          "File": "assets/motions/upstream_35673a6fa4ab78a6ff4f3681.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -239,6 +239,17 @@
           "FadeOut": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_mahoro ws_manual_action_finished_5#9"
+        },
+        {
+          "Name": "source_7bdb934ccabbfc31",
+          "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "NextMtn": "Idle",
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_mahoro ws_manual_action_finished_5#9"
         }
       ],
       "ui_motion_left": [
@@ -255,7 +266,7 @@
         },
         {
           "Name": "motion_001",
-          "File": "assets/motions/f7d3f9061538d7d03c384fc10bf8dac9.motion3.json",
+          "File": "assets/motions/upstream_5911f069a9f56709452d51c3.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -321,7 +332,7 @@
         },
         {
           "Name": "motion_007",
-          "File": "assets/motions/d2fa4f4d2777c786c1d07a5022e2ea14.motion3.json",
+          "File": "assets/motions/upstream_7172e30b522b4af5350dd178.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -466,7 +477,7 @@
         },
         {
           "Name": "motion_001",
-          "File": "assets/motions/f550737199d36e60ec84cb45380c6d65.motion3.json",
+          "File": "assets/motions/upstream_c6ad64727ad7b73697bfe5ec.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -532,7 +543,7 @@
         },
         {
           "Name": "motion_007",
-          "File": "assets/motions/de7e3ae7437992a97b838bf2f3e07bbf.motion3.json",
+          "File": "assets/motions/upstream_8ddf7f79c3eaab052d592254.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -890,14 +901,14 @@
         },
         {
           "Name": "exp_032",
-          "Command": "clear_exp; set_exp assets/expressions/738b6b826d392f48a0a3d5e2aa97a45f.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_69bd88a4a4aad01359252553.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_033",
-          "Command": "clear_exp; set_exp assets/expressions/ed6602f5695d08ca0188aa1099d21ed0.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_1b8d71935b012ae3ca23c5f0.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -967,14 +978,35 @@
         },
         {
           "Name": "exp_043",
-          "Command": "clear_exp; set_exp assets/expressions/c100b7bf2172b2a2d4369c138c0e165a.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_bd8a9832b2b132e41e29caa1.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_044",
-          "Command": "clear_exp; set_exp assets/expressions/4beda5e26c6fe6e2cf0e403d9bbb9435.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_9c4ce45b0326038aa0fcf0f5.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_a157fb0d17bf9a0d",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_442492ff54670ca99c35625b.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_098d6543e659a005",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_5bb5683dfb1375d05677c09f.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_bd000119b173da23",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_7803928851ba4d9cb3c72bbd.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -1303,7 +1335,7 @@
         },
         {
           "Name": "action_1",
-          "File": "assets/motions/5cbc8594735d703efd4b18f2d166c12a.motion3.json",
+          "File": "assets/motions/upstream_4933d5f1dea0ff37e16260db.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1375,7 +1407,7 @@
         },
         {
           "Name": "action_7",
-          "File": "assets/motions/3343c966cc24d1593d22e78e3c993b30.motion3.json",
+          "File": "assets/motions/upstream_35673a6fa4ab78a6ff4f3681.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1531,7 +1563,7 @@
         },
         {
           "Name": "action_20",
-          "File": "assets/motions/f7d3f9061538d7d03c384fc10bf8dac9.motion3.json",
+          "File": "assets/motions/upstream_5911f069a9f56709452d51c3.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1603,7 +1635,7 @@
         },
         {
           "Name": "action_26",
-          "File": "assets/motions/d2fa4f4d2777c786c1d07a5022e2ea14.motion3.json",
+          "File": "assets/motions/upstream_7172e30b522b4af5350dd178.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1759,7 +1791,7 @@
         },
         {
           "Name": "action_39",
-          "File": "assets/motions/f550737199d36e60ec84cb45380c6d65.motion3.json",
+          "File": "assets/motions/upstream_c6ad64727ad7b73697bfe5ec.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1831,7 +1863,7 @@
         },
         {
           "Name": "action_45",
-          "File": "assets/motions/de7e3ae7437992a97b838bf2f3e07bbf.motion3.json",
+          "File": "assets/motions/upstream_8ddf7f79c3eaab052d592254.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -1964,6 +1996,18 @@
         {
           "Name": "action_56",
           "File": "assets/motions/33faed9fdc8c625f6e81d202c6a356d9.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "FileLoop": false,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_mahoro ws_action_finished_5#9; start_mtn ws_action_gap#8",
+          "WrapMode": 0
+        },
+        {
+          "Name": "action_source_57",
+          "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -3218,11 +3262,11 @@
       },
       {
         "Name": "exp_smile03",
-        "File": "assets/expressions/738b6b826d392f48a0a3d5e2aa97a45f.exp3.json"
+        "File": "assets/expressions/upstream_69bd88a4a4aad01359252553.exp3.json"
       },
       {
         "Name": "exp_smile04",
-        "File": "assets/expressions/ed6602f5695d08ca0188aa1099d21ed0.exp3.json"
+        "File": "assets/expressions/upstream_1b8d71935b012ae3ca23c5f0.exp3.json"
       },
       {
         "Name": "exp_smile05",
@@ -3262,11 +3306,23 @@
       },
       {
         "Name": "exp_smile07.exp3",
-        "File": "assets/expressions/c100b7bf2172b2a2d4369c138c0e165a.exp3.json"
+        "File": "assets/expressions/upstream_bd8a9832b2b132e41e29caa1.exp3.json"
       },
       {
         "Name": "exp_smile08.exp3",
-        "File": "assets/expressions/4beda5e26c6fe6e2cf0e403d9bbb9435.exp3.json"
+        "File": "assets/expressions/upstream_9c4ce45b0326038aa0fcf0f5.exp3.json"
+      },
+      {
+        "Name": "exp_question02",
+        "File": "assets/expressions/upstream_442492ff54670ca99c35625b.exp3.json"
+      },
+      {
+        "Name": "exp_smile09",
+        "File": "assets/expressions/upstream_5bb5683dfb1375d05677c09f.exp3.json"
+      },
+      {
+        "Name": "exp_smile10",
+        "File": "assets/expressions/upstream_7803928851ba4d9cb3c72bbd.exp3.json"
       }
     ]
   },

@@ -9,16 +9,16 @@
   "entry": "00_integrated.model3.json",
   "costumes": 8,
   "models": 9,
-  "assets": 651,
+  "assets": 745,
   "archive_members": 678,
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "67e2f41983510a2ec9cd1723652f0666d3854846af6ce68b84ee24a78e441940",
+    "001_costume.model3.json": "ce709ef20e7af8e00cff317524320885ad873450fc129eb1a5313867eae65009",
     "002_costume.model3.json": "ecf21bc09fe4787ab162e2e2e2182040f19a82a92e81d5486d445d93b3eb8ec9",
-    "003_costume.model3.json": "3fbbddb9375afec193fb75e79d631e77c1e77d685df1bc581c6b1ab8f16a731b",
-    "004_costume.model3.json": "99fd2e669cf522941724668ac77b72df2a16e96378082d8830fc3cae07dfcc95",
-    "005_costume.model3.json": "610cfbce3ec0c314f7f8e76147717e19f5cc4cb61d15e9426a928e7942dbfe73",
+    "003_costume.model3.json": "83ab118fe08d0e04f09e8825b7613079b4a0b2bf836a2717cb31a1001eaaf493",
+    "004_costume.model3.json": "9baaaaacb87c883e8377e916ef940c4cbe0ddd866cd93ef619296283e11fbbf2",
+    "005_costume.model3.json": "001b927b97c0407a93d686cead15ed6b076001c332ba18bb7ace1ace95468618",
     "006_costume.model3.json": "9156b8f1bc40c1560f1a2f86a29c43f79e391d626612bdfe6c83e5dff5f07151",
     "007_costume.model3.json": "7ac0920dd8d9c6268218886b1165c85537f59b131f734c8be9b17988032cc2e3",
     "008_costume.model3.json": "9470c4b261fb786dd8fe4edba7ee147cd5b6bcca7b3a9e61e7d8b390b50e1e89",
@@ -626,7 +626,7 @@
     "assets/textures/upstream_8ce3c2484c9a07df45dc06b2.png": "8ce3c2484c9a07df45dc06b2636af3dd7fc96d11f27fbdc18a9f3792df7a35cd",
     "assets/textures/upstream_2f8cf7101b6dad0e6d8de3b9.png": "2f8cf7101b6dad0e6d8de3b9ec145341f83abb66584fde0973460be1cd99d11d",
     "assets/textures/upstream_cf316e3f8efee32eda086387.png": "cf316e3f8efee32eda086387d8a306b5885a5c40ae66bdb49a0d6c2b2030fb0d",
-    "source-lock.json": "1e0a2d10b957f5a22773432be76bc50ee1286fe10b9f9d531b61b81adc987f1f",
+    "source-lock.json": "e91c235310111ec5aeddaf8f5cf07723d4ddbe8a56d189766e8a7cba2b2fbbb2",
     "assets/voices/voice-sources.json": "e38dfd25cc32e8ad90756b83035b52fdffc2fb861d132da889b6042aeeeafcd3",
     "assets/menu/001.moc": "bd65391aedc49ff89f66b6173141a8d08c3ee214a40cec9f736993becea6f04a",
     "assets/menu/002.moc": "624a75ee96b3cbcdea6cce872ad2febc742fb77c695f84d8d0783977fba159ff",
@@ -691,7 +691,101 @@
     "assets/voices/curated_adv_voice_millsage_004_1_12_147.wav": "01ac1a569d9ca5f1c7fa85a43f849a55fdd6481e107733164847f4da414a6727",
     "assets/voices/curated_adv_voice_millsage_004_1_11_045.wav": "a1d5ecf772aa4c761d8f80d7f3e570bc9d4dba6ef4a99ec5b1a3af6a4a6a1571",
     "assets/voices/curated_adv_voice_millsage_004_1_03_091.wav": "b74c8bdc12cc1db9988004d0ce983050cdf53929120d532eeed19af097876911",
-    "assets/voices/curated_adv_voice_millsage_004_1_06_079.wav": "7e5a5021494b34a37c1a9f0e6e2d5b018795659c2f4864e13434d241b6057241"
+    "assets/voices/curated_adv_voice_millsage_004_1_06_079.wav": "7e5a5021494b34a37c1a9f0e6e2d5b018795659c2f4864e13434d241b6057241",
+    "assets/motions/upstream_f66a576022aa6458425a43e4.motion3.json": "f66a576022aa6458425a43e4b56bc4662dbeeb04d20aa97767649a19358b996a",
+    "assets/motions/upstream_40e43b64749e463f5e997764.motion3.json": "40e43b64749e463f5e99776425c405749720502e9a06e6684491364a987a5c1e",
+    "assets/motions/upstream_638bcb4c5de8846cb914cae5.motion3.json": "638bcb4c5de8846cb914cae5881e26d6c763216a1504bb42610bd876cd688d4d",
+    "assets/motions/upstream_1ebf232e25c7acb4d46ffdfb.motion3.json": "1ebf232e25c7acb4d46ffdfb3dee31f421e378e0452db421e1577711efb8a923",
+    "assets/motions/upstream_59acb5c9d390e72b17c135db.motion3.json": "59acb5c9d390e72b17c135dbed8980d0b1dd20ce557f09116055688786394205",
+    "assets/motions/upstream_70e6cdbaa7c143084abd86e9.motion3.json": "70e6cdbaa7c143084abd86e963b0154a849a12270d6d4cb402b6045f6aa691b7",
+    "assets/motions/upstream_9792e0ed60243eef3ec8b7f5.motion3.json": "9792e0ed60243eef3ec8b7f5c1245caf0d7bbd7522ef0ebd2c56a6fcc40e421c",
+    "assets/motions/upstream_ad056b04473933065664bf92.motion3.json": "ad056b04473933065664bf922eb727a33e156c33ce4fb2e44bbbf495f9c23f13",
+    "assets/motions/upstream_6e307911b2c86d36ac9460ab.motion3.json": "6e307911b2c86d36ac9460ab24115b1acfcdc1cf3d95c32b1a38ea487a285656",
+    "assets/motions/upstream_ffce583537953d3fa106f4d7.motion3.json": "ffce583537953d3fa106f4d7fc20b94fe7ee6ee712ed643933c89057055de1af",
+    "assets/motions/upstream_7ede4b28cfae092c15e6c20f.motion3.json": "7ede4b28cfae092c15e6c20f3d8bdb5f1408c0bfbcc6624a28e810e6cdbe8fdd",
+    "assets/motions/upstream_de4248c31a0edcc70b3608e8.motion3.json": "de4248c31a0edcc70b3608e8f559b14dc96748ab8fed9934937e30e027a4100b",
+    "assets/motions/upstream_de17b7e9fd7b993d60acd42d.motion3.json": "de17b7e9fd7b993d60acd42da5d7127b906f947f0a1a3e39bb9b89a6cef687be",
+    "assets/motions/upstream_cc6c59c4b2378269204b5b55.motion3.json": "cc6c59c4b2378269204b5b55dfd97da094a03a1a89f6c016d45e034d4cae98c5",
+    "assets/motions/upstream_9ce73ed76aa8054c076c341b.motion3.json": "9ce73ed76aa8054c076c341bf579f4f5c795720e61cf2b69e36b176d6329b2d3",
+    "assets/motions/upstream_b0e0337b32fbadf92d832da0.motion3.json": "b0e0337b32fbadf92d832da0b949c8bc47562939c87ef4f5d0b65173560fc689",
+    "assets/motions/upstream_5d48a2a5abe5b036b4a90308.motion3.json": "5d48a2a5abe5b036b4a90308a5afa62b4929a65ce6b87d42d3f7523a0e6212b4",
+    "assets/motions/upstream_28acef230a457191c42c5aa4.motion3.json": "28acef230a457191c42c5aa43c53a3e368d532cfff79fcfefe55f530c8ef679c",
+    "assets/motions/upstream_5dc78c75c745a42646557768.motion3.json": "5dc78c75c745a42646557768429b107acb9509c5262651c6c0b6135676d3d23d",
+    "assets/motions/upstream_d747dfc26f934848ddcf50eb.motion3.json": "d747dfc26f934848ddcf50eb9a3d2d0adafa94e31b095de3671b03d2a727247b",
+    "assets/motions/upstream_c3556744e8b280c527ca90c7.motion3.json": "c3556744e8b280c527ca90c7c45b304a714bf9e1da0b0dfa02cf76fcbe1b00df",
+    "assets/expressions/upstream_7cee5286e2b270319d76676f.exp3.json": "7cee5286e2b270319d76676fa65d1dc741a871d0ad136e8ea8cd33767efaca94",
+    "assets/expressions/upstream_36a9496f8a9f2ae7d5496605.exp3.json": "36a9496f8a9f2ae7d54966053c224f4b8df5667d5514363844225132e6f4c316",
+    "assets/motions/upstream_277069f1f3cbd42cc64fcebf.motion3.json": "277069f1f3cbd42cc64fcebfe3e4c440743bb9687894675d93452ef5be7c9ed6",
+    "assets/motions/upstream_3ac350d459381c0f166f3414.motion3.json": "3ac350d459381c0f166f3414238b118f8a1f061559921d38944ea6c0d32510d3",
+    "assets/motions/upstream_824f3b3a9fc17db342a08732.motion3.json": "824f3b3a9fc17db342a08732932daa7fe0c37c69fea0a5ac273adf7e6a3530c6",
+    "assets/motions/upstream_58707195622a463507680f21.motion3.json": "58707195622a463507680f21238143f8f7e04266162f2ecc36e214b57e61ad0f",
+    "assets/motions/upstream_2eee27bee812d9b5b72e5566.motion3.json": "2eee27bee812d9b5b72e556618402d63d3467164ee118c3d1acd426fff678734",
+    "assets/motions/upstream_c93b19f84702ffb9cc01f4ee.motion3.json": "c93b19f84702ffb9cc01f4ee245ae5ebc74089ba5c92e5b1bd5d2665f413c3b3",
+    "assets/motions/upstream_1e41e17c17681bbfb2a08847.motion3.json": "1e41e17c17681bbfb2a08847d01b7eaa1db4d7273448e8bae3bd3be70959a96c",
+    "assets/motions/upstream_a15cc9105d5d208b15de8157.motion3.json": "a15cc9105d5d208b15de81579a2ddfa1a556695ac0738bffe17d565aaa36ef85",
+    "assets/motions/upstream_9c2f45f0ecf41663c1ece156.motion3.json": "9c2f45f0ecf41663c1ece156a27e78ce6027cc363af948cdb36348cd8b40a136",
+    "assets/motions/upstream_25395d2546d5188310afd0fc.motion3.json": "25395d2546d5188310afd0fc116da1f974b7d78aa7bbd1cb5d06481da21eb7bf",
+    "assets/motions/upstream_ca186af36b3557b560cf8d06.motion3.json": "ca186af36b3557b560cf8d06fd16750297999f7bf417105db3dd32f2ce768b0d",
+    "assets/motions/upstream_5ffbf27de858911181e2ceb7.motion3.json": "5ffbf27de858911181e2ceb71196abdece041f6ecbeebef96bb78cc0027a1cb8",
+    "assets/motions/upstream_0846e0f351596f5ac4fe90f8.motion3.json": "0846e0f351596f5ac4fe90f81edfe6ea19de94541bd7179cc5613865739e6dc3",
+    "assets/motions/upstream_98e31d21c0edb0f53aecc2ab.motion3.json": "98e31d21c0edb0f53aecc2abe3a4195480ba910ff7e3203bd682af639977dc12",
+    "assets/motions/upstream_09fe5b3e21ff3d1582b5aef8.motion3.json": "09fe5b3e21ff3d1582b5aef8163c31e73ee4144ea289001f60239e90593ab76a",
+    "assets/motions/upstream_097954986a55f9d2943a6e83.motion3.json": "097954986a55f9d2943a6e83ab61b402b75e6d003826674d2bde89f516deba7e",
+    "assets/motions/upstream_fc11de6103f45cc6391fa0e5.motion3.json": "fc11de6103f45cc6391fa0e549bc36b336b2e115db9dff7ca07aa81133417840",
+    "assets/motions/upstream_7a169154b24c7b217cc05fca.motion3.json": "7a169154b24c7b217cc05fca58d9d7111f52d98f3a94aad7bc72596d44e03a9e",
+    "assets/motions/upstream_a5ce4217aa003ede51db06e9.motion3.json": "a5ce4217aa003ede51db06e99ceee5dc8451ad48cb9072312e5e9dcbd3dea57c",
+    "assets/motions/upstream_ff545eb75efa5892e30acab1.motion3.json": "ff545eb75efa5892e30acab1b66f7470a1d83ac13423ee8219ac4475f9b8e87d",
+    "assets/motions/upstream_f8f9b976f2fa31c7d9ee6d8a.motion3.json": "f8f9b976f2fa31c7d9ee6d8a3987bbb7604f90813ea71421645e2cc0c5fd2221",
+    "assets/models/upstream_fa6fc8adddb127787766daab.moc3": "fa6fc8adddb127787766daabe85d873583a66b8598e4cb1c3a8f7f19400315af",
+    "assets/motions/upstream_0f29ec3816ad114840ac7a1e.motion3.json": "0f29ec3816ad114840ac7a1eeaff73476279bc2a0bd869eaf1f2d1a3941d96f0",
+    "assets/motions/upstream_f64fb1a28f0307efded37034.motion3.json": "f64fb1a28f0307efded37034adc11f6bc243d4c9fefe3a3fc9e9642d2a0aa6cd",
+    "assets/motions/upstream_ab136043cf94993a6b5643e8.motion3.json": "ab136043cf94993a6b5643e8acafcdf63c9cc7a5ca42a5bc76b4c9999aa3feff",
+    "assets/motions/upstream_ab539421e43a880b747071c3.motion3.json": "ab539421e43a880b747071c38bc0f8ccd2f6cf8fb844e2cf560bfa2497efc120",
+    "assets/motions/upstream_df89f1cc93b8ed187a386cb5.motion3.json": "df89f1cc93b8ed187a386cb57e3a644e5a3c1135f072358b0e8998d0294deb10",
+    "assets/motions/upstream_5cd2f183bc2e6115714356ec.motion3.json": "5cd2f183bc2e6115714356ec8d087f656203387f8e956f58b8c2dbce50760933",
+    "assets/motions/upstream_01e505885268c5a5a93ee53e.motion3.json": "01e505885268c5a5a93ee53e6cfd32d524b451c48884ad434743fe0ab45177f1",
+    "assets/motions/upstream_126678a66bd37ffe7a5d4155.motion3.json": "126678a66bd37ffe7a5d4155d569ca990753231b23492652495378475e8a44f3",
+    "assets/motions/upstream_acd16c5a52cb8d4b5e8433ca.motion3.json": "acd16c5a52cb8d4b5e8433ca78962fb965d375b2bf366b95558733af10587ad0",
+    "assets/motions/upstream_2129bbe7f69895a60205101d.motion3.json": "2129bbe7f69895a60205101d306dcef7f160ed10e39964b292219fa4acd8e6c0",
+    "assets/motions/upstream_6f8620946593cca3d70bdd08.motion3.json": "6f8620946593cca3d70bdd0833265c04db16e3f8d47e9f7e58b8e21f8e97f352",
+    "assets/motions/upstream_6882b6dd644a64c6bf6ad981.motion3.json": "6882b6dd644a64c6bf6ad9812c53cfc0078d8b4085b0c5b505cebbb2fe2d2ce4",
+    "assets/motions/upstream_58f9c70c54dc83fb497203a2.motion3.json": "58f9c70c54dc83fb497203a2cb704793227c8acf7d7e07a7845ea9ce36905edf",
+    "assets/motions/upstream_7331a46c379b53edf5e73450.motion3.json": "7331a46c379b53edf5e734503f237a6817471fa5b2b1bae1d1b73957a8a5980d",
+    "assets/motions/upstream_b1a8b06ede95ebc656e7163a.motion3.json": "b1a8b06ede95ebc656e7163a26629d950747a4dc05d4c8bc1d467dac7b841fcf",
+    "assets/motions/upstream_f66c40ad9d510c6578a8ce28.motion3.json": "f66c40ad9d510c6578a8ce285f23a83a058deb772f646c94650f6dfcdc038bc6",
+    "assets/motions/upstream_0524204ed71723d840b320a7.motion3.json": "0524204ed71723d840b320a79be1ba2543c4d752ea2c822202466d511ced2ae1",
+    "assets/motions/upstream_a183f9f3775c69ceb8a29700.motion3.json": "a183f9f3775c69ceb8a297006e03945e7322a70b4f18abf4ec04611c890cd1f3",
+    "assets/motions/upstream_f208c95bd66461f8351447d9.motion3.json": "f208c95bd66461f8351447d91ff81a1f7722bd7a3c2d2af1c35f7ca8e00c108f",
+    "assets/motions/upstream_3d70b32068a40f8fa8b7f1a5.motion3.json": "3d70b32068a40f8fa8b7f1a5500d8c0e7f73611e32c0b4b7911a2d7a06cbebe1",
+    "assets/motions/upstream_37fb0cfc4ce26ce05ef04c7d.motion3.json": "37fb0cfc4ce26ce05ef04c7dd00e2093155f3392be224e3454db405c02527eaf",
+    "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json": "61fb6b26a92527884e1b8a2fab1047f08ad0aab24bc9fe90c9f406c9c35a6354",
+    "assets/expressions/upstream_c2ca86410f4eb58eb2b0c5cd.exp3.json": "c2ca86410f4eb58eb2b0c5cd76d6ce31ef0cdcf11c91484f3fa1536201a60407",
+    "assets/expressions/upstream_7ad22db81e1e7198fbff3abe.exp3.json": "7ad22db81e1e7198fbff3abedd11e7498ceb3bd2b99895356c6a55963288fc9f",
+    "assets/expressions/upstream_aea0f3bcae62519f999a333e.exp3.json": "aea0f3bcae62519f999a333e7d659970410c62cbbf678131670a22b70ac815df",
+    "assets/expressions/upstream_80b8fa848967a759112b5c77.exp3.json": "80b8fa848967a759112b5c7799ec23f289cc24870fb8fc6f94ad82558446074c",
+    "assets/expressions/upstream_4c36a92ad4252f35e2001251.exp3.json": "4c36a92ad4252f35e2001251efa2d4204f99f608027b370049f5fe1feaa6b8e0",
+    "assets/expressions/upstream_2c3f2f1099262d8d27d99165.exp3.json": "2c3f2f1099262d8d27d991654e44cc698e0d00a1578a29ac8d6b2e8382275b08",
+    "assets/motions/upstream_7922d844ce41c0c7c2b259ba.motion3.json": "7922d844ce41c0c7c2b259ba690735cb0b2513239041ffe489a627952fa1d9bb",
+    "assets/motions/upstream_8a0cf4274ee1d8534fd13093.motion3.json": "8a0cf4274ee1d8534fd13093a045549d341a14c51596de5ae49bbf09543ff6da",
+    "assets/motions/upstream_cdb72f36ffe69d80295913a6.motion3.json": "cdb72f36ffe69d80295913a6f8e4c073c4ae52b1b1af7dde46e393592208c7d9",
+    "assets/motions/upstream_cc861c88213e90bf4f910417.motion3.json": "cc861c88213e90bf4f910417e826d36c864c07cde93228e0e2a0f7663f40dc56",
+    "assets/motions/upstream_ffd181ef8bde7b05a43e6ba8.motion3.json": "ffd181ef8bde7b05a43e6ba8663524a1d2b145355b628b30afe54cf61a9789c7",
+    "assets/motions/upstream_df3213c3bc9d5d42fbbb1e55.motion3.json": "df3213c3bc9d5d42fbbb1e5516b0684dd757ca5ddcf5f9a70f8b5f4616ae006b",
+    "assets/motions/upstream_9916ca040bea7059e541eb3c.motion3.json": "9916ca040bea7059e541eb3c6f1765cde611cea19eb7be6b243d4253dd4cd940",
+    "assets/motions/upstream_de135f616341fee09e00cca1.motion3.json": "de135f616341fee09e00cca18edcc255f84d089ceae3c9afd9732a74f700042f",
+    "assets/motions/upstream_6866a80e8c5cf420539c620f.motion3.json": "6866a80e8c5cf420539c620f11e57089fdb2c5c56d9c91015f078c19d0d235c9",
+    "assets/motions/upstream_8ccf23935868532eb83c8fc6.motion3.json": "8ccf23935868532eb83c8fc6fd6617fcd64c6b7d805103a4b8c5d41086c67ea7",
+    "assets/motions/upstream_48834b388b964a782fef175b.motion3.json": "48834b388b964a782fef175bed7b2844a21d7069ed021fd9af0e191253902576",
+    "assets/motions/upstream_fde28b39a72f2014c7a4444b.motion3.json": "fde28b39a72f2014c7a4444bb440cbbf216f5d63ea5972fc3b1b9b7913c1ba7a",
+    "assets/motions/upstream_c405dde1baaad95a9ce55015.motion3.json": "c405dde1baaad95a9ce5501527811aea7cbb4464152f6646d6b6ea98cb3d7702",
+    "assets/motions/upstream_29185d4eed447a72fde2a57a.motion3.json": "29185d4eed447a72fde2a57a5d7ee567829fef3667cadf014383214853b60281",
+    "assets/motions/upstream_09e3122f0215e4941b6c0250.motion3.json": "09e3122f0215e4941b6c025058ef463f5f85364913d1d627d9559ab7f1bbc01c",
+    "assets/motions/upstream_56523e37934c23ea7f0d940b.motion3.json": "56523e37934c23ea7f0d940b3c4758c68cd3fdd69d74d9f4e1e89b77bc41f7f1",
+    "assets/motions/upstream_f2d8b0931773e6cc2b8d6d17.motion3.json": "f2d8b0931773e6cc2b8d6d17c737df2b07a13aa653bdb9104fa661568c0e26eb",
+    "assets/motions/upstream_51915baf757bea81d0ab5f0d.motion3.json": "51915baf757bea81d0ab5f0dbbb2f643d20953940fb0d330d02196f66c3848da",
+    "assets/motions/upstream_2d439f16385456f7ef342521.motion3.json": "2d439f16385456f7ef34252107f8c16c19d5a6ed4019f7f7bbc321c1d84268c9",
+    "assets/motions/upstream_bf912d788b090b4899ae5c41.motion3.json": "bf912d788b090b4899ae5c419fc079f7320725974b307e9eba0df678e95b089a",
+    "assets/motions/upstream_69f83c521e355f2bf4624be8.motion3.json": "69f83c521e355f2bf4624be88ce65bdf854d55a8040f55ae525d7740483c3aa3"
   },
   "interaction_repairs": true,
   "menu_version": 2,
@@ -7191,6 +7285,856 @@
           "match": "uniform_model_fades"
         }
       ]
+    },
+    "assets/motions/upstream_f66a576022aa6458425a43e4.motion3.json": {
+      "source": "assets/motions/upstream_f66a576022aa6458425a43e4.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_angry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_40e43b64749e463f5e997764.motion3.json": {
+      "source": "assets/motions/upstream_40e43b64749e463f5e997764.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_check01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_638bcb4c5de8846cb914cae5.motion3.json": {
+      "source": "assets/motions/upstream_638bcb4c5de8846cb914cae5.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_cry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_1ebf232e25c7acb4d46ffdfb.motion3.json": {
+      "source": "assets/motions/upstream_1ebf232e25c7acb4d46ffdfb.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_denial01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_59acb5c9d390e72b17c135db.motion3.json": {
+      "source": "assets/motions/upstream_59acb5c9d390e72b17c135db.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_nod01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_70e6cdbaa7c143084abd86e9.motion3.json": {
+      "source": "assets/motions/upstream_70e6cdbaa7c143084abd86e9.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_surprised01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_9792e0ed60243eef3ec8b7f5.motion3.json": {
+      "source": "assets/motions/upstream_9792e0ed60243eef3ec8b7f5.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_thinking01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ad056b04473933065664bf92.motion3.json": {
+      "source": "assets/motions/upstream_ad056b04473933065664bf92.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_angry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_6e307911b2c86d36ac9460ab.motion3.json": {
+      "source": "assets/motions/upstream_6e307911b2c86d36ac9460ab.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_check01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ffce583537953d3fa106f4d7.motion3.json": {
+      "source": "assets/motions/upstream_ffce583537953d3fa106f4d7.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_cry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_7ede4b28cfae092c15e6c20f.motion3.json": {
+      "source": "assets/motions/upstream_7ede4b28cfae092c15e6c20f.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_denial01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_de4248c31a0edcc70b3608e8.motion3.json": {
+      "source": "assets/motions/upstream_de4248c31a0edcc70b3608e8.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_nod01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_de17b7e9fd7b993d60acd42d.motion3.json": {
+      "source": "assets/motions/upstream_de17b7e9fd7b993d60acd42d.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_surprised01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_cc6c59c4b2378269204b5b55.motion3.json": {
+      "source": "assets/motions/upstream_cc6c59c4b2378269204b5b55.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_thinking01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_9ce73ed76aa8054c076c341b.motion3.json": {
+      "source": "assets/motions/upstream_9ce73ed76aa8054c076c341b.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_angry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_b0e0337b32fbadf92d832da0.motion3.json": {
+      "source": "assets/motions/upstream_b0e0337b32fbadf92d832da0.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_check01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_5d48a2a5abe5b036b4a90308.motion3.json": {
+      "source": "assets/motions/upstream_5d48a2a5abe5b036b4a90308.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_cry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_28acef230a457191c42c5aa4.motion3.json": {
+      "source": "assets/motions/upstream_28acef230a457191c42c5aa4.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_denial01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_5dc78c75c745a42646557768.motion3.json": {
+      "source": "assets/motions/upstream_5dc78c75c745a42646557768.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_nod01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_d747dfc26f934848ddcf50eb.motion3.json": {
+      "source": "assets/motions/upstream_d747dfc26f934848ddcf50eb.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_surprised01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_c3556744e8b280c527ca90c7.motion3.json": {
+      "source": "assets/motions/upstream_c3556744e8b280c527ca90c7.motion3.json",
+      "upstream": [
+        {
+          "costume": "001_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_casual_spring_01/common/motions/mtn_thinking01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_277069f1f3cbd42cc64fcebf.motion3.json": {
+      "source": "assets/motions/upstream_277069f1f3cbd42cc64fcebf.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_angry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_3ac350d459381c0f166f3414.motion3.json": {
+      "source": "assets/motions/upstream_3ac350d459381c0f166f3414.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_check01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_824f3b3a9fc17db342a08732.motion3.json": {
+      "source": "assets/motions/upstream_824f3b3a9fc17db342a08732.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_cry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_58707195622a463507680f21.motion3.json": {
+      "source": "assets/motions/upstream_58707195622a463507680f21.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_denial01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_2eee27bee812d9b5b72e5566.motion3.json": {
+      "source": "assets/motions/upstream_2eee27bee812d9b5b72e5566.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_nod01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_c93b19f84702ffb9cc01f4ee.motion3.json": {
+      "source": "assets/motions/upstream_c93b19f84702ffb9cc01f4ee.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_surprised01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_1e41e17c17681bbfb2a08847.motion3.json": {
+      "source": "assets/motions/upstream_1e41e17c17681bbfb2a08847.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_thinking01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_a15cc9105d5d208b15de8157.motion3.json": {
+      "source": "assets/motions/upstream_a15cc9105d5d208b15de8157.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_angry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_9c2f45f0ecf41663c1ece156.motion3.json": {
+      "source": "assets/motions/upstream_9c2f45f0ecf41663c1ece156.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_check01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_25395d2546d5188310afd0fc.motion3.json": {
+      "source": "assets/motions/upstream_25395d2546d5188310afd0fc.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_cry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ca186af36b3557b560cf8d06.motion3.json": {
+      "source": "assets/motions/upstream_ca186af36b3557b560cf8d06.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_denial01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_5ffbf27de858911181e2ceb7.motion3.json": {
+      "source": "assets/motions/upstream_5ffbf27de858911181e2ceb7.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_nod01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_0846e0f351596f5ac4fe90f8.motion3.json": {
+      "source": "assets/motions/upstream_0846e0f351596f5ac4fe90f8.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_surprised01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_98e31d21c0edb0f53aecc2ab.motion3.json": {
+      "source": "assets/motions/upstream_98e31d21c0edb0f53aecc2ab.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_thinking01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_09fe5b3e21ff3d1582b5aef8.motion3.json": {
+      "source": "assets/motions/upstream_09fe5b3e21ff3d1582b5aef8.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_angry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_097954986a55f9d2943a6e83.motion3.json": {
+      "source": "assets/motions/upstream_097954986a55f9d2943a6e83.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_check01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_fc11de6103f45cc6391fa0e5.motion3.json": {
+      "source": "assets/motions/upstream_fc11de6103f45cc6391fa0e5.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_cry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_7a169154b24c7b217cc05fca.motion3.json": {
+      "source": "assets/motions/upstream_7a169154b24c7b217cc05fca.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_denial01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_a5ce4217aa003ede51db06e9.motion3.json": {
+      "source": "assets/motions/upstream_a5ce4217aa003ede51db06e9.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_nod01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ff545eb75efa5892e30acab1.motion3.json": {
+      "source": "assets/motions/upstream_ff545eb75efa5892e30acab1.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_surprised01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_f8f9b976f2fa31c7d9ee6d8a.motion3.json": {
+      "source": "assets/motions/upstream_f8f9b976f2fa31c7d9ee6d8a.motion3.json",
+      "upstream": [
+        {
+          "costume": "003_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_live_01/common/motions/mtn_thinking01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_0f29ec3816ad114840ac7a1e.motion3.json": {
+      "source": "assets/motions/upstream_0f29ec3816ad114840ac7a1e.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_angry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_f64fb1a28f0307efded37034.motion3.json": {
+      "source": "assets/motions/upstream_f64fb1a28f0307efded37034.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_check01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ab136043cf94993a6b5643e8.motion3.json": {
+      "source": "assets/motions/upstream_ab136043cf94993a6b5643e8.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_cry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ab539421e43a880b747071c3.motion3.json": {
+      "source": "assets/motions/upstream_ab539421e43a880b747071c3.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_denial01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_df89f1cc93b8ed187a386cb5.motion3.json": {
+      "source": "assets/motions/upstream_df89f1cc93b8ed187a386cb5.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_nod01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_5cd2f183bc2e6115714356ec.motion3.json": {
+      "source": "assets/motions/upstream_5cd2f183bc2e6115714356ec.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_surprised01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_01e505885268c5a5a93ee53e.motion3.json": {
+      "source": "assets/motions/upstream_01e505885268c5a5a93ee53e.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_thinking01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_126678a66bd37ffe7a5d4155.motion3.json": {
+      "source": "assets/motions/upstream_126678a66bd37ffe7a5d4155.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_angry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_acd16c5a52cb8d4b5e8433ca.motion3.json": {
+      "source": "assets/motions/upstream_acd16c5a52cb8d4b5e8433ca.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_check01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_2129bbe7f69895a60205101d.motion3.json": {
+      "source": "assets/motions/upstream_2129bbe7f69895a60205101d.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_cry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_6f8620946593cca3d70bdd08.motion3.json": {
+      "source": "assets/motions/upstream_6f8620946593cca3d70bdd08.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_denial01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_6882b6dd644a64c6bf6ad981.motion3.json": {
+      "source": "assets/motions/upstream_6882b6dd644a64c6bf6ad981.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_nod01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_58f9c70c54dc83fb497203a2.motion3.json": {
+      "source": "assets/motions/upstream_58f9c70c54dc83fb497203a2.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_surprised01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_7331a46c379b53edf5e73450.motion3.json": {
+      "source": "assets/motions/upstream_7331a46c379b53edf5e73450.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_thinking01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_b1a8b06ede95ebc656e7163a.motion3.json": {
+      "source": "assets/motions/upstream_b1a8b06ede95ebc656e7163a.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_angry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_f66c40ad9d510c6578a8ce28.motion3.json": {
+      "source": "assets/motions/upstream_f66c40ad9d510c6578a8ce28.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_check01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_0524204ed71723d840b320a7.motion3.json": {
+      "source": "assets/motions/upstream_0524204ed71723d840b320a7.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_cry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_a183f9f3775c69ceb8a29700.motion3.json": {
+      "source": "assets/motions/upstream_a183f9f3775c69ceb8a29700.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_denial01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_f208c95bd66461f8351447d9.motion3.json": {
+      "source": "assets/motions/upstream_f208c95bd66461f8351447d9.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_nod01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_3d70b32068a40f8fa8b7f1a5.motion3.json": {
+      "source": "assets/motions/upstream_3d70b32068a40f8fa8b7f1a5.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_surprised01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_37fb0cfc4ce26ce05ef04c7d.motion3.json": {
+      "source": "assets/motions/upstream_37fb0cfc4ce26ce05ef04c7d.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/mtn_thinking01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json": {
+      "source": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
+      "upstream": [
+        {
+          "costume": "004_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_summer_jhs_2nd/common/motions/misc_tear01.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_7922d844ce41c0c7c2b259ba.motion3.json": {
+      "source": "assets/motions/upstream_7922d844ce41c0c7c2b259ba.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_angry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_8a0cf4274ee1d8534fd13093.motion3.json": {
+      "source": "assets/motions/upstream_8a0cf4274ee1d8534fd13093.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_check01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_cdb72f36ffe69d80295913a6.motion3.json": {
+      "source": "assets/motions/upstream_cdb72f36ffe69d80295913a6.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_cry01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_cc861c88213e90bf4f910417.motion3.json": {
+      "source": "assets/motions/upstream_cc861c88213e90bf4f910417.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_denial01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_ffd181ef8bde7b05a43e6ba8.motion3.json": {
+      "source": "assets/motions/upstream_ffd181ef8bde7b05a43e6ba8.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_nod01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_df3213c3bc9d5d42fbbb1e55.motion3.json": {
+      "source": "assets/motions/upstream_df3213c3bc9d5d42fbbb1e55.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_surprised01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_9916ca040bea7059e541eb3c.motion3.json": {
+      "source": "assets/motions/upstream_9916ca040bea7059e541eb3c.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_thinking01_C.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_de135f616341fee09e00cca1.motion3.json": {
+      "source": "assets/motions/upstream_de135f616341fee09e00cca1.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_angry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_6866a80e8c5cf420539c620f.motion3.json": {
+      "source": "assets/motions/upstream_6866a80e8c5cf420539c620f.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_check01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_8ccf23935868532eb83c8fc6.motion3.json": {
+      "source": "assets/motions/upstream_8ccf23935868532eb83c8fc6.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_cry01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_48834b388b964a782fef175b.motion3.json": {
+      "source": "assets/motions/upstream_48834b388b964a782fef175b.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_denial01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_fde28b39a72f2014c7a4444b.motion3.json": {
+      "source": "assets/motions/upstream_fde28b39a72f2014c7a4444b.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_nod01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_c405dde1baaad95a9ce55015.motion3.json": {
+      "source": "assets/motions/upstream_c405dde1baaad95a9ce55015.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_surprised01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_29185d4eed447a72fde2a57a.motion3.json": {
+      "source": "assets/motions/upstream_29185d4eed447a72fde2a57a.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_thinking01_L.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_09e3122f0215e4941b6c0250.motion3.json": {
+      "source": "assets/motions/upstream_09e3122f0215e4941b6c0250.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_angry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_56523e37934c23ea7f0d940b.motion3.json": {
+      "source": "assets/motions/upstream_56523e37934c23ea7f0d940b.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_check01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_f2d8b0931773e6cc2b8d6d17.motion3.json": {
+      "source": "assets/motions/upstream_f2d8b0931773e6cc2b8d6d17.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_cry01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_51915baf757bea81d0ab5f0d.motion3.json": {
+      "source": "assets/motions/upstream_51915baf757bea81d0ab5f0d.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_denial01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_2d439f16385456f7ef342521.motion3.json": {
+      "source": "assets/motions/upstream_2d439f16385456f7ef342521.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_nod01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_bf912d788b090b4899ae5c41.motion3.json": {
+      "source": "assets/motions/upstream_bf912d788b090b4899ae5c41.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_surprised01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
+    },
+    "assets/motions/upstream_69f83c521e355f2bf4624be8.motion3.json": {
+      "source": "assets/motions/upstream_69f83c521e355f2bf4624be8.motion3.json",
+      "upstream": [
+        {
+          "costume": "005_costume.model3.json",
+          "motion": "Assets/AddressableResources/Character/Live2D/018_adv/adv_live2d_nagi_018_school_winter_hs_1st/common/motions/mtn_thinking01_R.motion3.json",
+          "match": "source_name"
+        }
+      ]
     }
   },
   "motion_rig_summary": {
@@ -7231,5 +8175,6 @@
   "workshop_native_menu_revision": 11,
   "curated_voice_counts": {
     "primary": 30
-  }
+  },
+  "latest_resource_update": "2026-11-29"
 }

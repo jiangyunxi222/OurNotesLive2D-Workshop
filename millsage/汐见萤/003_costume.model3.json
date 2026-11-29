@@ -9,7 +9,7 @@
     "CenterY": 2.619
   },
   "FileReferences": {
-    "Moc": "assets/models/d522fd463263a6979d0d4507881e1b4a.moc3",
+    "Moc": "assets/models/upstream_a789a844733e73f1fbed474d.moc3",
     "Textures": [
       "assets/anchor/transparent.png",
       "assets/anchor/transparent.png"
@@ -265,6 +265,17 @@
         {
           "Name": "motion_021",
           "File": "assets/motions/804148769dafbc7e32bdfd73be023d2d.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "NextMtn": "Idle",
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_hotaru ws_manual_action_finished_3#9"
+        },
+        {
+          "Name": "source_29bcce5cb36f66cc",
+          "File": "assets/motions/upstream_053a2431e644c0da5e8498d8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -765,322 +776,329 @@
       "ui_expression#3": [
         {
           "Name": "exp_000",
-          "Command": "clear_exp; set_exp assets/expressions/0e4b13b1e1c6b8d421faa260f8663447.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_cd69210fe3f611e0e23597d0.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_001",
-          "Command": "clear_exp; set_exp assets/expressions/5909cd44399f39e1d8a48bf874295860.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_fd71bd6f1e9f2f32a7a9fb68.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_002",
-          "Command": "clear_exp; set_exp assets/expressions/8dd34d70562d7fa1695f44886a6eacd8.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_1a15067d577a2ab36a67046b.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_003",
-          "Command": "clear_exp; set_exp assets/expressions/f9816512bf59a0352c213514ec5153b8.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_9bcc2cbbcde99f96695da276.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_004",
-          "Command": "clear_exp; set_exp assets/expressions/5a90e44167e2398214fd24fcdc640559.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_bc0e82f6f8695793ec4c4af5.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_005",
-          "Command": "clear_exp; set_exp assets/expressions/79ac8d0f367ee13f88161ca157c00a18.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_8bea23f85e5b60880b779d4a.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_006",
-          "Command": "clear_exp; set_exp assets/expressions/d56b760910a2cedac832ebde62f637a7.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_838573bed9e3977869859ef5.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_007",
-          "Command": "clear_exp; set_exp assets/expressions/f3dee88250151197e164abf614407dde.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_8612831fb6665f3afb68cdf3.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_008",
-          "Command": "clear_exp; set_exp assets/expressions/b17f6e23f783ffe1761564a311bbabe9.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_d05c1025ca2b08d0425234c4.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_009",
-          "Command": "clear_exp; set_exp assets/expressions/3924179bbb1f54e015371b8383ca341a.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_3d59e2a0ab6fde00d95023a3.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_010",
-          "Command": "clear_exp; set_exp assets/expressions/0bb10e67e942b3c6ec593295bd28ca7e.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_4dddbd76befee5f377ca40ff.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_011",
-          "Command": "clear_exp; set_exp assets/expressions/d57ed005d24e59e739b61f12981b2f42.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_a1f98d9dd4d5741beed5f79c.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_012",
-          "Command": "clear_exp; set_exp assets/expressions/e1dcc7309710d084f622b9e8bba0dd3d.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_191b5bb53ce303e49ab4b671.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_013",
-          "Command": "clear_exp; set_exp assets/expressions/d64888c49d5bfa8e527a19e63b9cecd4.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_964adbab0cb5079b79a754d8.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_014",
-          "Command": "clear_exp; set_exp assets/expressions/5a5c4f65c48d5e385fea3c1dc7b86e11.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_1001f36b97d4474cc3fafee1.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_015",
-          "Command": "clear_exp; set_exp assets/expressions/4547ea385427087ebbfc411a5bb05f54.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_4b4151addb084c4820d1bb0f.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_016",
-          "Command": "clear_exp; set_exp assets/expressions/d82898bc0c0941948798e00effa2abd0.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_87043af277c5f827f4736086.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_017",
-          "Command": "clear_exp; set_exp assets/expressions/eba71034d944bcf19b6a9fa5eb9973b1.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_19768d420aba2e74296c1fed.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_018",
-          "Command": "clear_exp; set_exp assets/expressions/4bae0edc61e314cda38d9d846500ec03.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_f248ca5ee7120b4797aa99a8.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_019",
-          "Command": "clear_exp; set_exp assets/expressions/7c3aea0146a9901d9a079074bfb2e790.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_289db26a194fea6c2257a57b.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_020",
-          "Command": "clear_exp; set_exp assets/expressions/1a3eb0aad3307fa0273f624de3269c0b.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_bfbfa0ceb49d1123a0d5f11f.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_021",
-          "Command": "clear_exp; set_exp assets/expressions/7f30c5e9139e17cb34f1080b5187083d.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_f6070189465e4cf9f5ce9417.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_022",
-          "Command": "clear_exp; set_exp assets/expressions/ec6e5c2eba388b57d90d330346fddb5e.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_be46314a07bd981ac7c72449.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_023",
-          "Command": "clear_exp; set_exp assets/expressions/cfcb7da296ffeb09fce37ca3918a4429.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_a7a7cdccc15d8acbf844081d.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_024",
-          "Command": "clear_exp; set_exp assets/expressions/13d3439737bf442a6c2a8202bc1a90a8.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_39244261981b4919ecb30e7f.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_025",
-          "Command": "clear_exp; set_exp assets/expressions/1ea97f0bfa1ec6225cdddb1e13e960b7.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_d884e397e8621ce699b7390d.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_026",
-          "Command": "clear_exp; set_exp assets/expressions/f308c60c5b6e09623db93ba8ae4ed7b5.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_630953427935de13bd93d466.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_027",
-          "Command": "clear_exp; set_exp assets/expressions/99d7b9c8d0f53b47e15aa142c5067b3c.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_a9c1e2a5261e7590de49512e.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_028",
-          "Command": "clear_exp; set_exp assets/expressions/941a6ad41b928e2e7e3851339d687441.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_6512e1eefed4f7fc09b7edeb.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_029",
-          "Command": "clear_exp; set_exp assets/expressions/d3f144e0520134b8b7e94f494be6b018.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_8df23a575252431e270ff8df.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_030",
-          "Command": "clear_exp; set_exp assets/expressions/27d7ed4c0450d5c083c98cf065b2e9a3.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_7a195fca342faa346ed3ca9f.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_031",
-          "Command": "clear_exp; set_exp assets/expressions/df3bccf3b9a7ddc79c5d254f7163ecae.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_ac09c9e32edf5238c989236a.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_032",
-          "Command": "clear_exp; set_exp assets/expressions/35fada37378bf048fc531f3965e9fe21.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_4b5a9ebbf2879cf2ebb16206.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_033",
-          "Command": "clear_exp; set_exp assets/expressions/0d62f5d4fdf77bbf5c2a3ff861129d87.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_0dc88cb9ee40030275fca742.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_034",
-          "Command": "clear_exp; set_exp assets/expressions/d8cb4b45f180b5c108987715c7a2ed0d.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_96ddfb3cc70a64f41c032abd.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_035",
-          "Command": "clear_exp; set_exp assets/expressions/6a133096115736f610a47b9e00d12d64.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_84ed75a9f644fd06a4b3b93f.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_036",
-          "Command": "clear_exp; set_exp assets/expressions/900857963574cd3e14ecbb7c3df6387a.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_396511412651ab48f3da30d6.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_037",
-          "Command": "clear_exp; set_exp assets/expressions/0f8e8d68e0ff309f1809a3f450507ad5.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_ba21c68497685d70ba674b57.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_038",
-          "Command": "clear_exp; set_exp assets/expressions/4936da61cb290f1cf25e9892eb44b609.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_f8f9c05f73f7c06ea1728221.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_039",
-          "Command": "clear_exp; set_exp assets/expressions/9627c903fab92bd0fbf5b2b244baaf55.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_e67b412706841c5e9747082e.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_040",
-          "Command": "clear_exp; set_exp assets/expressions/e9c36e5de7ce3f4623c62fff98ea0d94.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_969b70367a6073ddbfcb61a9.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_041",
-          "Command": "clear_exp; set_exp assets/expressions/784c5e86e1b01f216e2886755c67966e.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_62b5507417bd8d14626ad535.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_042",
-          "Command": "clear_exp; set_exp assets/expressions/cd6ddc9c2d4e7318c0306f07864267cf.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_b9a3a40675f3073372210534.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_043",
-          "Command": "clear_exp; set_exp assets/expressions/dbc9174714fb20de67da51e4b5e514ef.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_ad252cea0603f4b74f615005.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_044",
-          "Command": "clear_exp; set_exp assets/expressions/ada88b9fb99c8c69d0351f8fe8fb6d94.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_a32f84760a541d69c4313a0a.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
         },
         {
           "Name": "exp_045",
-          "Command": "clear_exp; set_exp assets/expressions/7e505a631059e082cb39346c17298355.exp3.json",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_2c6ff4704df2b4d7a2fc670b.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_dd266d22a69eb7c5",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_c6a187f487c64d6a4bb5dee2.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -1093,7 +1111,7 @@
           "Priority": 9,
           "Interruptable": false,
           "Command": "stop_all_sounds; parameters unlock; parts unlock; animations unlock; clear_exp",
-          "PostCommand": "replace_tex 0 assets/textures/022c855942a5120dc9818afc2a2eee2e.png; replace_tex 1 assets/textures/1dbf7a8692bc0ffb9cf6795512f5dc57.png; start_mtn ui_heart_boot#6",
+          "PostCommand": "replace_tex 0 assets/textures/upstream_cd0942e19d0d0d4084a6cae3.png; replace_tex 1 assets/textures/upstream_6de0ae08f473b5c8e90831c2.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/2673b75920996f81c9a21cf985632d36.motion3.json",
           "FileLoop": true,
           "NextMtn": "Idle",
@@ -2178,6 +2196,18 @@
         {
           "Name": "action_65",
           "File": "assets/motions/b3dff808170e2797e6487d29dad9bd62.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "FileLoop": false,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_hotaru ws_action_finished_3#9; start_mtn ws_action_gap#8",
+          "WrapMode": 0
+        },
+        {
+          "Name": "action_source_66",
+          "File": "assets/motions/upstream_053a2431e644c0da5e8498d8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -3304,187 +3334,191 @@
     "Expressions": [
       {
         "Name": "exp_angry01",
-        "File": "assets/expressions/0e4b13b1e1c6b8d421faa260f8663447.exp3.json"
+        "File": "assets/expressions/upstream_cd69210fe3f611e0e23597d0.exp3.json"
       },
       {
         "Name": "exp_angry02",
-        "File": "assets/expressions/5909cd44399f39e1d8a48bf874295860.exp3.json"
+        "File": "assets/expressions/upstream_fd71bd6f1e9f2f32a7a9fb68.exp3.json"
       },
       {
         "Name": "exp_angry03",
-        "File": "assets/expressions/8dd34d70562d7fa1695f44886a6eacd8.exp3.json"
+        "File": "assets/expressions/upstream_1a15067d577a2ab36a67046b.exp3.json"
       },
       {
         "Name": "exp_anxiety01",
-        "File": "assets/expressions/f9816512bf59a0352c213514ec5153b8.exp3.json"
+        "File": "assets/expressions/upstream_9bcc2cbbcde99f96695da276.exp3.json"
       },
       {
         "Name": "exp_bsmile01",
-        "File": "assets/expressions/5a90e44167e2398214fd24fcdc640559.exp3.json"
+        "File": "assets/expressions/upstream_bc0e82f6f8695793ec4c4af5.exp3.json"
       },
       {
         "Name": "exp_bsmile02",
-        "File": "assets/expressions/79ac8d0f367ee13f88161ca157c00a18.exp3.json"
+        "File": "assets/expressions/upstream_8bea23f85e5b60880b779d4a.exp3.json"
       },
       {
         "Name": "exp_cry01",
-        "File": "assets/expressions/d56b760910a2cedac832ebde62f637a7.exp3.json"
+        "File": "assets/expressions/upstream_838573bed9e3977869859ef5.exp3.json"
       },
       {
         "Name": "exp_cry02",
-        "File": "assets/expressions/f3dee88250151197e164abf614407dde.exp3.json"
+        "File": "assets/expressions/upstream_8612831fb6665f3afb68cdf3.exp3.json"
       },
       {
         "Name": "exp_cry03",
-        "File": "assets/expressions/b17f6e23f783ffe1761564a311bbabe9.exp3.json"
+        "File": "assets/expressions/upstream_d05c1025ca2b08d0425234c4.exp3.json"
       },
       {
         "Name": "exp_cry04",
-        "File": "assets/expressions/3924179bbb1f54e015371b8383ca341a.exp3.json"
+        "File": "assets/expressions/upstream_3d59e2a0ab6fde00d95023a3.exp3.json"
       },
       {
         "Name": "exp_cry05",
-        "File": "assets/expressions/0bb10e67e942b3c6ec593295bd28ca7e.exp3.json"
+        "File": "assets/expressions/upstream_4dddbd76befee5f377ca40ff.exp3.json"
       },
       {
         "Name": "exp_cry06",
-        "File": "assets/expressions/d57ed005d24e59e739b61f12981b2f42.exp3.json"
+        "File": "assets/expressions/upstream_a1f98d9dd4d5741beed5f79c.exp3.json"
       },
       {
         "Name": "exp_cry07",
-        "File": "assets/expressions/e1dcc7309710d084f622b9e8bba0dd3d.exp3.json"
+        "File": "assets/expressions/upstream_191b5bb53ce303e49ab4b671.exp3.json"
       },
       {
         "Name": "exp_heart01",
-        "File": "assets/expressions/d64888c49d5bfa8e527a19e63b9cecd4.exp3.json"
+        "File": "assets/expressions/upstream_964adbab0cb5079b79a754d8.exp3.json"
       },
       {
         "Name": "exp_idle01",
-        "File": "assets/expressions/5a5c4f65c48d5e385fea3c1dc7b86e11.exp3.json"
+        "File": "assets/expressions/upstream_1001f36b97d4474cc3fafee1.exp3.json"
       },
       {
         "Name": "exp_idle02",
-        "File": "assets/expressions/4547ea385427087ebbfc411a5bb05f54.exp3.json"
+        "File": "assets/expressions/upstream_4b4151addb084c4820d1bb0f.exp3.json"
       },
       {
         "Name": "exp_idle03",
-        "File": "assets/expressions/d82898bc0c0941948798e00effa2abd0.exp3.json"
+        "File": "assets/expressions/upstream_87043af277c5f827f4736086.exp3.json"
       },
       {
         "Name": "exp_idle04",
-        "File": "assets/expressions/eba71034d944bcf19b6a9fa5eb9973b1.exp3.json"
+        "File": "assets/expressions/upstream_19768d420aba2e74296c1fed.exp3.json"
       },
       {
         "Name": "exp_kime01",
-        "File": "assets/expressions/4bae0edc61e314cda38d9d846500ec03.exp3.json"
+        "File": "assets/expressions/upstream_f248ca5ee7120b4797aa99a8.exp3.json"
       },
       {
         "Name": "exp_kime02",
-        "File": "assets/expressions/7c3aea0146a9901d9a079074bfb2e790.exp3.json"
+        "File": "assets/expressions/upstream_289db26a194fea6c2257a57b.exp3.json"
       },
       {
         "Name": "exp_kirakira01",
-        "File": "assets/expressions/1a3eb0aad3307fa0273f624de3269c0b.exp3.json"
+        "File": "assets/expressions/upstream_bfbfa0ceb49d1123a0d5f11f.exp3.json"
       },
       {
         "Name": "exp_pale01",
-        "File": "assets/expressions/7f30c5e9139e17cb34f1080b5187083d.exp3.json"
+        "File": "assets/expressions/upstream_f6070189465e4cf9f5ce9417.exp3.json"
       },
       {
         "Name": "exp_panic01",
-        "File": "assets/expressions/ec6e5c2eba388b57d90d330346fddb5e.exp3.json"
+        "File": "assets/expressions/upstream_be46314a07bd981ac7c72449.exp3.json"
       },
       {
         "Name": "exp_panic02",
-        "File": "assets/expressions/cfcb7da296ffeb09fce37ca3918a4429.exp3.json"
+        "File": "assets/expressions/upstream_a7a7cdccc15d8acbf844081d.exp3.json"
       },
       {
         "Name": "exp_puzzled01",
-        "File": "assets/expressions/13d3439737bf442a6c2a8202bc1a90a8.exp3.json"
+        "File": "assets/expressions/upstream_39244261981b4919ecb30e7f.exp3.json"
       },
       {
         "Name": "exp_puzzled02",
-        "File": "assets/expressions/1ea97f0bfa1ec6225cdddb1e13e960b7.exp3.json"
+        "File": "assets/expressions/upstream_d884e397e8621ce699b7390d.exp3.json"
       },
       {
         "Name": "exp_question01",
-        "File": "assets/expressions/f308c60c5b6e09623db93ba8ae4ed7b5.exp3.json"
+        "File": "assets/expressions/upstream_630953427935de13bd93d466.exp3.json"
       },
       {
         "Name": "exp_sad01",
-        "File": "assets/expressions/99d7b9c8d0f53b47e15aa142c5067b3c.exp3.json"
+        "File": "assets/expressions/upstream_a9c1e2a5261e7590de49512e.exp3.json"
       },
       {
         "Name": "exp_sad02",
-        "File": "assets/expressions/941a6ad41b928e2e7e3851339d687441.exp3.json"
+        "File": "assets/expressions/upstream_6512e1eefed4f7fc09b7edeb.exp3.json"
       },
       {
         "Name": "exp_sad03",
-        "File": "assets/expressions/d3f144e0520134b8b7e94f494be6b018.exp3.json"
+        "File": "assets/expressions/upstream_8df23a575252431e270ff8df.exp3.json"
       },
       {
         "Name": "exp_shy01",
-        "File": "assets/expressions/27d7ed4c0450d5c083c98cf065b2e9a3.exp3.json"
+        "File": "assets/expressions/upstream_7a195fca342faa346ed3ca9f.exp3.json"
       },
       {
         "Name": "exp_sing01",
-        "File": "assets/expressions/df3bccf3b9a7ddc79c5d254f7163ecae.exp3.json"
+        "File": "assets/expressions/upstream_ac09c9e32edf5238c989236a.exp3.json"
       },
       {
         "Name": "exp_smile01",
-        "File": "assets/expressions/35fada37378bf048fc531f3965e9fe21.exp3.json"
+        "File": "assets/expressions/upstream_4b5a9ebbf2879cf2ebb16206.exp3.json"
       },
       {
         "Name": "exp_smile02",
-        "File": "assets/expressions/0d62f5d4fdf77bbf5c2a3ff861129d87.exp3.json"
+        "File": "assets/expressions/upstream_0dc88cb9ee40030275fca742.exp3.json"
       },
       {
         "Name": "exp_smile03",
-        "File": "assets/expressions/d8cb4b45f180b5c108987715c7a2ed0d.exp3.json"
+        "File": "assets/expressions/upstream_96ddfb3cc70a64f41c032abd.exp3.json"
       },
       {
         "Name": "exp_smile04",
-        "File": "assets/expressions/6a133096115736f610a47b9e00d12d64.exp3.json"
+        "File": "assets/expressions/upstream_84ed75a9f644fd06a4b3b93f.exp3.json"
       },
       {
         "Name": "exp_smile05",
-        "File": "assets/expressions/900857963574cd3e14ecbb7c3df6387a.exp3.json"
+        "File": "assets/expressions/upstream_396511412651ab48f3da30d6.exp3.json"
       },
       {
         "Name": "exp_smile06",
-        "File": "assets/expressions/0f8e8d68e0ff309f1809a3f450507ad5.exp3.json"
+        "File": "assets/expressions/upstream_ba21c68497685d70ba674b57.exp3.json"
       },
       {
         "Name": "exp_smile07",
-        "File": "assets/expressions/4936da61cb290f1cf25e9892eb44b609.exp3.json"
+        "File": "assets/expressions/upstream_f8f9c05f73f7c06ea1728221.exp3.json"
       },
       {
         "Name": "exp_spin01",
-        "File": "assets/expressions/9627c903fab92bd0fbf5b2b244baaf55.exp3.json"
+        "File": "assets/expressions/upstream_e67b412706841c5e9747082e.exp3.json"
       },
       {
         "Name": "exp_surprised01",
-        "File": "assets/expressions/e9c36e5de7ce3f4623c62fff98ea0d94.exp3.json"
+        "File": "assets/expressions/upstream_969b70367a6073ddbfcb61a9.exp3.json"
       },
       {
         "Name": "exp_surprised02",
-        "File": "assets/expressions/784c5e86e1b01f216e2886755c67966e.exp3.json"
+        "File": "assets/expressions/upstream_62b5507417bd8d14626ad535.exp3.json"
       },
       {
         "Name": "exp_thinking01",
-        "File": "assets/expressions/cd6ddc9c2d4e7318c0306f07864267cf.exp3.json"
+        "File": "assets/expressions/upstream_b9a3a40675f3073372210534.exp3.json"
       },
       {
         "Name": "exp_thinking02",
-        "File": "assets/expressions/dbc9174714fb20de67da51e4b5e514ef.exp3.json"
+        "File": "assets/expressions/upstream_ad252cea0603f4b74f615005.exp3.json"
       },
       {
         "Name": "exp_pale02.exp3",
-        "File": "assets/expressions/ada88b9fb99c8c69d0351f8fe8fb6d94.exp3.json"
+        "File": "assets/expressions/upstream_a32f84760a541d69c4313a0a.exp3.json"
       },
       {
         "Name": "exp_shadow01.exp3",
-        "File": "assets/expressions/7e505a631059e082cb39346c17298355.exp3.json"
+        "File": "assets/expressions/upstream_2c6ff4704df2b4d7a2fc670b.exp3.json"
+      },
+      {
+        "Name": "exp_dark01",
+        "File": "assets/expressions/upstream_c6a187f487c64d6a4bb5dee2.exp3.json"
       }
     ]
   },

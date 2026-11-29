@@ -9,7 +9,7 @@
     "CenterY": 2.7279
   },
   "FileReferences": {
-    "Moc": "assets/models/upstream_a57e24669f18a82900fe2260.moc3",
+    "Moc": "assets/models/upstream_5f880572e9e9369754ba4919.moc3",
     "Textures": [
       "assets/anchor/transparent.png",
       "assets/anchor/transparent.png",
@@ -222,6 +222,17 @@
         {
           "Name": "motion_017",
           "File": "assets/motions/upstream_abaf4e1fdc6f36b1c0b072ff.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "NextMtn": "Idle",
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_manual_action_finished_4#9"
+        },
+        {
+          "Name": "source_ad3b4932e9bb9e8b",
+          "File": "assets/motions/upstream_053a2431e644c0da5e8498d8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "NextMtn": "Idle",
@@ -880,6 +891,55 @@
         {
           "Name": "exp_035",
           "Command": "clear_exp; set_exp assets/expressions/9b93cc774125c4783044d955ae75942d.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_89fc67967b4451fa",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_700fcb84020deb7f3f7d484e.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_620d50899c17abbc",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_951e57daf5f5708f538364ec.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_06acdf261fb72fd4",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_9b048ab7001ceea65207ab36.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_f1a54ee4ca9101ce",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_fcad755430714b8dc117dfc1.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_48765d8cd4cbeda7",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_88d3e0c64d21695b8350f0b3.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_af2f48dfa67b5f3a",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_60a2ae5716639484cb50257e.exp3.json",
+          "MotionDuration": 1,
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "source_0fedfad6b9f29c95",
+          "Command": "clear_exp; set_exp assets/expressions/upstream_e1951d7fb4fb6b0af9dc4c8b.exp3.json",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true
@@ -1833,6 +1893,18 @@
         {
           "Name": "action_53",
           "File": "assets/motions/upstream_8475d9e2d4a49f038651b63d.motion3.json",
+          "Priority": 3,
+          "Interruptable": true,
+          "FadeIn": 1000,
+          "FadeOut": 1000,
+          "FadeInLoop": 1000,
+          "FileLoop": false,
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_4#9; start_mtn ws_action_gap#8",
+          "WrapMode": 0
+        },
+        {
+          "Name": "action_source_54",
+          "File": "assets/motions/upstream_053a2431e644c0da5e8498d8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
@@ -3100,6 +3172,34 @@
       {
         "Name": "exp_smile04.exp3",
         "File": "assets/expressions/9b93cc774125c4783044d955ae75942d.exp3.json"
+      },
+      {
+        "Name": "exp_bsmile05",
+        "File": "assets/expressions/upstream_700fcb84020deb7f3f7d484e.exp3.json"
+      },
+      {
+        "Name": "exp_cry03",
+        "File": "assets/expressions/upstream_951e57daf5f5708f538364ec.exp3.json"
+      },
+      {
+        "Name": "exp_panic02",
+        "File": "assets/expressions/upstream_9b048ab7001ceea65207ab36.exp3.json"
+      },
+      {
+        "Name": "exp_panic03",
+        "File": "assets/expressions/upstream_fcad755430714b8dc117dfc1.exp3.json"
+      },
+      {
+        "Name": "exp_question03",
+        "File": "assets/expressions/upstream_88d3e0c64d21695b8350f0b3.exp3.json"
+      },
+      {
+        "Name": "exp_sad03",
+        "File": "assets/expressions/upstream_60a2ae5716639484cb50257e.exp3.json"
+      },
+      {
+        "Name": "exp_thinking04",
+        "File": "assets/expressions/upstream_e1951d7fb4fb6b0af9dc4c8b.exp3.json"
       }
     ]
   },
