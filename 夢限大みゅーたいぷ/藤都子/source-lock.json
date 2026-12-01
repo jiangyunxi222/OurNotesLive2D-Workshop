@@ -50,13 +50,19 @@
       "file": "008_costume.model3.json",
       "provider": "chart",
       "model": "adv_live2d_miyako_014_child_casual_spring_01",
-      "manifest": "https://assets.bdon.moe/chart-site/models/adv_live2d_miyako_014_child_casual_spring_01.json"
+      "manifest": "https://assets.bdon.moe/chart-site/models/adv_live2d_miyako_014_child_casual_spring_01.json",
+      "viewerexFollowup": [
+        "costumeRestore"
+      ]
     },
     {
       "file": "009_costume.model3.json",
       "provider": "chart",
       "model": "adv_live2d_miyako_014_tracksuit_01",
-      "manifest": "https://assets.bdon.moe/chart-site/models/adv_live2d_miyako_014_tracksuit_01.json"
+      "manifest": "https://assets.bdon.moe/chart-site/models/adv_live2d_miyako_014_tracksuit_01.json",
+      "viewerexFollowup": [
+        "costumeRestore"
+      ]
     },
     {
       "file": "010_costume.model.json",
@@ -72,7 +78,11 @@
         "id": "PARAM_IMPORT",
         "value": 20.2,
         "files": 650
-      }
+      },
+      "viewerexFollowup": [
+        "lipSync",
+        "costumeRestore"
+      ]
     }
   ],
   "assets": {
@@ -6569,6 +6579,96 @@
     ],
     "assets/motions/community_57fc1de07f28cef79c827a17.mtn": [
       "archive-sha256:18e4d0674ecb879f12fd4315c182197c8987db7301d6ec497c8a52a17a26dd16#0B梦限大-一体模/藤都子/常服/motions/uika/nf01.mtn"
+    ],
+    "assets/motions/voice_mouth_336610a06400434f2aa7ba08.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_18_035.wav#sha256=c56dab2f0144698ae44834cb2a8ae8c331a9cd1543e6c5f0f2357f338f77c1ab"
+    ],
+    "assets/motions/voice_mouth_f373ae60f90cfbb5b5b7a947.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_10_151.wav#sha256=6774f1977c6b20af784ddeb130916e4ccc3af5ecb0c39d25c14dbd60039712ca"
+    ],
+    "assets/motions/voice_mouth_4984488ddbf539131badd04c.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_16_245.wav#sha256=713f7adda4404198dd3af8ac76906f60162a6514238d38e44fefbcb9de9820db"
+    ],
+    "assets/motions/voice_mouth_c946b7ecfc633ef85a5e8af2.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_14_010.wav#sha256=82b56ae3744728f8e3c1f6f6adf4de00303e020085177294d4dbdc7339923afd"
+    ],
+    "assets/motions/voice_mouth_77f80de03381cb477828b355.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_19_189.wav#sha256=a97ec1704aa2f8f12be184e5e75cc55dda8ecf42f83d4c3ca948ea4af6b05fc8"
+    ],
+    "assets/motions/voice_mouth_4545c75e7db6fdf2d68500ff.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_039.wav#sha256=11eb97d08d06dc0e7e34727b9faed57d87220ab43bb41a4e7b3a788bb3e3c856"
+    ],
+    "assets/motions/voice_mouth_6139974f82a92c14dbd185f3.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_025.wav#sha256=b4abc8927fbc5db1f456004d1986b91209cd322c3f67a9efce2c9c709d78e079"
+    ],
+    "assets/motions/voice_mouth_ce0e0c80541b3b88471db45a.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_14_023.wav#sha256=5443c0de198460bab581f5f07a42384cf2951018484d7380b176a7a69b630359"
+    ],
+    "assets/motions/voice_mouth_0f37dc27e4fa4a347d88e1c0.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_050.wav#sha256=9f69bc5f543d16b6f65a56164ddbbf1855f986348cf671c7c92b81dec859bdbe"
+    ],
+    "assets/motions/voice_mouth_5dcf2270bec0a3ad66e1a1f0.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_03_140.wav#sha256=248b3d7289012d6ad4d2f1c3291708f2d1ed6c7962b9464b512f0ae4acfea7ad"
+    ],
+    "assets/motions/voice_mouth_5cedb02aad4aab85e71b2c0d.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_03_119.wav#sha256=8c66e8fb2d72e5be7d76544bd50b20ccef12b88145d762a80bbaa3df842d1972"
+    ],
+    "assets/motions/voice_mouth_78a7502a1897074d9021db5f.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_04_001.wav#sha256=2e0d45e0c7415fe6f98d91a78406371e99de1bb740640c67339c82a17f6efc06"
+    ],
+    "assets/motions/voice_mouth_440c69b33c4a3694eff8ce9a.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_09_117.wav#sha256=b0be92d232674c0c8b1ee7c2c1010e6284babdd668aa243f6f9715c89a3eabfa"
+    ],
+    "assets/motions/voice_mouth_3241a1f230b11882df3a68d3.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_16_252.wav#sha256=76e57dc3c3e638ee2b78578fb67a0ba92a764af78eba54c89c1569044ea5c034"
+    ],
+    "assets/motions/voice_mouth_05bf311c73003864332e1426.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_051.wav#sha256=441af68a423195f61d87f263a5e03c471c70ab83e3fe26a491b7fe8ccde89791"
+    ],
+    "assets/motions/voice_mouth_1474a73ebbbf40af6f8100af.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_04_084.wav#sha256=511ea3c2d4f910a240a33e0ed948a682206bc10d89cda70a2b9ee9e7717c9679"
+    ],
+    "assets/motions/voice_mouth_aa069c5a8bae56624fcb96ac.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_08_113.wav#sha256=c09b15eaa28eac240f49a3d2270bb625fa55a18aa686c90044617bf6aa735e9c"
+    ],
+    "assets/motions/voice_mouth_4cc20abe34bc6022831b120a.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_08_120.wav#sha256=1b78ca3daeb23a2ae40591fae6263735d2c79ff9b292053f712ffcac9ed40420"
+    ],
+    "assets/motions/voice_mouth_8da077ad9ff0c51ee55888bf.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_11_088.wav#sha256=e04ef1e1d2af4db28686bf3e95eff948aa1dc3a66bf9fb08aae5834172826586"
+    ],
+    "assets/motions/voice_mouth_ad3dcd5f02abed3c98391d1c.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_11_090.wav#sha256=968fcf970264f0808a7d9e949124587fc165d7d8642d6c23c7fb7fc0e2bc0b04"
+    ],
+    "assets/motions/voice_mouth_9ec31bff82d0ed7c16b6a117.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_13_110.wav#sha256=2b34de810b3c3f250f4a640aae1f6ef47b5a4dfaf7f057cd3a988e543e1b1d4c"
+    ],
+    "assets/motions/voice_mouth_a4287be660606fdc6d472498.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_012.wav#sha256=c5eeb645818673f450e53d86d6dcc40b82ec049648823c96e84e3ca009e82530"
+    ],
+    "assets/motions/voice_mouth_bd5e5f87f20bd40cd4daa32e.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_08_106.wav#sha256=0643e0409e0b23bd73ee5965b3f627091bde0b13b675fa800c27e9ce50ff5705"
+    ],
+    "assets/motions/voice_mouth_e16e1d6f554fa35439977c40.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_13_109.wav#sha256=b3285e61ad4c26a8cb2b705f3c920d63f6f8b1043054734b0514686dda3b618e"
+    ],
+    "assets/motions/voice_mouth_971032f45c48e881cdc97350.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_13_122.wav#sha256=620331e36a8f5f6fe07e54d413adb83732b189b2486de304e52e62835049fec2"
+    ],
+    "assets/motions/voice_mouth_a82dd8b867c9e32c43415fe9.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_14_022.wav#sha256=cc0754dadb05c0c338ae10a3c9b914a0a608eb0638f475e92ef8d4701edb5b0a"
+    ],
+    "assets/motions/voice_mouth_ca3c8723f1219759c81c48a0.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_17_049.wav#sha256=0132846ac680dbcb919ac019d9e7eb2e68cf5256806a170797ccf68696bf465b"
+    ],
+    "assets/motions/voice_mouth_746125a4acde8b9b87886d1c.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_04_075.wav#sha256=91785e3e6bad1c2faefcaae2aea8ebc7eb420f43e7c6054925c4e47da509e55a"
+    ],
+    "assets/motions/voice_mouth_a6fc54db110db74254032d72.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_10_147.wav#sha256=f6fcf84353ca4fb78ebf991c57aad37cfbbc505615a3eddb4052742f77248ab4"
+    ],
+    "assets/motions/voice_mouth_28c84ebffe20bfa888a1f5df.mtn": [
+      "derived-from:assets/voices/curated_adv_voice_yumemita_003_1_11_022.wav#sha256=c02adf0d5c6919e33fafd05c9270388c49b31cacdb8eee065138c28b2792fe5e"
     ]
   }
 }

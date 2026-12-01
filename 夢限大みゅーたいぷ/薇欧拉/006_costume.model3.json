@@ -9,7 +9,7 @@
     "CenterY": 2.7747
   },
   "FileReferences": {
-    "Moc": "assets/models/community_65b9f3d2e01292195aa9adae.moc3",
+    "Moc": "assets/models/viola_visible_53c6e3a92a48a27d3efc122f.moc3",
     "Textures": [
       "assets/textures/community_f89ff8de6b785ca660088986.png",
       "assets/textures/community_6dc908f63e24f6c08571be8d.png",
@@ -776,7 +776,7 @@
           "Priority": 9,
           "Interruptable": false,
           "Command": "stop_all_sounds; parameters unlock; parts unlock; animations unlock; clear_exp",
-          "PostCommand": "replace_tex 0 assets/textures/community_f89ff8de6b785ca660088986.png; replace_tex 1 assets/textures/community_6dc908f63e24f6c08571be8d.png; replace_tex 2 assets/textures/community_a2845113726edb78a10d8369.png; replace_tex 3 assets/textures/community_6ba6718018881302f689ebdd.png; replace_tex 4 assets/textures/community_43739c566e26fd7cb88f69d3.png; replace_tex 5 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 6 assets/textures/community_05994f09040b4bf576eac4f2.png; replace_tex 7 assets/textures/community_feef8ac55e4d3812c041147c.png; replace_tex 8 assets/textures/community_2cb7bef43e182a21e72d5ee0.png; replace_tex 9 assets/textures/community_f8dd4cb9d173372f3bb44761.png; replace_tex 10 assets/textures/community_8cda88119421feb5ec4f3b7c.png; replace_tex 11 assets/textures/community_903e9b5a65e684824341c4c0.png; replace_tex 12 assets/textures/community_f5564604cc24385c6e1f4eb8.png; replace_tex 13 assets/textures/community_9d0581f260cb94430db4a613.png; replace_tex 14 assets/textures/community_d5bca92d9ac623976e524fbf.png; replace_tex 15 assets/textures/community_bd95b8a4e26e58027a4c1835.png; replace_tex 16 assets/textures/community_134a3fdc436ce0aaec6c71f3.png; replace_tex 17 assets/textures/community_49af653be8d9b2ff271b202a.png; start_mtn ui_heart_boot#6",
+          "PostCommand": "start_mtn ui_heart_boot#6",
           "File": "assets/motions/273a47ba891a3bdf9b758a77009268dd.motion3.json",
           "FileLoop": true,
           "NextMtn": "Idle",

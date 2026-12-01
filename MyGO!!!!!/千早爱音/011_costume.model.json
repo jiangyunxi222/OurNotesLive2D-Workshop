@@ -1477,786 +1477,1056 @@
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_098.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cf94074969317ddb44099b7b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_074.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_282d7147aea70eac163a261a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_053.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_c5219c206c6235f00342f20f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_07_018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e7cca5abfdb55621661fde12.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_11_075.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_410ba10b96ce219602af9a9e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_101.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_a2de1f4939f39f72e7d58c85.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_event235-20-003.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_0fd0fc95a2b60ca0434e17d4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_044.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_da1e9f8d7ad7fb0049c6b958.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_event235-22-044.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_224c1f2d2df8775a97978bf1.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_event235-29-004.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_6279256b270b328ed504aff4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_event235-16-026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cca83812d3ab02d4f2d1673b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_118.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_3f101bc219a2557024001bc8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_event235-20-032.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_1169bedbdc17ac80f9dbd9ce.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_070.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_88f97f864a3d7b352635b55a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_c817215b5488db86b95fa363.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_14_020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_99c4a33f140e69a49648ac8d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_17_079.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_41b96c984d11b71261044791.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_adv_voice_mygo_001_exstory_1_01_001.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_c5bed066f65a1f9be6052697.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_event235-01-034.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_37ed777d9fe814df32a44d6f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_event235-05-030.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_1013fc03d6657bd4f08921fd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event235-21-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_540c54a7ec7281ae0e3d026d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_event235-39-038.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_38529528f1a9eb32752adb6f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_130.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_18b6f3f90d658a745656b970.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_01_036.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_b8ed9d04554b8af36d895400.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_07_019.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e23c9831f9b830abcf7afade.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_event235-21-021.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_f1087d4fffba5f6342cc8c55.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_event235-33-048.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5bc7a5ac54574825e2f19f25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_069.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e6303d061e2f05cde510f27e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_04_090.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_2a923c8016899bc6e39593da.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_10_033.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_21369aafebebc812a4637404.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_0#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_098.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我和小祥子聊过……\n小祥子说她『不知道CRYCHIC和Ave Mujica』"
+        "text": "我和小祥子聊过……\n小祥子说她『不知道CRYCHIC和Ave Mujica』",
+        "file": "assets/motions/voice_mouth_cf94074969317ddb44099b7b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_074.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小灯，就和爽世同学去组CRYCHIC吧"
+        "text": "小灯，就和爽世同学去组CRYCHIC吧",
+        "file": "assets/motions/voice_mouth_282d7147aea70eac163a261a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_053.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "诶？Mortis不就是……\n先说清楚，到底怎么回事？"
+        "text": "诶？Mortis不就是……\n先说清楚，到底怎么回事？",
+        "file": "assets/motions/voice_mouth_c5219c206c6235f00342f20f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_07_018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "（这个歌词，是前些天看到的『春日影』的……）"
+        "text": "（这个歌词，是前些天看到的『春日影』的……）",
+        "file": "assets/motions/voice_mouth_e7cca5abfdb55621661fde12.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_11_075.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "每次来排练，乐谱都不一样。\n就算想练，不是无视我就是挑我毛病"
+        "text": "每次来排练，乐谱都不一样。\n就算想练，不是无视我就是挑我毛病",
+        "file": "assets/motions/voice_mouth_410ba10b96ce219602af9a9e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_101.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "但是我能理解，这种想当作没发生过的心情。\n小祥子肯定也有——"
+        "text": "但是我能理解，这种想当作没发生过的心情。\n小祥子肯定也有——",
+        "file": "assets/motions/voice_mouth_a2de1f4939f39f72e7d58c85.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_event235-20-003.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "因为之前说了『要举办演出』嘛。\n至少要弹到这种水平吧"
+        "text": "因为之前说了『要举办演出』嘛。\n至少要弹到这种水平吧",
+        "file": "assets/motions/voice_mouth_0fd0fc95a2b60ca0434e17d4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_044.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "那个，小睦不要紧吗？\n都在传Mujica复活，感觉不太妙啊？"
+        "text": "那个，小睦不要紧吗？\n都在传Mujica复活，感觉不太妙啊？",
+        "file": "assets/motions/voice_mouth_da1e9f8d7ad7fb0049c6b958.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_event235-22-044.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "唔……我可能也说得有点过了。\n我们确实把很多事情都交给了她处理……"
+        "text": "唔……我可能也说得有点过了。\n我们确实把很多事情都交给了她处理……",
+        "file": "assets/motions/voice_mouth_224c1f2d2df8775a97978bf1.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_event235-29-004.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "爽世同学完全联系不上，\n连小乐奈都不来了……"
+        "text": "爽世同学完全联系不上，\n连小乐奈都不来了……",
+        "file": "assets/motions/voice_mouth_6279256b270b328ed504aff4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_event235-16-026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "不是，等一下。\n那首歌我只听过一次啊"
+        "text": "不是，等一下。\n那首歌我只听过一次啊",
+        "file": "assets/motions/voice_mouth_cca83812d3ab02d4f2d1673b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_118.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "反正小乐奈跑掉了，我们也没法彩排。\n舞台交给你们吧？"
+        "text": "反正小乐奈跑掉了，我们也没法彩排。\n舞台交给你们吧？",
+        "file": "assets/motions/voice_mouth_3f101bc219a2557024001bc8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_event235-20-032.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "诶嘿嘿，是吗？\n如果是这样，那新歌一写完我是不是就能弹了？"
+        "text": "诶嘿嘿，是吗？\n如果是这样，那新歌一写完我是不是就能弹了？",
+        "file": "assets/motions/voice_mouth_1169bedbdc17ac80f9dbd9ce.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_070.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "她妈妈是女演员森南，\n爸爸是笑星若叶对吧？"
+        "text": "她妈妈是女演员森南，\n爸爸是笑星若叶对吧？",
+        "file": "assets/motions/voice_mouth_88f97f864a3d7b352635b55a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "果然很在意。不仅是小睦，\n小祥子也哭了"
+        "text": "果然很在意。不仅是小睦，\n小祥子也哭了",
+        "file": "assets/motions/voice_mouth_c817215b5488db86b95fa363.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_14_020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "总之得先和爽世同学谈谈。\nRikki联系上她了吗？"
+        "text": "总之得先和爽世同学谈谈。\nRikki联系上她了吗？",
+        "file": "assets/motions/voice_mouth_99c4a33f140e69a49648ac8d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_17_079.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "听说了。我虽然很生气，\n但又觉得原来你也有人性的一面"
+        "text": "听说了。我虽然很生气，\n但又觉得原来你也有人性的一面",
+        "file": "assets/motions/voice_mouth_41b96c984d11b71261044791.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_adv_voice_mygo_001_exstory_1_01_001.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "啊，都已经这个时候了啊。\n今天录音室是订到下午三点对吧？"
+        "text": "啊，都已经这个时候了啊。\n今天录音室是订到下午三点对吧？",
+        "file": "assets/motions/voice_mouth_c5bed066f65a1f9be6052697.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_event235-01-034.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "（虽然转学的时间很奇怪，\n但入学应该没问题吧）"
+        "text": "（虽然转学的时间很奇怪，\n但入学应该没问题吧）",
+        "file": "assets/motions/voice_mouth_37ed777d9fe814df32a44d6f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_event235-05-030.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "对对，是帽带企鹅！\n你在活动室给我的创可贴上也有它呢"
+        "text": "对对，是帽带企鹅！\n你在活动室给我的创可贴上也有它呢",
+        "file": "assets/motions/voice_mouth_1013fc03d6657bd4f08921fd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event235-21-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "到底哪个是哪个，\n我都已经搞不清楚了……"
+        "text": "到底哪个是哪个，\n我都已经搞不清楚了……",
+        "file": "assets/motions/voice_mouth_540c54a7ec7281ae0e3d026d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_event235-39-038.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "奶奶……\n说起来，你给我拨片的时候也说了呢"
+        "text": "奶奶……\n说起来，你给我拨片的时候也说了呢",
+        "file": "assets/motions/voice_mouth_38529528f1a9eb32752adb6f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_130.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "不客气！\n小睦能用它演奏，我也很开心！"
+        "text": "不客气！\n小睦能用它演奏，我也很开心！",
+        "file": "assets/motions/voice_mouth_18b6f3f90d658a745656b970.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_01_036.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "（面试感觉还不错～\n初中的综评也不错，入学应该不成问题）"
+        "text": "（面试感觉还不错～\n初中的综评也不错，入学应该不成问题）",
+        "file": "assets/motions/voice_mouth_b8ed9d04554b8af36d895400.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_07_019.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小灯……\n心里有想法的话，还是说出来比较好哦"
+        "text": "小灯……\n心里有想法的话，还是说出来比较好哦",
+        "file": "assets/motions/voice_mouth_e23c9831f9b830abcf7afade.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_event235-21-021.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "原来是在等我们呀~！\n那就一起去练习吧！"
+        "text": "原来是在等我们呀~！\n那就一起去练习吧！",
+        "file": "assets/motions/voice_mouth_f1087d4fffba5f6342cc8c55.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_event235-33-048.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "是小灯说的哦。\n小爽世和我，都是迷路的孩子"
+        "text": "是小灯说的哦。\n小爽世和我，都是迷路的孩子",
+        "file": "assets/motions/voice_mouth_5bc7a5ac54574825e2f19f25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_069.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我都没注意到～\n小睦有时会上电视吧？"
+        "text": "我都没注意到～\n小睦有时会上电视吧？",
+        "file": "assets/motions/voice_mouth_e6303d061e2f05cde510f27e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_04_090.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我感觉得到，\n你玩乐队时真的很开心"
+        "text": "我感觉得到，\n你玩乐队时真的很开心",
+        "file": "assets/motions/voice_mouth_2a923c8016899bc6e39593da.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_10_033.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "说我逃避那件事。\n我转学进来的时间不是很奇怪吗？"
+        "text": "说我逃避那件事。\n我转学进来的时间不是很奇怪吗？",
+        "file": "assets/motions/voice_mouth_21369aafebebc812a4637404.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_1#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_098.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我和小祥子聊过……\n小祥子说她『不知道CRYCHIC和Ave Mujica』"
+        "text": "我和小祥子聊过……\n小祥子说她『不知道CRYCHIC和Ave Mujica』",
+        "file": "assets/motions/voice_mouth_cf94074969317ddb44099b7b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_074.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小灯，就和爽世同学去组CRYCHIC吧"
+        "text": "小灯，就和爽世同学去组CRYCHIC吧",
+        "file": "assets/motions/voice_mouth_282d7147aea70eac163a261a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_053.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "诶？Mortis不就是……\n先说清楚，到底怎么回事？"
+        "text": "诶？Mortis不就是……\n先说清楚，到底怎么回事？",
+        "file": "assets/motions/voice_mouth_c5219c206c6235f00342f20f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_07_018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "（这个歌词，是前些天看到的『春日影』的……）"
+        "text": "（这个歌词，是前些天看到的『春日影』的……）",
+        "file": "assets/motions/voice_mouth_e7cca5abfdb55621661fde12.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_11_075.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "每次来排练，乐谱都不一样。\n就算想练，不是无视我就是挑我毛病"
+        "text": "每次来排练，乐谱都不一样。\n就算想练，不是无视我就是挑我毛病",
+        "file": "assets/motions/voice_mouth_410ba10b96ce219602af9a9e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_101.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "但是我能理解，这种想当作没发生过的心情。\n小祥子肯定也有——"
+        "text": "但是我能理解，这种想当作没发生过的心情。\n小祥子肯定也有——",
+        "file": "assets/motions/voice_mouth_a2de1f4939f39f72e7d58c85.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_event235-20-003.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "因为之前说了『要举办演出』嘛。\n至少要弹到这种水平吧"
+        "text": "因为之前说了『要举办演出』嘛。\n至少要弹到这种水平吧",
+        "file": "assets/motions/voice_mouth_0fd0fc95a2b60ca0434e17d4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_09_044.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "那个，小睦不要紧吗？\n都在传Mujica复活，感觉不太妙啊？"
+        "text": "那个，小睦不要紧吗？\n都在传Mujica复活，感觉不太妙啊？",
+        "file": "assets/motions/voice_mouth_da1e9f8d7ad7fb0049c6b958.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_event235-22-044.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "唔……我可能也说得有点过了。\n我们确实把很多事情都交给了她处理……"
+        "text": "唔……我可能也说得有点过了。\n我们确实把很多事情都交给了她处理……",
+        "file": "assets/motions/voice_mouth_224c1f2d2df8775a97978bf1.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_event235-29-004.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "爽世同学完全联系不上，\n连小乐奈都不来了……"
+        "text": "爽世同学完全联系不上，\n连小乐奈都不来了……",
+        "file": "assets/motions/voice_mouth_6279256b270b328ed504aff4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_event235-16-026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "不是，等一下。\n那首歌我只听过一次啊"
+        "text": "不是，等一下。\n那首歌我只听过一次啊",
+        "file": "assets/motions/voice_mouth_cca83812d3ab02d4f2d1673b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_118.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "反正小乐奈跑掉了，我们也没法彩排。\n舞台交给你们吧？"
+        "text": "反正小乐奈跑掉了，我们也没法彩排。\n舞台交给你们吧？",
+        "file": "assets/motions/voice_mouth_3f101bc219a2557024001bc8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_event235-20-032.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "诶嘿嘿，是吗？\n如果是这样，那新歌一写完我是不是就能弹了？"
+        "text": "诶嘿嘿，是吗？\n如果是这样，那新歌一写完我是不是就能弹了？",
+        "file": "assets/motions/voice_mouth_1169bedbdc17ac80f9dbd9ce.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_070.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "她妈妈是女演员森南，\n爸爸是笑星若叶对吧？"
+        "text": "她妈妈是女演员森南，\n爸爸是笑星若叶对吧？",
+        "file": "assets/motions/voice_mouth_88f97f864a3d7b352635b55a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "果然很在意。不仅是小睦，\n小祥子也哭了"
+        "text": "果然很在意。不仅是小睦，\n小祥子也哭了",
+        "file": "assets/motions/voice_mouth_c817215b5488db86b95fa363.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_14_020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "总之得先和爽世同学谈谈。\nRikki联系上她了吗？"
+        "text": "总之得先和爽世同学谈谈。\nRikki联系上她了吗？",
+        "file": "assets/motions/voice_mouth_99c4a33f140e69a49648ac8d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_17_079.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "听说了。我虽然很生气，\n但又觉得原来你也有人性的一面"
+        "text": "听说了。我虽然很生气，\n但又觉得原来你也有人性的一面",
+        "file": "assets/motions/voice_mouth_41b96c984d11b71261044791.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_adv_voice_mygo_001_exstory_1_01_001.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "啊，都已经这个时候了啊。\n今天录音室是订到下午三点对吧？"
+        "text": "啊，都已经这个时候了啊。\n今天录音室是订到下午三点对吧？",
+        "file": "assets/motions/voice_mouth_c5bed066f65a1f9be6052697.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_event235-01-034.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "（虽然转学的时间很奇怪，\n但入学应该没问题吧）"
+        "text": "（虽然转学的时间很奇怪，\n但入学应该没问题吧）",
+        "file": "assets/motions/voice_mouth_37ed777d9fe814df32a44d6f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_event235-05-030.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "对对，是帽带企鹅！\n你在活动室给我的创可贴上也有它呢"
+        "text": "对对，是帽带企鹅！\n你在活动室给我的创可贴上也有它呢",
+        "file": "assets/motions/voice_mouth_1013fc03d6657bd4f08921fd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event235-21-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "到底哪个是哪个，\n我都已经搞不清楚了……"
+        "text": "到底哪个是哪个，\n我都已经搞不清楚了……",
+        "file": "assets/motions/voice_mouth_540c54a7ec7281ae0e3d026d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_event235-39-038.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "奶奶……\n说起来，你给我拨片的时候也说了呢"
+        "text": "奶奶……\n说起来，你给我拨片的时候也说了呢",
+        "file": "assets/motions/voice_mouth_38529528f1a9eb32752adb6f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_11_130.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "不客气！\n小睦能用它演奏，我也很开心！"
+        "text": "不客气！\n小睦能用它演奏，我也很开心！",
+        "file": "assets/motions/voice_mouth_18b6f3f90d658a745656b970.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_01_036.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "（面试感觉还不错～\n初中的综评也不错，入学应该不成问题）"
+        "text": "（面试感觉还不错～\n初中的综评也不错，入学应该不成问题）",
+        "file": "assets/motions/voice_mouth_b8ed9d04554b8af36d895400.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_07_019.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小灯……\n心里有想法的话，还是说出来比较好哦"
+        "text": "小灯……\n心里有想法的话，还是说出来比较好哦",
+        "file": "assets/motions/voice_mouth_e23c9831f9b830abcf7afade.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_event235-21-021.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "原来是在等我们呀~！\n那就一起去练习吧！"
+        "text": "原来是在等我们呀~！\n那就一起去练习吧！",
+        "file": "assets/motions/voice_mouth_f1087d4fffba5f6342cc8c55.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_event235-33-048.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "是小灯说的哦。\n小爽世和我，都是迷路的孩子"
+        "text": "是小灯说的哦。\n小爽世和我，都是迷路的孩子",
+        "file": "assets/motions/voice_mouth_5bc7a5ac54574825e2f19f25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_069.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我都没注意到～\n小睦有时会上电视吧？"
+        "text": "我都没注意到～\n小睦有时会上电视吧？",
+        "file": "assets/motions/voice_mouth_e6303d061e2f05cde510f27e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_04_090.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我感觉得到，\n你玩乐队时真的很开心"
+        "text": "我感觉得到，\n你玩乐队时真的很开心",
+        "file": "assets/motions/voice_mouth_2a923c8016899bc6e39593da.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_10_033.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_anon ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "说我逃避那件事。\n我转学进来的时间不是很奇怪吗？"
+        "text": "说我逃避那件事。\n我转学进来的时间不是很奇怪吗？",
+        "file": "assets/motions/voice_mouth_21369aafebebc812a4637404.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_run#6": [

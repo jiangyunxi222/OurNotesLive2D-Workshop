@@ -17165,786 +17165,1056 @@
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_047.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_3e5540d7d8db96cd76964d18.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_140.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_2ec85ca1e1885111dc2855c8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_017.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_34415b030e2482dcf26d2a71.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ba3bd9b8fd33445abb2f9949.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_006.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7f1c4dd5b7165bf63aa8e211.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_40277eae01e7e18bca62a57a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_076a5d18c4602e92158f7ced.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_077.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cb8bdbcda27576843c44f5c2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_214.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_88785dcb16c453c6aba13680.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_146.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_58b192a18c93ddd15e301631.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_177.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_883c0c5d17eecb004ac95d28.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_255.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_77046f186f9a77205786dff9.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_046.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_c452d4a4c504666bf4c3cd27.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_211.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_0c90064a359925533342348a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_177.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_c8b040df206e89e34d112c6e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_105.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ce3939b1c9ab028ed0701178.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_50f94c99dd6a2cb7bcc85ade.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_246.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_6961f3ab9c84a2f00c87f8b6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_230.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_a41a6761286121ea0615f7d2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_184.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_2f0b64d9113b14e385d18507.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_101.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_3d9829e7051fb8b629af8fa8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_108.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_180976e73a9c192f8f85cf1f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_191.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_b2b52f8d20b0b96ba5c31a0e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_076.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ed9d4924289d48bdd13abe73.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_04_205.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7dc47c278ec0a3f4bc61eefd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_137.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_14ad408f278a89bc7fef8065.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_004.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cacd538f2fd93c7bc99e75b4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_26fbe983bc70ba599b244d9f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_04_275.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_0f15a14a42f3dbd6efb0a51d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_205.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5a680c2c4b43b57944f319dd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_0#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_047.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "之前在铃鸣莱的演出也还没办庆功会，\n这次正好也能让都子同学和由乃同学休息一下"
+        "text": "之前在铃鸣莱的演出也还没办庆功会，\n这次正好也能让都子同学和由乃同学休息一下",
+        "file": "assets/motions/voice_mouth_3e5540d7d8db96cd76964d18.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_140.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "对不起！我在这里埋伏了一会儿。\n我从店外面看到了都子同学和薇欧拉……"
+        "text": "对不起！我在这里埋伏了一会儿。\n我从店外面看到了都子同学和薇欧拉……",
+        "file": "assets/motions/voice_mouth_2ec85ca1e1885111dc2855c8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_017.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "面对这样的我，是薇欧拉给我指明了道路。\n让我以好学生克蕾玛琪丝的身份……"
+        "text": "面对这样的我，是薇欧拉给我指明了道路。\n让我以好学生克蕾玛琪丝的身份……",
+        "file": "assets/motions/voice_mouth_34415b030e2482dcf26d2a71.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "吃了太多薇欧拉给的正确答案，\n自己喜欢的东西、想做的事……"
+        "text": "吃了太多薇欧拉给的正确答案，\n自己喜欢的东西、想做的事……",
+        "file": "assets/motions/voice_mouth_ba3bd9b8fd33445abb2f9949.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_006.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "因为由乃同学原来乐队的成员参与了作词，\n大家好像都很激动"
+        "text": "因为由乃同学原来乐队的成员参与了作词，\n大家好像都很激动",
+        "file": "assets/motions/voice_mouth_7f1c4dd5b7165bf63aa8e211.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "然后，薇欧拉会塞进来\n更甜美、更诱人的话语"
+        "text": "然后，薇欧拉会塞进来\n更甜美、更诱人的话语",
+        "file": "assets/motions/voice_mouth_40277eae01e7e18bca62a57a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "嗯，只是说作词作曲。\n由乃同学原来乐队的粉丝都很高兴"
+        "text": "嗯，只是说作词作曲。\n由乃同学原来乐队的粉丝都很高兴",
+        "file": "assets/motions/voice_mouth_076a5d18c4602e92158f7ced.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_077.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "都子同学就交给我，\n我会好好把薇欧拉的事说清楚"
+        "text": "都子同学就交给我，\n我会好好把薇欧拉的事说清楚",
+        "file": "assets/motions/voice_mouth_cb8bdbcda27576843c44f5c2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_214.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "都子同学只是被薇欧拉诱导着\n说出了那些话而已……"
+        "text": "都子同学只是被薇欧拉诱导着\n说出了那些话而已……",
+        "file": "assets/motions/voice_mouth_88785dcb16c453c6aba13680.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_146.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "『薇欧拉～受害者的心理过程与摆脱法～』！"
+        "text": "『薇欧拉～受害者的心理过程与摆脱法～』！",
+        "file": "assets/motions/voice_mouth_58b192a18c93ddd15e301631.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_177.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "啊，由乃同学，你不用换衣服吗？\n体育课……"
+        "text": "啊，由乃同学，你不用换衣服吗？\n体育课……",
+        "file": "assets/motions/voice_mouth_883c0c5d17eecb004ac95d28.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_255.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "是看到由乃同学帖子的人在传吧"
+        "text": "是看到由乃同学帖子的人在传吧",
+        "file": "assets/motions/voice_mouth_77046f186f9a77205786dff9.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_046.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小野乃，请放开由乃同学"
+        "text": "小野乃，请放开由乃同学",
+        "file": "assets/motions/voice_mouth_c452d4a4c504666bf4c3cd27.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_211.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "虽然已经把薇欧拉的事都告诉过她了……"
+        "text": "虽然已经把薇欧拉的事都告诉过她了……",
+        "file": "assets/motions/voice_mouth_0c90064a359925533342348a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_177.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "这是由乃同学教会我的啊？"
+        "text": "这是由乃同学教会我的啊？",
+        "file": "assets/motions/voice_mouth_c8b040df206e89e34d112c6e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_105.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "由、由乃同学！如果停止呼吸了该怎么办！？"
+        "text": "由、由乃同学！如果停止呼吸了该怎么办！？",
+        "file": "assets/motions/voice_mouth_ce3939b1c9ab028ed0701178.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "和由乃同学、都子同学很像呢"
+        "text": "和由乃同学、都子同学很像呢",
+        "file": "assets/motions/voice_mouth_50f94c99dd6a2cb7bcc85ade.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_246.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "结果经纪人小姐说，由乃同学离家出走了"
+        "text": "结果经纪人小姐说，由乃同学离家出走了",
+        "file": "assets/motions/voice_mouth_6961f3ab9c84a2f00c87f8b6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_230.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "然后，关于由乃同学的事"
+        "text": "然后，关于由乃同学的事",
+        "file": "assets/motions/voice_mouth_a41a6761286121ea0615f7d2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_184.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "由乃同学，要来点肉吗"
+        "text": "由乃同学，要来点肉吗",
+        "file": "assets/motions/voice_mouth_2f0b64d9113b14e385d18507.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_101.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "无论是帮助我的恩情，还是各位接纳我的恩情，\n不管发生什么，我都有去报答的决心"
+        "text": "无论是帮助我的恩情，还是各位接纳我的恩情，\n不管发生什么，我都有去报答的决心",
+        "file": "assets/motions/voice_mouth_3d9829e7051fb8b629af8fa8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_108.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "别人怎么说我都无所谓，\n但加入组合的公告方式不当的话，MewType可能会被炎上……"
+        "text": "别人怎么说我都无所谓，\n但加入组合的公告方式不当的话，MewType可能会被炎上……",
+        "file": "assets/motions/voice_mouth_180976e73a9c192f8f85cf1f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_191.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "周日看《魔法露露》，\n周一听小阿拉蕾聊观后感，这一套组合是我当时很期待的事"
+        "text": "周日看《魔法露露》，\n周一听小阿拉蕾聊观后感，这一套组合是我当时很期待的事",
+        "file": "assets/motions/voice_mouth_b2b52f8d20b0b96ba5c31a0e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_076.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "提升肺活量可以提升歌唱技巧，\n增加体力的话就能多唱激烈的曲子，\n歌单的选择范围也会扩大吧？"
+        "text": "提升肺活量可以提升歌唱技巧，\n增加体力的话就能多唱激烈的曲子，\n歌单的选择范围也会扩大吧？",
+        "file": "assets/motions/voice_mouth_ed9d4924289d48bdd13abe73.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_04_205.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "抱歉，因为版权许可的问题，\n换歌单很困难"
+        "text": "抱歉，因为版权许可的问题，\n换歌单很困难",
+        "file": "assets/motions/voice_mouth_7dc47c278ec0a3f4bc61eefd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_137.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "（这次我下定决心，一定要守护小阿拉蕾。\n为此，我能做的事情就是——）"
+        "text": "（这次我下定决心，一定要守护小阿拉蕾。\n为此，我能做的事情就是——）",
+        "file": "assets/motions/voice_mouth_14ad408f278a89bc7fef8065.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_004.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "明明还没到解禁期，合作曲的\n制作人员名单好像已经传开了……"
+        "text": "明明还没到解禁期，合作曲的\n制作人员名单好像已经传开了……",
+        "file": "assets/motions/voice_mouth_cacd538f2fd93c7bc99e75b4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "所以我觉得今天的庆功会\n顺路来这个水族馆很合适"
+        "text": "所以我觉得今天的庆功会\n顺路来这个水族馆很合适",
+        "file": "assets/motions/voice_mouth_26fbe983bc70ba599b244d9f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_04_275.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "熊是个胆小鬼。是个懦夫。\n耳廓狐失去了一切——"
+        "text": "熊是个胆小鬼。是个懦夫。\n耳廓狐失去了一切——",
+        "file": "assets/motions/voice_mouth_0f15a14a42f3dbd6efb0a51d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_205.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_manual_voice_finished_11#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小阿拉蕾你说过吧，\n那上面记录了至今为止各种各样的话"
+        "text": "小阿拉蕾你说过吧，\n那上面记录了至今为止各种各样的话",
+        "file": "assets/motions/voice_mouth_5a680c2c4b43b57944f319dd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_1#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_047.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "之前在铃鸣莱的演出也还没办庆功会，\n这次正好也能让都子同学和由乃同学休息一下"
+        "text": "之前在铃鸣莱的演出也还没办庆功会，\n这次正好也能让都子同学和由乃同学休息一下",
+        "file": "assets/motions/voice_mouth_3e5540d7d8db96cd76964d18.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_140.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "对不起！我在这里埋伏了一会儿。\n我从店外面看到了都子同学和薇欧拉……"
+        "text": "对不起！我在这里埋伏了一会儿。\n我从店外面看到了都子同学和薇欧拉……",
+        "file": "assets/motions/voice_mouth_2ec85ca1e1885111dc2855c8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_017.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "面对这样的我，是薇欧拉给我指明了道路。\n让我以好学生克蕾玛琪丝的身份……"
+        "text": "面对这样的我，是薇欧拉给我指明了道路。\n让我以好学生克蕾玛琪丝的身份……",
+        "file": "assets/motions/voice_mouth_34415b030e2482dcf26d2a71.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "吃了太多薇欧拉给的正确答案，\n自己喜欢的东西、想做的事……"
+        "text": "吃了太多薇欧拉给的正确答案，\n自己喜欢的东西、想做的事……",
+        "file": "assets/motions/voice_mouth_ba3bd9b8fd33445abb2f9949.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_006.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "因为由乃同学原来乐队的成员参与了作词，\n大家好像都很激动"
+        "text": "因为由乃同学原来乐队的成员参与了作词，\n大家好像都很激动",
+        "file": "assets/motions/voice_mouth_7f1c4dd5b7165bf63aa8e211.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "然后，薇欧拉会塞进来\n更甜美、更诱人的话语"
+        "text": "然后，薇欧拉会塞进来\n更甜美、更诱人的话语",
+        "file": "assets/motions/voice_mouth_40277eae01e7e18bca62a57a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "嗯，只是说作词作曲。\n由乃同学原来乐队的粉丝都很高兴"
+        "text": "嗯，只是说作词作曲。\n由乃同学原来乐队的粉丝都很高兴",
+        "file": "assets/motions/voice_mouth_076a5d18c4602e92158f7ced.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_077.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "都子同学就交给我，\n我会好好把薇欧拉的事说清楚"
+        "text": "都子同学就交给我，\n我会好好把薇欧拉的事说清楚",
+        "file": "assets/motions/voice_mouth_cb8bdbcda27576843c44f5c2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_214.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "都子同学只是被薇欧拉诱导着\n说出了那些话而已……"
+        "text": "都子同学只是被薇欧拉诱导着\n说出了那些话而已……",
+        "file": "assets/motions/voice_mouth_88785dcb16c453c6aba13680.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_146.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "『薇欧拉～受害者的心理过程与摆脱法～』！"
+        "text": "『薇欧拉～受害者的心理过程与摆脱法～』！",
+        "file": "assets/motions/voice_mouth_58b192a18c93ddd15e301631.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_177.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "啊，由乃同学，你不用换衣服吗？\n体育课……"
+        "text": "啊，由乃同学，你不用换衣服吗？\n体育课……",
+        "file": "assets/motions/voice_mouth_883c0c5d17eecb004ac95d28.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_255.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "是看到由乃同学帖子的人在传吧"
+        "text": "是看到由乃同学帖子的人在传吧",
+        "file": "assets/motions/voice_mouth_77046f186f9a77205786dff9.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_046.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小野乃，请放开由乃同学"
+        "text": "小野乃，请放开由乃同学",
+        "file": "assets/motions/voice_mouth_c452d4a4c504666bf4c3cd27.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_211.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "虽然已经把薇欧拉的事都告诉过她了……"
+        "text": "虽然已经把薇欧拉的事都告诉过她了……",
+        "file": "assets/motions/voice_mouth_0c90064a359925533342348a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_177.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "这是由乃同学教会我的啊？"
+        "text": "这是由乃同学教会我的啊？",
+        "file": "assets/motions/voice_mouth_c8b040df206e89e34d112c6e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_105.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "由、由乃同学！如果停止呼吸了该怎么办！？"
+        "text": "由、由乃同学！如果停止呼吸了该怎么办！？",
+        "file": "assets/motions/voice_mouth_ce3939b1c9ab028ed0701178.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "和由乃同学、都子同学很像呢"
+        "text": "和由乃同学、都子同学很像呢",
+        "file": "assets/motions/voice_mouth_50f94c99dd6a2cb7bcc85ade.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_246.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "结果经纪人小姐说，由乃同学离家出走了"
+        "text": "结果经纪人小姐说，由乃同学离家出走了",
+        "file": "assets/motions/voice_mouth_6961f3ab9c84a2f00c87f8b6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_230.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "然后，关于由乃同学的事"
+        "text": "然后，关于由乃同学的事",
+        "file": "assets/motions/voice_mouth_a41a6761286121ea0615f7d2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_184.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "由乃同学，要来点肉吗"
+        "text": "由乃同学，要来点肉吗",
+        "file": "assets/motions/voice_mouth_2f0b64d9113b14e385d18507.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_101.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "无论是帮助我的恩情，还是各位接纳我的恩情，\n不管发生什么，我都有去报答的决心"
+        "text": "无论是帮助我的恩情，还是各位接纳我的恩情，\n不管发生什么，我都有去报答的决心",
+        "file": "assets/motions/voice_mouth_3d9829e7051fb8b629af8fa8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_108.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "别人怎么说我都无所谓，\n但加入组合的公告方式不当的话，MewType可能会被炎上……"
+        "text": "别人怎么说我都无所谓，\n但加入组合的公告方式不当的话，MewType可能会被炎上……",
+        "file": "assets/motions/voice_mouth_180976e73a9c192f8f85cf1f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_191.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "周日看《魔法露露》，\n周一听小阿拉蕾聊观后感，这一套组合是我当时很期待的事"
+        "text": "周日看《魔法露露》，\n周一听小阿拉蕾聊观后感，这一套组合是我当时很期待的事",
+        "file": "assets/motions/voice_mouth_b2b52f8d20b0b96ba5c31a0e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_076.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "提升肺活量可以提升歌唱技巧，\n增加体力的话就能多唱激烈的曲子，\n歌单的选择范围也会扩大吧？"
+        "text": "提升肺活量可以提升歌唱技巧，\n增加体力的话就能多唱激烈的曲子，\n歌单的选择范围也会扩大吧？",
+        "file": "assets/motions/voice_mouth_ed9d4924289d48bdd13abe73.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_04_205.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "抱歉，因为版权许可的问题，\n换歌单很困难"
+        "text": "抱歉，因为版权许可的问题，\n换歌单很困难",
+        "file": "assets/motions/voice_mouth_7dc47c278ec0a3f4bc61eefd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_137.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "（这次我下定决心，一定要守护小阿拉蕾。\n为此，我能做的事情就是——）"
+        "text": "（这次我下定决心，一定要守护小阿拉蕾。\n为此，我能做的事情就是——）",
+        "file": "assets/motions/voice_mouth_14ad408f278a89bc7fef8065.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_004.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "明明还没到解禁期，合作曲的\n制作人员名单好像已经传开了……"
+        "text": "明明还没到解禁期，合作曲的\n制作人员名单好像已经传开了……",
+        "file": "assets/motions/voice_mouth_cacd538f2fd93c7bc99e75b4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "所以我觉得今天的庆功会\n顺路来这个水族馆很合适"
+        "text": "所以我觉得今天的庆功会\n顺路来这个水族馆很合适",
+        "file": "assets/motions/voice_mouth_26fbe983bc70ba599b244d9f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_04_275.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "熊是个胆小鬼。是个懦夫。\n耳廓狐失去了一切——"
+        "text": "熊是个胆小鬼。是个懦夫。\n耳廓狐失去了一切——",
+        "file": "assets/motions/voice_mouth_0f15a14a42f3dbd6efb0a51d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_205.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_ritsu ws_voice_finished_11#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小阿拉蕾你说过吧，\n那上面记录了至今为止各种各样的话"
+        "text": "小阿拉蕾你说过吧，\n那上面记录了至今为止各种各样的话",
+        "file": "assets/motions/voice_mouth_5a680c2c4b43b57944f319dd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_run#6": [

@@ -3158,786 +3158,1056 @@
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_075.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_bc182c8407956e303d74c07c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_059.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ad827d3ebe2c701819659555.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_061.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cceff1e7aa9e0918c346444c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_056.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_4f1b67ba2a2abc7c65af5b25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_045.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_b70e390045057708aac8d7d2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_047.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e05e9f3c9808cf36d7dc1da3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_02_040.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_677390d8e6e9f7f8ffb59f1c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_847a24ed2496546da36dc465.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_039.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_da948c77cddad44288f3b728.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_095.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_10d23884c462f21685b0a788.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_106.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ddaae4d970a2a95f1e5c09f6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_090.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_acef835505e63e83f5ec3f19.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_093.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_eb58988e78181fa19a3f40b5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_mujica_002_exstory_1_02_014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_3fa2ff4d95b49479af35e773.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_053.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_0d68530fcee003401db206bb.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_214.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_4d0fc77d1f135cb7768d919e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_141.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5cf2fdc91432f21ea6c12b31.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_event235-31-037.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5c4b241eaf9585c0c4620864.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_066.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7f22aacbd7eca417fa012e4b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_230.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e17a3507db5c078b653fc49a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event235-38-054.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_3be960652c7b16f7e5d3bf23.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_021.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_eb66082ff10b70dbd2309826.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_16_027.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_4f124b934ea5e3fc6e070665.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_158.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7b59c845140406793bad7a8a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_126.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_494b2a4f3868aa482662e404.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_120.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7dacd8a561951a9d052b17c0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7be2397a53ddddb6abadb88a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_149.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_bcbee9ae6a304acd1fd1a347.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_02_057.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7a44f96b789af00281edddd7.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_055.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_0f1a24f939f7ba5e9489a009.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_0#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_075.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "这首歌不对。这不是CRYCHIC的歌。\n是小灯现在的乐队MyGO!!!!!的歌才对"
+        "text": "这首歌不对。这不是CRYCHIC的歌。\n是小灯现在的乐队MyGO!!!!!的歌才对",
+        "file": "assets/motions/voice_mouth_bc182c8407956e303d74c07c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_059.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我听说，小祥想复活CRYCHIC"
+        "text": "我听说，小祥想复活CRYCHIC",
+        "file": "assets/motions/voice_mouth_ad827d3ebe2c701819659555.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_061.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "嗯……我想问问CRYCHIC的事。这个"
+        "text": "嗯……我想问问CRYCHIC的事。这个",
+        "file": "assets/motions/voice_mouth_cceff1e7aa9e0918c346444c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_056.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "等等！你们两个要组CRYCHIC吗？"
+        "text": "等等！你们两个要组CRYCHIC吗？",
+        "file": "assets/motions/voice_mouth_4f1b67ba2a2abc7c65af5b25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_045.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "刚才的话让我好感动。\n这让我感觉到，你真的很在乎Ave Mujica"
+        "text": "刚才的话让我好感动。\n这让我感觉到，你真的很在乎Ave Mujica",
+        "file": "assets/motions/voice_mouth_b70e390045057708aac8d7d2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_047.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "才刚刚出道就有了这么高的人气，\n小祥果然很厉害"
+        "text": "才刚刚出道就有了这么高的人气，\n小祥果然很厉害",
+        "file": "assets/motions/voice_mouth_e05e9f3c9808cf36d7dc1da3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_02_040.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "每次看到你发给我的信息，我总能获得勇气。\n出道刚定下来时你发给我的信息"
+        "text": "每次看到你发给我的信息，我总能获得勇气。\n出道刚定下来时你发给我的信息",
+        "file": "assets/motions/voice_mouth_677390d8e6e9f7f8ffb59f1c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小睦。好厉害啊！观众们也都很惊讶。\n没想到你能演得那么震撼——"
+        "text": "小睦。好厉害啊！观众们也都很惊讶。\n没想到你能演得那么震撼——",
+        "file": "assets/motions/voice_mouth_847a24ed2496546da36dc465.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_039.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小祥也好厉害啊！立刻就做出了反应。\n多亏了你靠即兴表演接住，之后才没出岔子"
+        "text": "小祥也好厉害啊！立刻就做出了反应。\n多亏了你靠即兴表演接住，之后才没出岔子",
+        "file": "assets/motions/voice_mouth_da948c77cddad44288f3b728.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_095.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "对了，要不要一起吃甜甜圈？\n有好多种口味呢，巧克力味的、草莓味的"
+        "text": "对了，要不要一起吃甜甜圈？\n有好多种口味呢，巧克力味的、草莓味的",
+        "file": "assets/motions/voice_mouth_10d23884c462f21685b0a788.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_106.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我知道这是我的任性。但我还是\n想复活Ave Mujica！"
+        "text": "我知道这是我的任性。但我还是\n想复活Ave Mujica！",
+        "file": "assets/motions/voice_mouth_ddaae4d970a2a95f1e5c09f6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_090.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小海铃去送小睦回家了。\n小若麦也有点不一样了……"
+        "text": "小海铃去送小睦回家了。\n小若麦也有点不一样了……",
+        "file": "assets/motions/voice_mouth_acef835505e63e83f5ec3f19.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_093.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "阁楼我没动过。\n如果觉得局促，我们可以搬到更宽敞的地方去，我——"
+        "text": "阁楼我没动过。\n如果觉得局促，我们可以搬到更宽敞的地方去，我——",
+        "file": "assets/motions/voice_mouth_eb58988e78181fa19a3f40b5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_mujica_002_exstory_1_02_014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "不过我能理解她的心情。这么棒的游轮，我也是第一次坐。\n我们也稍微去逛逛吧？"
+        "text": "不过我能理解她的心情。这么棒的游轮，我也是第一次坐。\n我们也稍微去逛逛吧？",
+        "file": "assets/motions/voice_mouth_3fa2ff4d95b49479af35e773.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_053.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "谢谢你选择Ave Mujica……谢谢你接受了我……\n我真的好幸福"
+        "text": "谢谢你选择Ave Mujica……谢谢你接受了我……\n我真的好幸福",
+        "file": "assets/motions/voice_mouth_0d68530fcee003401db206bb.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_214.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "家太远的话，住我家不行吗？\n我家离这里很近，只要你家里人不担心"
+        "text": "家太远的话，住我家不行吗？\n我家离这里很近，只要你家里人不担心",
+        "file": "assets/motions/voice_mouth_4d0fc77d1f135cb7768d919e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_141.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "感觉用歌就能传达出去呢。\n哪怕是难以说清楚的事。诗也比话语，更能传达心意"
+        "text": "感觉用歌就能传达出去呢。\n哪怕是难以说清楚的事。诗也比话语，更能传达心意",
+        "file": "assets/motions/voice_mouth_5cf2fdc91432f21ea6c12b31.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_event235-31-037.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我觉得歌可以传达心情呢。\n即使是无法用语言表达的事。歌比语言更能传达心情"
+        "text": "我觉得歌可以传达心情呢。\n即使是无法用语言表达的事。歌比语言更能传达心情",
+        "file": "assets/motions/voice_mouth_5c4b241eaf9585c0c4620864.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_066.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "（小祥……看起来好幸福……\n这种表情，在Ave Mujica的时候——）"
+        "text": "（小祥……看起来好幸福……\n这种表情，在Ave Mujica的时候——）",
+        "file": "assets/motions/voice_mouth_7f22aacbd7eca417fa012e4b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_230.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小睦的吉他是乐曲的关键，\n我一个人填不上……"
+        "text": "小睦的吉他是乐曲的关键，\n我一个人填不上……",
+        "file": "assets/motions/voice_mouth_e17a3507db5c078b653fc49a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event235-38-054.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "不用在意哦。\n你知道sumimi，我很开心"
+        "text": "不用在意哦。\n你知道sumimi，我很开心",
+        "file": "assets/motions/voice_mouth_3be960652c7b16f7e5d3bf23.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_021.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我不会让Mujica解散的。\n成员退出就意味着解散"
+        "text": "我不会让Mujica解散的。\n成员退出就意味着解散",
+        "file": "assets/motions/voice_mouth_eb66082ff10b70dbd2309826.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_16_027.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "小祥，来组Ave Mujica吧？\n我们一直在一起吧……！"
+        "text": "小祥，来组Ave Mujica吧？\n我们一直在一起吧……！",
+        "file": "assets/motions/voice_mouth_4f124b934ea5e3fc6e070665.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_158.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "『不能去别墅』\n为什么母亲只对我如此叮嘱呢"
+        "text": "『不能去别墅』\n为什么母亲只对我如此叮嘱呢",
+        "file": "assets/motions/voice_mouth_7b59c845140406793bad7a8a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_126.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我之前还以为在东京看不见星星，\n当初找到时吓了一跳呢"
+        "text": "我之前还以为在东京看不见星星，\n当初找到时吓了一跳呢",
+        "file": "assets/motions/voice_mouth_494b2a4f3868aa482662e404.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_120.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "为了请各位来宾见证美妙的梦想，我们会努力的"
+        "text": "为了请各位来宾见证美妙的梦想，我们会努力的",
+        "file": "assets/motions/voice_mouth_7dacd8a561951a9d052b17c0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "『长大以后，我要当偶像！\n我一定要去东京发展！』"
+        "text": "『长大以后，我要当偶像！\n我一定要去东京发展！』",
+        "file": "assets/motions/voice_mouth_7be2397a53ddddb6abadb88a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_149.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我说我是小祥在岛上交的朋友初华，\n他就立刻明白了"
+        "text": "我说我是小祥在岛上交的朋友初华，\n他就立刻明白了",
+        "file": "assets/motions/voice_mouth_bcbee9ae6a304acd1fd1a347.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_02_057.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "是啊。然后我们碰到了大蜘蛛，\n你吓得哇哇大叫"
+        "text": "是啊。然后我们碰到了大蜘蛛，\n你吓得哇哇大叫",
+        "file": "assets/motions/voice_mouth_7a44f96b789af00281edddd7.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_055.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_manual_voice_finished_12#9",
         "priority": 9,
         "interruptable": true,
-        "text": "这根本不算负担啦。\n不如说能帮我转换心情……不对"
+        "text": "这根本不算负担啦。\n不如说能帮我转换心情……不对",
+        "file": "assets/motions/voice_mouth_0f1a24f939f7ba5e9489a009.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_1#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_075.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "这首歌不对。这不是CRYCHIC的歌。\n是小灯现在的乐队MyGO!!!!!的歌才对"
+        "text": "这首歌不对。这不是CRYCHIC的歌。\n是小灯现在的乐队MyGO!!!!!的歌才对",
+        "file": "assets/motions/voice_mouth_bc182c8407956e303d74c07c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_059.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我听说，小祥想复活CRYCHIC"
+        "text": "我听说，小祥想复活CRYCHIC",
+        "file": "assets/motions/voice_mouth_ad827d3ebe2c701819659555.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_061.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "嗯……我想问问CRYCHIC的事。这个"
+        "text": "嗯……我想问问CRYCHIC的事。这个",
+        "file": "assets/motions/voice_mouth_cceff1e7aa9e0918c346444c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_056.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "等等！你们两个要组CRYCHIC吗？"
+        "text": "等等！你们两个要组CRYCHIC吗？",
+        "file": "assets/motions/voice_mouth_4f1b67ba2a2abc7c65af5b25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_045.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "刚才的话让我好感动。\n这让我感觉到，你真的很在乎Ave Mujica"
+        "text": "刚才的话让我好感动。\n这让我感觉到，你真的很在乎Ave Mujica",
+        "file": "assets/motions/voice_mouth_b70e390045057708aac8d7d2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_047.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "才刚刚出道就有了这么高的人气，\n小祥果然很厉害"
+        "text": "才刚刚出道就有了这么高的人气，\n小祥果然很厉害",
+        "file": "assets/motions/voice_mouth_e05e9f3c9808cf36d7dc1da3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_02_040.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "每次看到你发给我的信息，我总能获得勇气。\n出道刚定下来时你发给我的信息"
+        "text": "每次看到你发给我的信息，我总能获得勇气。\n出道刚定下来时你发给我的信息",
+        "file": "assets/motions/voice_mouth_677390d8e6e9f7f8ffb59f1c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_026.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小睦。好厉害啊！观众们也都很惊讶。\n没想到你能演得那么震撼——"
+        "text": "小睦。好厉害啊！观众们也都很惊讶。\n没想到你能演得那么震撼——",
+        "file": "assets/motions/voice_mouth_847a24ed2496546da36dc465.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_039.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小祥也好厉害啊！立刻就做出了反应。\n多亏了你靠即兴表演接住，之后才没出岔子"
+        "text": "小祥也好厉害啊！立刻就做出了反应。\n多亏了你靠即兴表演接住，之后才没出岔子",
+        "file": "assets/motions/voice_mouth_da948c77cddad44288f3b728.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_04_095.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "对了，要不要一起吃甜甜圈？\n有好多种口味呢，巧克力味的、草莓味的"
+        "text": "对了，要不要一起吃甜甜圈？\n有好多种口味呢，巧克力味的、草莓味的",
+        "file": "assets/motions/voice_mouth_10d23884c462f21685b0a788.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_106.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我知道这是我的任性。但我还是\n想复活Ave Mujica！"
+        "text": "我知道这是我的任性。但我还是\n想复活Ave Mujica！",
+        "file": "assets/motions/voice_mouth_ddaae4d970a2a95f1e5c09f6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_090.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小海铃去送小睦回家了。\n小若麦也有点不一样了……"
+        "text": "小海铃去送小睦回家了。\n小若麦也有点不一样了……",
+        "file": "assets/motions/voice_mouth_acef835505e63e83f5ec3f19.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_093.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "阁楼我没动过。\n如果觉得局促，我们可以搬到更宽敞的地方去，我——"
+        "text": "阁楼我没动过。\n如果觉得局促，我们可以搬到更宽敞的地方去，我——",
+        "file": "assets/motions/voice_mouth_eb58988e78181fa19a3f40b5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_adv_voice_mujica_002_exstory_1_02_014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "不过我能理解她的心情。这么棒的游轮，我也是第一次坐。\n我们也稍微去逛逛吧？"
+        "text": "不过我能理解她的心情。这么棒的游轮，我也是第一次坐。\n我们也稍微去逛逛吧？",
+        "file": "assets/motions/voice_mouth_3fa2ff4d95b49479af35e773.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_17_053.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "谢谢你选择Ave Mujica……谢谢你接受了我……\n我真的好幸福"
+        "text": "谢谢你选择Ave Mujica……谢谢你接受了我……\n我真的好幸福",
+        "file": "assets/motions/voice_mouth_0d68530fcee003401db206bb.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_03_214.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "家太远的话，住我家不行吗？\n我家离这里很近，只要你家里人不担心"
+        "text": "家太远的话，住我家不行吗？\n我家离这里很近，只要你家里人不担心",
+        "file": "assets/motions/voice_mouth_4d0fc77d1f135cb7768d919e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_141.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "感觉用歌就能传达出去呢。\n哪怕是难以说清楚的事。诗也比话语，更能传达心意"
+        "text": "感觉用歌就能传达出去呢。\n哪怕是难以说清楚的事。诗也比话语，更能传达心意",
+        "file": "assets/motions/voice_mouth_5cf2fdc91432f21ea6c12b31.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_event235-31-037.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我觉得歌可以传达心情呢。\n即使是无法用语言表达的事。歌比语言更能传达心情"
+        "text": "我觉得歌可以传达心情呢。\n即使是无法用语言表达的事。歌比语言更能传达心情",
+        "file": "assets/motions/voice_mouth_5c4b241eaf9585c0c4620864.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_14_066.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "（小祥……看起来好幸福……\n这种表情，在Ave Mujica的时候——）"
+        "text": "（小祥……看起来好幸福……\n这种表情，在Ave Mujica的时候——）",
+        "file": "assets/motions/voice_mouth_7f22aacbd7eca417fa012e4b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_230.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小睦的吉他是乐曲的关键，\n我一个人填不上……"
+        "text": "小睦的吉他是乐曲的关键，\n我一个人填不上……",
+        "file": "assets/motions/voice_mouth_e17a3507db5c078b653fc49a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event235-38-054.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "不用在意哦。\n你知道sumimi，我很开心"
+        "text": "不用在意哦。\n你知道sumimi，我很开心",
+        "file": "assets/motions/voice_mouth_3be960652c7b16f7e5d3bf23.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_021.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我不会让Mujica解散的。\n成员退出就意味着解散"
+        "text": "我不会让Mujica解散的。\n成员退出就意味着解散",
+        "file": "assets/motions/voice_mouth_eb66082ff10b70dbd2309826.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_16_027.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "小祥，来组Ave Mujica吧？\n我们一直在一起吧……！"
+        "text": "小祥，来组Ave Mujica吧？\n我们一直在一起吧……！",
+        "file": "assets/motions/voice_mouth_4f124b934ea5e3fc6e070665.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_158.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "『不能去别墅』\n为什么母亲只对我如此叮嘱呢"
+        "text": "『不能去别墅』\n为什么母亲只对我如此叮嘱呢",
+        "file": "assets/motions/voice_mouth_7b59c845140406793bad7a8a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_16_126.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我之前还以为在东京看不见星星，\n当初找到时吓了一跳呢"
+        "text": "我之前还以为在东京看不见星星，\n当初找到时吓了一跳呢",
+        "file": "assets/motions/voice_mouth_494b2a4f3868aa482662e404.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_05_120.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "为了请各位来宾见证美妙的梦想，我们会努力的"
+        "text": "为了请各位来宾见证美妙的梦想，我们会努力的",
+        "file": "assets/motions/voice_mouth_7dacd8a561951a9d052b17c0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "『长大以后，我要当偶像！\n我一定要去东京发展！』"
+        "text": "『长大以后，我要当偶像！\n我一定要去东京发展！』",
+        "file": "assets/motions/voice_mouth_7be2397a53ddddb6abadb88a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_18_149.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我说我是小祥在岛上交的朋友初华，\n他就立刻明白了"
+        "text": "我说我是小祥在岛上交的朋友初华，\n他就立刻明白了",
+        "file": "assets/motions/voice_mouth_bcbee9ae6a304acd1fd1a347.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_02_057.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "是啊。然后我们碰到了大蜘蛛，\n你吓得哇哇大叫"
+        "text": "是啊。然后我们碰到了大蜘蛛，\n你吓得哇哇大叫",
+        "file": "assets/motions/voice_mouth_7a44f96b789af00281edddd7.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_01_055.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_uika ws_voice_finished_12#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "这根本不算负担啦。\n不如说能帮我转换心情……不对"
+        "text": "这根本不算负担啦。\n不如说能帮我转换心情……不对",
+        "file": "assets/motions/voice_mouth_0f1a24f939f7ba5e9489a009.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_run#6": [

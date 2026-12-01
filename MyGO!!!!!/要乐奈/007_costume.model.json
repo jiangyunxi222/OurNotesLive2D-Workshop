@@ -17165,786 +17165,1056 @@
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_066.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_75a4bb83f021af1b47a7ec25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_19_062.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_fd9544387651056b7eba1d47.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_event235-32-020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_7cd8181503554f2d2c22906c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_event240-06-015.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5ee37afd78f561df1c27c32b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_19_061.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_d374f2fef5b85ca9c52b9ee8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_event235-16-058.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_35bd3360aa497ee132f4ecf3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_event286-05-033.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_95bc7e3ab17a5d01395a2915.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_17_011.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_52d2fd6aea7456cd5f94d0fd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_event286-05-040.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_8af7df9e6857e5a95d0276ea.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_event235-37-017.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cd9d71e8a62a3ab1938efc75.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_event235-39-041.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_04520eb6f8bf621c690fb95f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_event240-06-063.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_cab09abeb2e079b6c502e648.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_event240-01-028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_9cbaf7e9f29e97285b3fdffb.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_event240-06-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ce6bdf3e963ed9cce3878007.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_event240-07-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_fd2ecf65370730c7f9a6c2e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_event235-26-012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_6fbd10a5d39183cda51b6054.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_event235-37-010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_25b39ca30b4e47654006f491.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_event307-01-007.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5da1ba6e622872d196b51451.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_event235-16-038.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_387451a9ef8712e54b1af591.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_event235-16-056.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e502409469bb672ad8e6196a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event253-07-018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_65e80c7631d442b6aa4c86b8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_event286-07-008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e48a42dadcbc52abce46bbf5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_18_012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_d3a9a8e1d0f7e818ccbc4227.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_event235-20-052.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_5d3ea6ccbb9b68560d93366b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_event307-05-020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_8ca58ec6842179d508e495e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_133.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_60a91abde56891432273e5f5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_event235-32-019.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_9b955da5e6db4a0deed64e18.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_event286-06-018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_60ba5dcf13d836f0c23ff5e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_event286-07-010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_6f8e436fc1ec42f5e7d8f838.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_048.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
-        "interruptable": true
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_4e1c91d8708a607924afe356.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_0#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_066.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "它说喜欢Mortis"
+        "text": "它说喜欢Mortis",
+        "file": "assets/motions/voice_mouth_75a4bb83f021af1b47a7ec25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_19_062.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "不过，她说过，\n总会有人再创造新的归宿"
+        "text": "不过，她说过，\n总会有人再创造新的归宿",
+        "file": "assets/motions/voice_mouth_fd9544387651056b7eba1d47.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_event235-32-020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "灯的演出，已经开始了。\n快点"
+        "text": "灯的演出，已经开始了。\n快点",
+        "file": "assets/motions/voice_mouth_7cd8181503554f2d2c22906c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_event240-06-015.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "每天。直到奶奶落锁为止，一直"
+        "text": "每天。直到奶奶落锁为止，一直",
+        "file": "assets/motions/voice_mouth_5ee37afd78f561df1c27c32b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_19_061.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我以为它会存在一辈子。\n但现在没有了"
+        "text": "我以为它会存在一辈子。\n但现在没有了",
+        "file": "assets/motions/voice_mouth_d374f2fef5b85ca9c52b9ee8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_event235-16-058.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "可是，这里有一个\n有趣的女人"
+        "text": "可是，这里有一个\n有趣的女人",
+        "file": "assets/motions/voice_mouth_35bd3360aa497ee132f4ecf3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_event286-05-033.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我不去。我要在SPACE弹一辈子吉他"
+        "text": "我不去。我要在SPACE弹一辈子吉他",
+        "file": "assets/motions/voice_mouth_95bc7e3ab17a5d01395a2915.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_17_011.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "灯的演出要开始了。\n来打鼓"
+        "text": "灯的演出要开始了。\n来打鼓",
+        "file": "assets/motions/voice_mouth_52d2fd6aea7456cd5f94d0fd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_event286-05-040.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "别人不懂吉他，也不懂我的心情"
+        "text": "别人不懂吉他，也不懂我的心情",
+        "file": "assets/motions/voice_mouth_8af7df9e6857e5a95d0276ea.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_event235-37-017.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "缺了一块。\n最好不要用那个弹了"
+        "text": "缺了一块。\n最好不要用那个弹了",
+        "file": "assets/motions/voice_mouth_cd9d71e8a62a3ab1938efc75.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_event235-39-041.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "以前开过LIVEHOUSE。\n『SPACE』"
+        "text": "以前开过LIVEHOUSE。\n『SPACE』",
+        "file": "assets/motions/voice_mouth_04520eb6f8bf621c690fb95f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_event240-06-063.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "如果不认真的话，会被人骂吗？"
+        "text": "如果不认真的话，会被人骂吗？",
+        "file": "assets/motions/voice_mouth_cab09abeb2e079b6c502e648.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_event240-01-028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "之前的演出很开心……还不办演出吗？"
+        "text": "之前的演出很开心……还不办演出吗？",
+        "file": "assets/motions/voice_mouth_9cbaf7e9f29e97285b3fdffb.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_event240-06-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "像呼吸一样平常"
+        "text": "像呼吸一样平常",
+        "file": "assets/motions/voice_mouth_ce6bdf3e963ed9cce3878007.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_event240-07-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "……！\n社团的点心……这个很好吃。我要"
+        "text": "……！\n社团的点心……这个很好吃。我要",
+        "file": "assets/motions/voice_mouth_fd2ecf65370730c7f9a6c2e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_event235-26-012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我吃了抹茶芭菲，所以没事"
+        "text": "我吃了抹茶芭菲，所以没事",
+        "file": "assets/motions/voice_mouth_6fbd10a5d39183cda51b6054.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_event235-37-010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "荞麦面。\n从便利店买来的"
+        "text": "荞麦面。\n从便利店买来的",
+        "file": "assets/motions/voice_mouth_25b39ca30b4e47654006f491.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_event307-01-007.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "哼、哼哼、哼哼、哼哼哼……♪"
+        "text": "哼、哼哼、哼哼、哼哼哼……♪",
+        "file": "assets/motions/voice_mouth_5da1ba6e622872d196b51451.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_event235-16-038.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我弹吉他。\n乐谱是这个吗？"
+        "text": "我弹吉他。\n乐谱是这个吗？",
+        "file": "assets/motions/voice_mouth_387451a9ef8712e54b1af591.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_event235-16-056.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "都是些无聊的女人"
+        "text": "都是些无聊的女人",
+        "file": "assets/motions/voice_mouth_e502409469bb672ad8e6196a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event253-07-018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我还想多吃点抹茶点心"
+        "text": "我还想多吃点抹茶点心",
+        "file": "assets/motions/voice_mouth_65e80c7631d442b6aa4c86b8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_event286-07-008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "没有演出所以不去"
+        "text": "没有演出所以不去",
+        "file": "assets/motions/voice_mouth_e48a42dadcbc52abce46bbf5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_18_012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "下次演出是什么时候？\n我要演出"
+        "text": "下次演出是什么时候？\n我要演出",
+        "file": "assets/motions/voice_mouth_d3a9a8e1d0f7e818ccbc4227.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_event235-20-052.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "玩乐队。给我看乐谱"
+        "text": "玩乐队。给我看乐谱",
+        "file": "assets/motions/voice_mouth_5d3ea6ccbb9b68560d93366b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_event307-05-020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "结束了，就是结束了"
+        "text": "结束了，就是结束了",
+        "file": "assets/motions/voice_mouth_8ca58ec6842179d508e495e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_133.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "哼……有趣的女孩子"
+        "text": "哼……有趣的女孩子",
+        "file": "assets/motions/voice_mouth_60a91abde56891432273e5f5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_event235-32-019.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "Rikki，来敲鼓"
+        "text": "Rikki，来敲鼓",
+        "file": "assets/motions/voice_mouth_9b955da5e6db4a0deed64e18.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_event286-06-018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "（明明那里最好）"
+        "text": "（明明那里最好）",
+        "file": "assets/motions/voice_mouth_60ba5dcf13d836f0c23ff5e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_event286-07-010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "乐队的曲子都会弹了"
+        "text": "乐队的曲子都会弹了",
+        "file": "assets/motions/voice_mouth_6f8e436fc1ec42f5e7d8f838.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_048.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_manual_voice_finished_7#9",
         "priority": 9,
         "interruptable": true,
-        "text": "我得走了，拜拜"
+        "text": "我得走了，拜拜",
+        "file": "assets/motions/voice_mouth_4e1c91d8708a607924afe356.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_1_1#2": [
       {
         "name": "voice_0",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_066.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "它说喜欢Mortis"
+        "text": "它说喜欢Mortis",
+        "file": "assets/motions/voice_mouth_75a4bb83f021af1b47a7ec25.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_1",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_19_062.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "不过，她说过，\n总会有人再创造新的归宿"
+        "text": "不过，她说过，\n总会有人再创造新的归宿",
+        "file": "assets/motions/voice_mouth_fd9544387651056b7eba1d47.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_2",
         "sound": "assets/voices/curated_event235-32-020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "灯的演出，已经开始了。\n快点"
+        "text": "灯的演出，已经开始了。\n快点",
+        "file": "assets/motions/voice_mouth_7cd8181503554f2d2c22906c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_3",
         "sound": "assets/voices/curated_event240-06-015.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "每天。直到奶奶落锁为止，一直"
+        "text": "每天。直到奶奶落锁为止，一直",
+        "file": "assets/motions/voice_mouth_5ee37afd78f561df1c27c32b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_4",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_19_061.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我以为它会存在一辈子。\n但现在没有了"
+        "text": "我以为它会存在一辈子。\n但现在没有了",
+        "file": "assets/motions/voice_mouth_d374f2fef5b85ca9c52b9ee8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_5",
         "sound": "assets/voices/curated_event235-16-058.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "可是，这里有一个\n有趣的女人"
+        "text": "可是，这里有一个\n有趣的女人",
+        "file": "assets/motions/voice_mouth_35bd3360aa497ee132f4ecf3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_6",
         "sound": "assets/voices/curated_event286-05-033.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我不去。我要在SPACE弹一辈子吉他"
+        "text": "我不去。我要在SPACE弹一辈子吉他",
+        "file": "assets/motions/voice_mouth_95bc7e3ab17a5d01395a2915.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_7",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_17_011.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "灯的演出要开始了。\n来打鼓"
+        "text": "灯的演出要开始了。\n来打鼓",
+        "file": "assets/motions/voice_mouth_52d2fd6aea7456cd5f94d0fd.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_8",
         "sound": "assets/voices/curated_event286-05-040.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "别人不懂吉他，也不懂我的心情"
+        "text": "别人不懂吉他，也不懂我的心情",
+        "file": "assets/motions/voice_mouth_8af7df9e6857e5a95d0276ea.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_9",
         "sound": "assets/voices/curated_event235-37-017.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "缺了一块。\n最好不要用那个弹了"
+        "text": "缺了一块。\n最好不要用那个弹了",
+        "file": "assets/motions/voice_mouth_cd9d71e8a62a3ab1938efc75.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_10",
         "sound": "assets/voices/curated_event235-39-041.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "以前开过LIVEHOUSE。\n『SPACE』"
+        "text": "以前开过LIVEHOUSE。\n『SPACE』",
+        "file": "assets/motions/voice_mouth_04520eb6f8bf621c690fb95f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_11",
         "sound": "assets/voices/curated_event240-06-063.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "如果不认真的话，会被人骂吗？"
+        "text": "如果不认真的话，会被人骂吗？",
+        "file": "assets/motions/voice_mouth_cab09abeb2e079b6c502e648.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_12",
         "sound": "assets/voices/curated_event240-01-028.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "之前的演出很开心……还不办演出吗？"
+        "text": "之前的演出很开心……还不办演出吗？",
+        "file": "assets/motions/voice_mouth_9cbaf7e9f29e97285b3fdffb.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_13",
         "sound": "assets/voices/curated_event240-06-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "像呼吸一样平常"
+        "text": "像呼吸一样平常",
+        "file": "assets/motions/voice_mouth_ce6bdf3e963ed9cce3878007.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_14",
         "sound": "assets/voices/curated_event240-07-014.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "……！\n社团的点心……这个很好吃。我要"
+        "text": "……！\n社团的点心……这个很好吃。我要",
+        "file": "assets/motions/voice_mouth_fd2ecf65370730c7f9a6c2e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_15",
         "sound": "assets/voices/curated_event235-26-012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我吃了抹茶芭菲，所以没事"
+        "text": "我吃了抹茶芭菲，所以没事",
+        "file": "assets/motions/voice_mouth_6fbd10a5d39183cda51b6054.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_16",
         "sound": "assets/voices/curated_event235-37-010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "荞麦面。\n从便利店买来的"
+        "text": "荞麦面。\n从便利店买来的",
+        "file": "assets/motions/voice_mouth_25b39ca30b4e47654006f491.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_17",
         "sound": "assets/voices/curated_event307-01-007.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "哼、哼哼、哼哼、哼哼哼……♪"
+        "text": "哼、哼哼、哼哼、哼哼哼……♪",
+        "file": "assets/motions/voice_mouth_5da1ba6e622872d196b51451.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_18",
         "sound": "assets/voices/curated_event235-16-038.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我弹吉他。\n乐谱是这个吗？"
+        "text": "我弹吉他。\n乐谱是这个吗？",
+        "file": "assets/motions/voice_mouth_387451a9ef8712e54b1af591.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_19",
         "sound": "assets/voices/curated_event235-16-056.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "都是些无聊的女人"
+        "text": "都是些无聊的女人",
+        "file": "assets/motions/voice_mouth_e502409469bb672ad8e6196a.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_20",
         "sound": "assets/voices/curated_event253-07-018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我还想多吃点抹茶点心"
+        "text": "我还想多吃点抹茶点心",
+        "file": "assets/motions/voice_mouth_65e80c7631d442b6aa4c86b8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_21",
         "sound": "assets/voices/curated_event286-07-008.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "没有演出所以不去"
+        "text": "没有演出所以不去",
+        "file": "assets/motions/voice_mouth_e48a42dadcbc52abce46bbf5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_22",
         "sound": "assets/voices/curated_adv_voice_mygo_001_1_18_012.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "下次演出是什么时候？\n我要演出"
+        "text": "下次演出是什么时候？\n我要演出",
+        "file": "assets/motions/voice_mouth_d3a9a8e1d0f7e818ccbc4227.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_23",
         "sound": "assets/voices/curated_event235-20-052.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "玩乐队。给我看乐谱"
+        "text": "玩乐队。给我看乐谱",
+        "file": "assets/motions/voice_mouth_5d3ea6ccbb9b68560d93366b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_24",
         "sound": "assets/voices/curated_event307-05-020.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "结束了，就是结束了"
+        "text": "结束了，就是结束了",
+        "file": "assets/motions/voice_mouth_8ca58ec6842179d508e495e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_25",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_15_133.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "哼……有趣的女孩子"
+        "text": "哼……有趣的女孩子",
+        "file": "assets/motions/voice_mouth_60a91abde56891432273e5f5.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_26",
         "sound": "assets/voices/curated_event235-32-019.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "Rikki，来敲鼓"
+        "text": "Rikki，来敲鼓",
+        "file": "assets/motions/voice_mouth_9b955da5e6db4a0deed64e18.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_27",
         "sound": "assets/voices/curated_event286-06-018.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "（明明那里最好）"
+        "text": "（明明那里最好）",
+        "file": "assets/motions/voice_mouth_60ba5dcf13d836f0c23ff5e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_28",
         "sound": "assets/voices/curated_event286-07-010.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "乐队的曲子都会弹了"
+        "text": "乐队的曲子都会弹了",
+        "file": "assets/motions/voice_mouth_6f8e436fc1ec42f5e7d8f838.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       },
       {
         "name": "voice_29",
         "sound": "assets/voices/curated_adv_voice_mujica_002_1_08_048.wav",
-        "command": "lip_sync enforce",
+        "command": "lip_sync disable",
         "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_rana ws_voice_finished_7#9; start_mtn ws_voice_gap#7",
         "priority": 9,
         "interruptable": true,
-        "text": "我得走了，拜拜"
+        "text": "我得走了，拜拜",
+        "file": "assets/motions/voice_mouth_4e1c91d8708a607924afe356.mtn",
+        "fade_in": 0,
+        "fade_out": 80
       }
     ],
     "ws_voice_run#6": [
