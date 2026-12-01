@@ -497,7 +497,7 @@
       "restore_costume": [
         {
           "Name": "restore_001",
-          "Command": "add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 001_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -511,7 +511,7 @@
         },
         {
           "Name": "restore_002",
-          "Command": "add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 002_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -525,7 +525,7 @@
         },
         {
           "Name": "restore_003",
-          "Command": "add_submodel 001_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 003_menu.model.json; add_submodel 003_costume.model.json 1; add_submodel 003_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -539,7 +539,7 @@
         },
         {
           "Name": "restore_004",
-          "Command": "add_submodel 001_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 004_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -553,7 +553,7 @@
         },
         {
           "Name": "restore_005",
-          "Command": "add_submodel 001_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 005_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -4273,7 +4273,19 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 2"
+          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 3",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
         }
       ],
       "ws_open_menu_2#9": [
@@ -4282,7 +4294,19 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_002 ws_menu_mark_open#6; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 002_menu.model.json 2"
+          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_002 ws_menu_mark_open#6; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 002_menu.model.json 3",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
         }
       ],
       "ws_close_menu#6": [
@@ -4712,7 +4736,19 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_003 ws_menu_mark_open#6; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 003_menu.model.json 2"
+          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_003 ws_menu_mark_open#6; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 003_menu.model.json 3",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
         }
       ],
       "carrier_switch_003": [
@@ -5061,7 +5097,19 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_004 ws_menu_mark_open#6; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 004_menu.model.json 2"
+          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_004 ws_menu_mark_open#6; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 004_menu.model.json 3",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
         }
       ],
       "carrier_switch_004": [
@@ -5410,7 +5458,19 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_005 ws_menu_mark_open#6; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 005_menu.model.json 2"
+          "Command": "start_mtn ournotes_l2d_carrier_viola_costume_005 ws_menu_mark_open#6; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 005_menu.model.json 3",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 5"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ]
         }
       ]
     }
