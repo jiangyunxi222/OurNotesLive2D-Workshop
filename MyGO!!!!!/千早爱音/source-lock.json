@@ -83,9 +83,16 @@
           "萝莉爱/4前发/live_event_253_ur/model.json",
           "萝莉爱/5手臂/school_summer-2023/model.json"
         ],
+        "drawSequence": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
         "visibleModelLayersInSource": 5,
-        "mergedMeshCount": 206,
-        "removedTransparentMeshes": 1128,
+        "mergedMeshCount": 201,
+        "removedTransparentMeshes": 1133,
         "textureSlots": 10,
         "clippingGroups": 13,
         "sharedActionGroups": 44,
@@ -114,6 +121,17 @@
           ]
         ],
         "eyeDonor": [],
+        "removedMeshIds": {
+          "0": [
+            "D_PSD.162",
+            "D_PSD.163",
+            "D_PSD.174",
+            "D_PSD.175"
+          ],
+          "2": [
+            "D_PSD.00"
+          ]
+        },
         "physicsTargetsWithConflicts": [
           [
             "PARAM_CLOTHES_A"
@@ -126,7 +144,21 @@
           ]
         ],
         "originalSha256": "f027a5ff1930bb3476b8305e30230f3b7d916e67a249804092de737f878fdf01",
-        "derivedModelSha256": "a3ddb4411efbcb29ea5fc3dc070a3c41eeeab8156a0ecbe1397989fba6a929a9"
+        "derivedModelSha256": "1d91adf8e3491fa3522f6664ae36d94ebe46029e5790f372a2eccdb32e3be005",
+        "crownCoverage": {
+          "removedMeshes": [
+            "L00_D_PSD.162",
+            "L00_D_PSD.163",
+            "L00_D_PSD.174",
+            "L00_D_PSD.175",
+            "L02_D_PSD.00"
+          ]
+        }
+      },
+      "alignedMotionParameter": {
+        "id": "PARAM_IMPORT",
+        "value": 3.173,
+        "files": 44
       }
     }
   ],
@@ -2945,6 +2977,141 @@
     ],
     "assets/expressions/community_fc6bab95dd8a97953fef118b.json": [
       "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#fc6bab95dd8a97953fef118b54c8b1e98e710149ca4391bcd1b3fbcabca05a0b.json"
+    ],
+    "assets/motions/community_adc5c860357aae2b02d75319.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#0074be42c0b7e9940fc7840761faac534dce2433bc8204e081988ab6f398bae2.mtn"
+    ],
+    "assets/motions/community_e112c1db325118d6d93ba6af.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#06b100b6d9bb58cef9fd57d81c603b8dd4707d495b37151fbe9ca598360c6686.mtn"
+    ],
+    "assets/motions/community_451b67828364c2aeaacc8e63.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#0f9be57d6ed2f17711f5366e8a7cc7641a69f3048ad60d75c14cf5e4ee790c3e.mtn"
+    ],
+    "assets/motions/community_978d671ff326246a395c6c9b.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#14096ab346fb9a881f8d11be750e250e2f28ed573d86336cb6524a48d57dcb70.mtn"
+    ],
+    "assets/motions/community_4647db7b040f2f13900e74a5.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#1f7b75fb8ed09a7571202e8b1e3a2f1ba4f5d1bb1ab93ee200130e5fdf582090.mtn"
+    ],
+    "assets/motions/community_9dd419ba0ecdb168ef21f855.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#20b8ed3709d5be8705ab0a331f8b71db0734d849363625bb4a2c982d7dfb332e.mtn"
+    ],
+    "assets/motions/community_9084fb4f2a7cccf0d4e78afb.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#25333dfa964ad2be12b94c01e58dbf77ecff15123b269ea04233074c4b1de757.mtn"
+    ],
+    "assets/motions/community_bef874d5a936489e07915d89.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#382e194705d8f42a25aa22c8825826f798b6e3f104d2942fa0043db8b25e6783.mtn"
+    ],
+    "assets/motions/community_9b66d9fb779ac31fc1cb8752.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#471aaa670265eec592e2dd120a2b0a9f4fe04bfff712ebb24da2378507971b7f.mtn"
+    ],
+    "assets/motions/community_4a85cdc52dc234073224558c.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#51af28234b75f09c4564834441a8b4fe96cda8e264ebed7ed8334cfa4c66060f.mtn"
+    ],
+    "assets/motions/community_c851f9a875a8330df62318c3.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#5e7ba070e4307a06ad56e316a261f417ff44474fdb9c98d8165e35e6a3d88db2.mtn"
+    ],
+    "assets/motions/community_d9ea0edf0976efbc60129562.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#6dc8938301ebaeea753f56b033fada1446fdc9dc98ac369c09f081e64fbe46a3.mtn"
+    ],
+    "assets/motions/community_3b9f19e552401e79a2746f66.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#6f6c5f778c018f33cbdf3748bd99e703b8efc01096834c909074e756ef54aa48.mtn"
+    ],
+    "assets/motions/community_31dc52dc7fb44813df5bc93a.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#717bee5d7625d7117c4e63fe0b48a10eae813653914b5311290ec4cdae2641a2.mtn"
+    ],
+    "assets/motions/community_d450115071c09b3a738c2e54.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#72b5dc1c7616a7371a06be564ac013f7ca3c618060b3189abb4717afa1d6554b.mtn"
+    ],
+    "assets/motions/community_85d114ee307b3058b4c48135.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#7f05174968d88aa9019bc19a5a415e0a3933570423f3d6fed0efbb7cff4100d6.mtn"
+    ],
+    "assets/motions/community_a6c78768ec22f3a83463cd0e.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#83a5b27a1cb349350e341b0211d0209b742700a377ab135787caffefc07dcd0c.mtn"
+    ],
+    "assets/motions/community_99535d886f53edff02c79834.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#8660314b6635a614a5721946fb404fe2f5836e32c94530ce432d25bdca2f357b.mtn"
+    ],
+    "assets/motions/community_a05f04e8e8567cdb80e5f6b5.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#8c4da6936719a3c5a4f40a249562acbc3903631c86808894aafb91673890652c.mtn"
+    ],
+    "assets/motions/community_6c0fbb7e580e6e779a69a84a.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#8ed04b95a4b6b543d00e33037f866bdf52ed72b6d096ccfad92a3466311ae3bb.mtn"
+    ],
+    "assets/motions/community_1bc61d5aca251ed022bf1fff.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#94e88743005916e27a5106372b7dc2327febd50894fea537cf2d215c29ed10ca.mtn"
+    ],
+    "assets/motions/community_72b8ad8adb08c60b1309cd7e.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#990a38f216ee878301c582c9f5bf3f4b787965714c1491fe38eca1af5a75b346.mtn"
+    ],
+    "assets/motions/community_cc472c8f5c10b9f5ca1f45ed.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#a29e22e54b0734727ca7fcc91f957c8e39690b48b59f107da8702812fc38837d.mtn"
+    ],
+    "assets/motions/community_431162525f1b2d06d493c1a8.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#a31b803abd7789b143b6be5afb285d9adc3e086031befdccf522f4e24e1fb4f1.mtn"
+    ],
+    "assets/motions/community_fac41b9551e67ab8fa90f8a6.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#ae0b1238f5b7e33393ca3fe39c090cd6ca1893ec5868e629b436b1e2b1e17ac7.mtn"
+    ],
+    "assets/motions/community_2bf3b8f6323e423a042b803b.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#b4a15474051558b130882056f2f5fe43050c0736e894fda09fe67a327f8c9f10.mtn"
+    ],
+    "assets/motions/community_cfb6c19fc512ad20dc041896.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#b93aacd7c9ccfbcf9c98645cc395d77301a4d41d9918810ad7b85ef55627a606.mtn"
+    ],
+    "assets/motions/community_d654822e53244e8284e4f3aa.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#bae33cbeb07c067e4c9eb3bb68ecf7e59adac0dcc31a105e355b98045c108741.mtn"
+    ],
+    "assets/motions/community_d0f107108938509688260f12.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#bbbf5f0135c4b1c46959d0820dcd0b7227bdbe22df7a8085b24b78830312a77d.mtn"
+    ],
+    "assets/motions/community_5215bdfb5596c1c9ba10ba69.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#c05d00611beb97975a3e80a4a0424b66c02dd9905155bc215cbcf8d365147ac3.mtn"
+    ],
+    "assets/motions/community_04181c66c78db8f12a6c5c48.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#c4ed90a803d0655f18b5c6e0949eff930e2871021ff585c221fd9fa2282efc23.mtn"
+    ],
+    "assets/motions/community_e786f448c16e6f6006c6dc07.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#c876c3c1b517674fd6b9ca821b4a572426430b5724de22c87de8a9ae068ce73a.mtn"
+    ],
+    "assets/motions/community_a63e36876eb23bec4227aa8a.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#cdf63301527750f6aec3ff54d39ebdf67d561aae7ad1c64dedf81ea5c1699153.mtn"
+    ],
+    "assets/motions/community_d77e80e80289da6c88a905eb.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#d0be6d55ad0e06d78759c2a1ba77a9c610bc308e28c288b66ed37df21b939461.mtn"
+    ],
+    "assets/motions/community_5afb83b965871678da1afedc.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#d1003697f4d89d389077216378b6cd425f493c914b4e72af6bb4214b89e8cda5.mtn"
+    ],
+    "assets/motions/community_07fe04a52d8615f8f220f8d5.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#d60649df166e863e0564d53587a9b0235b314527d506d636d22a10b0ba458f87.mtn"
+    ],
+    "assets/motions/community_b7e079a99dcb4530f8830645.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#d865529c2158fd2a27cc99d0b1f25cd60308b89cad13051a66fd029dd2546901.mtn"
+    ],
+    "assets/motions/community_1b0506f384563751e3d7e914.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#d9e102a488f07f9107d23d723c457ea6f3a699da24cb93443e7f04b57f429d31.mtn"
+    ],
+    "assets/motions/community_8201f3db31538bce0025ab06.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#e0de3a8c6ecef12d213807059ad0a3bd4953698957e0bca0e3e3f6840236b9df.mtn"
+    ],
+    "assets/motions/community_76988fc35d2576d74820251b.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#ecf664e74b720c5bd8b48c00b228d36dd08616ad4e00b66cc2c5a27952a47c92.mtn"
+    ],
+    "assets/motions/community_d9a868eae02e1d1a523ee334.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#f2baf7f72157914adcb17ddcade69ddaf9fec15b2518f7e7974823637f711db3.mtn"
+    ],
+    "assets/motions/community_f708ea6e592c5cce5b6558ad.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#fc840b2d6e716857928c4522168467b4ba7e9fa3236330fdd769ae88ce0f9cb5.mtn"
+    ],
+    "assets/motions/community_2469945c1bf145fe19846867.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#fd4f9ec37236fc22e1026a58a47de43dfba4eb04b3f156002c2c5c612d36d22d.mtn"
+    ],
+    "assets/motions/community_30bf401a906c1229818e0ee8.mtn": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#fff0559187f3c6fd6df8c6e8a81b087a7b99ab84e1ef9c85acec0480c597f3da.mtn"
+    ],
+    "assets/models/community_1d91adf8e3491fa3522f6664.moc": [
+      "archive-sha256:030c6ea7b171e18151cf2cfaf345bc3c58a4b1d97b6c69071b06adf739dcf085#garment.moc"
     ]
   }
 }
