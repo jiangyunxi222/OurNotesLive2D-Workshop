@@ -1,0 +1,1335 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "Param10",
+      "GroupId": "",
+      "Name": "＋15"
+    },
+    {
+      "Id": "Param11",
+      "GroupId": "",
+      "Name": "-15"
+    },
+    {
+      "Id": "Param13",
+      "GroupId": "",
+      "Name": "歯　表示"
+    },
+    {
+      "Id": "Param14",
+      "GroupId": "",
+      "Name": "口_閉じ口変形"
+    },
+    {
+      "Id": "Param16",
+      "GroupId": "",
+      "Name": "ぷっくり頬表示"
+    },
+    {
+      "Id": "Param17",
+      "GroupId": "",
+      "Name": "口_閉じ口変形2"
+    },
+    {
+      "Id": "Param18",
+      "GroupId": "",
+      "Name": "口位置"
+    },
+    {
+      "Id": "Param2",
+      "GroupId": "",
+      "Name": "左瞳下丸_ふわふわY"
+    },
+    {
+      "Id": "Param3",
+      "GroupId": "",
+      "Name": "左瞳下丸_ふわふわX"
+    },
+    {
+      "Id": "Param4",
+      "GroupId": "",
+      "Name": "右瞳下丸_ふわふわX"
+    },
+    {
+      "Id": "Param5",
+      "GroupId": "",
+      "Name": "右瞳下丸_ふわふわY"
+    },
+    {
+      "Id": "Param9",
+      "GroupId": "",
+      "Name": "口_楽(口角上げ)"
+    },
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "",
+      "Name": "角度 X"
+    },
+    {
+      "Id": "ParamAngleXMinus20",
+      "GroupId": "",
+      "Name": "-20"
+    },
+    {
+      "Id": "ParamAngleXMinus30",
+      "GroupId": "",
+      "Name": "-30"
+    },
+    {
+      "Id": "ParamAngleXPlus20",
+      "GroupId": "",
+      "Name": "+20"
+    },
+    {
+      "Id": "ParamAngleXPlus30",
+      "GroupId": "",
+      "Name": "+30"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "",
+      "Name": "角度 Y"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "",
+      "Name": "角度 Z"
+    },
+    {
+      "Id": "ParamAozame",
+      "GroupId": "",
+      "Name": "△青ざめ"
+    },
+    {
+      "Id": "ParamAozame2",
+      "GroupId": "",
+      "Name": "△瞳非表示"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "GroupId": "",
+      "Name": "体の回転　X"
+    },
+    {
+      "Id": "ParamBodyAngleX_L_arm_Add",
+      "GroupId": "",
+      "Name": "左腕_体の回転X補完用"
+    },
+    {
+      "Id": "ParamBodyAngleX_R_arm_Add",
+      "GroupId": "",
+      "Name": "右腕_体の回転X補完用"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "GroupId": "",
+      "Name": "体の回転　Y"
+    },
+    {
+      "Id": "ParamBodyAngleY2",
+      "GroupId": "",
+      "Name": "体の前後"
+    },
+    {
+      "Id": "ParamBodyAngleZ",
+      "GroupId": "",
+      "Name": "体の回転　Z"
+    },
+    {
+      "Id": "ParamBodyAngleupdown",
+      "GroupId": "",
+      "Name": "上体の上下"
+    },
+    {
+      "Id": "ParamBodyPositionX",
+      "GroupId": "",
+      "Name": "体の移動 X"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "",
+      "Name": "呼吸"
+    },
+    {
+      "Id": "ParamBrowLAngle",
+      "GroupId": "",
+      "Name": "左眉　角度"
+    },
+    {
+      "Id": "ParamBrowLForm",
+      "GroupId": "",
+      "Name": "左眉　変形"
+    },
+    {
+      "Id": "ParamBrowLX",
+      "GroupId": "",
+      "Name": "左眉　左右"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "GroupId": "",
+      "Name": "左眉　上下"
+    },
+    {
+      "Id": "ParamBrowRAngle",
+      "GroupId": "",
+      "Name": "右眉　角度"
+    },
+    {
+      "Id": "ParamBrowRForm",
+      "GroupId": "",
+      "Name": "右眉　変形"
+    },
+    {
+      "Id": "ParamBrowRX",
+      "GroupId": "",
+      "Name": "右眉　左右"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "GroupId": "",
+      "Name": "右眉　上下"
+    },
+    {
+      "Id": "ParamCardiganLYoke1",
+      "GroupId": "",
+      "Name": "左カーディガン避け"
+    },
+    {
+      "Id": "ParamCardiganLYoke2",
+      "GroupId": "",
+      "Name": "左前腕差分_肘調整"
+    },
+    {
+      "Id": "ParamCardiganRYoke",
+      "GroupId": "",
+      "Name": "右カーディガン避け"
+    },
+    {
+      "Id": "ParamCardiganRYoke2",
+      "GroupId": "",
+      "Name": "右前腕差分_肘調整"
+    },
+    {
+      "Id": "ParamChestX",
+      "GroupId": "",
+      "Name": "胸ゆれX"
+    },
+    {
+      "Id": "ParamChestY",
+      "GroupId": "",
+      "Name": "胸ゆれY"
+    },
+    {
+      "Id": "ParamEmo1",
+      "GroupId": "",
+      "Name": "表情_喜"
+    },
+    {
+      "Id": "ParamEmo2",
+      "GroupId": "",
+      "Name": "表情_怒"
+    },
+    {
+      "Id": "ParamEmo3",
+      "GroupId": "",
+      "Name": "表情_哀"
+    },
+    {
+      "Id": "ParamEmo4",
+      "GroupId": "",
+      "Name": "表情_驚"
+    },
+    {
+      "Id": "ParamEyeBallX",
+      "GroupId": "",
+      "Name": "目玉 X"
+    },
+    {
+      "Id": "ParamEyeBallY",
+      "GroupId": "",
+      "Name": "目玉 Y"
+    },
+    {
+      "Id": "ParamEyeLHighlight",
+      "GroupId": "",
+      "Name": "左うるうる"
+    },
+    {
+      "Id": "ParamEyeLOpen",
+      "GroupId": "",
+      "Name": "左目　開閉"
+    },
+    {
+      "Id": "ParamEyeLScsle",
+      "GroupId": "",
+      "Name": "左瞳孔の拡縮"
+    },
+    {
+      "Id": "ParamEyeLScsle2",
+      "GroupId": "",
+      "Name": "左目玉の拡縮"
+    },
+    {
+      "Id": "ParamEyeLShakingX2",
+      "GroupId": "",
+      "Name": "左瞳の揺れ　左右"
+    },
+    {
+      "Id": "ParamEyeLShakingX3",
+      "GroupId": "",
+      "Name": "左瞳の揺れ　上下"
+    },
+    {
+      "Id": "ParamEyeLSmile",
+      "GroupId": "",
+      "Name": "左目　笑顔"
+    },
+    {
+      "Id": "ParamEyeRHighlight",
+      "GroupId": "",
+      "Name": "右うるうる"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "GroupId": "",
+      "Name": "右目　開閉"
+    },
+    {
+      "Id": "ParamEyeRScsle",
+      "GroupId": "",
+      "Name": "右瞳孔の拡縮"
+    },
+    {
+      "Id": "ParamEyeRScsle2",
+      "GroupId": "",
+      "Name": "右目玉の拡縮"
+    },
+    {
+      "Id": "ParamEyeRShakingX",
+      "GroupId": "",
+      "Name": "右瞳の揺れ　左右"
+    },
+    {
+      "Id": "ParamEyeRShakingY",
+      "GroupId": "",
+      "Name": "右瞳の揺れ　上下"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "GroupId": "",
+      "Name": "右目　笑顔"
+    },
+    {
+      "Id": "ParamFluffy",
+      "GroupId": "",
+      "Name": "髪ふわ"
+    },
+    {
+      "Id": "ParamFluffy2A",
+      "GroupId": "",
+      "Name": "髪ふわ2"
+    },
+    {
+      "Id": "ParamHairBack",
+      "GroupId": "",
+      "Name": "髪揺れ　後"
+    },
+    {
+      "Id": "ParamHairBack2",
+      "GroupId": "",
+      "Name": "髪揺れ　後2"
+    },
+    {
+      "Id": "ParamHairBack3",
+      "GroupId": "",
+      "Name": "髪揺れ　後3"
+    },
+    {
+      "Id": "ParamHairBackY",
+      "GroupId": "",
+      "Name": "髪揺れ　後Y"
+    },
+    {
+      "Id": "ParamHairBackY2",
+      "GroupId": "",
+      "Name": "髪揺れ　後Y2"
+    },
+    {
+      "Id": "ParamHairFront",
+      "GroupId": "",
+      "Name": "髪揺れ　前"
+    },
+    {
+      "Id": "ParamHairFront2",
+      "GroupId": "",
+      "Name": "髪揺れ　前2"
+    },
+    {
+      "Id": "ParamHairFront3",
+      "GroupId": "",
+      "Name": "髪揺れ　前3"
+    },
+    {
+      "Id": "ParamHairFrontY",
+      "GroupId": "",
+      "Name": "髪揺れ　前Y"
+    },
+    {
+      "Id": "ParamHairFrontY2",
+      "GroupId": "",
+      "Name": "髪揺れ　前Y2"
+    },
+    {
+      "Id": "ParamHairSide",
+      "GroupId": "",
+      "Name": "髪揺れ　横"
+    },
+    {
+      "Id": "ParamHairSide2",
+      "GroupId": "",
+      "Name": "髪揺れ　横2"
+    },
+    {
+      "Id": "ParamHairSide3",
+      "GroupId": "",
+      "Name": "髪揺れ　横3"
+    },
+    {
+      "Id": "ParamHairSideY",
+      "GroupId": "",
+      "Name": "髪揺れ　横Y"
+    },
+    {
+      "Id": "ParamHairSideY2",
+      "GroupId": "",
+      "Name": "髪揺れ　横Y2"
+    },
+    {
+      "Id": "ParamMekakureON",
+      "GroupId": "",
+      "Name": "目隠れ 表示"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "GroupId": "",
+      "Name": "口　変形"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "GroupId": "",
+      "Name": "口　開閉"
+    },
+    {
+      "Id": "ParamMouthStrength",
+      "GroupId": "",
+      "Name": "口_強弱"
+    },
+    {
+      "Id": "ParamMouthside",
+      "GroupId": "",
+      "Name": "口_左右"
+    },
+    {
+      "Id": "ParamMouthupdawn",
+      "GroupId": "",
+      "Name": "口_上下"
+    },
+    {
+      "Id": "ParamShoesRibbon1",
+      "GroupId": "",
+      "Name": "靴リボン揺れ"
+    },
+    {
+      "Id": "ParamShoesRibbon2",
+      "GroupId": "",
+      "Name": "靴リボン揺れ2"
+    },
+    {
+      "Id": "ParamShoesRibbonFuwa1",
+      "GroupId": "",
+      "Name": "靴リボンふわ"
+    },
+    {
+      "Id": "ParamShoesRibbonFuwa2",
+      "GroupId": "",
+      "Name": "靴リボンふわ2"
+    },
+    {
+      "Id": "ParamShoulderL",
+      "GroupId": "",
+      "Name": "左肩上下"
+    },
+    {
+      "Id": "ParamShoulderL2",
+      "GroupId": "",
+      "Name": "右カーディガン凹み"
+    },
+    {
+      "Id": "ParamShoulderL3",
+      "GroupId": "",
+      "Name": "左カーディガン凹み"
+    },
+    {
+      "Id": "ParamShoulderR",
+      "GroupId": "",
+      "Name": "右肩上下"
+    },
+    {
+      "Id": "ParamTear",
+      "GroupId": "",
+      "Name": "涙"
+    },
+    {
+      "Id": "ParamTear2",
+      "GroupId": "",
+      "Name": "涙（大）"
+    },
+    {
+      "Id": "ParamTearcomical",
+      "GroupId": "",
+      "Name": "コミカル涙"
+    },
+    {
+      "Id": "ParamTears0",
+      "GroupId": "",
+      "Name": "涙の軌道記憶"
+    },
+    {
+      "Id": "ParamTears1",
+      "GroupId": "",
+      "Name": "涙の軌道1"
+    },
+    {
+      "Id": "ParamTears2",
+      "GroupId": "",
+      "Name": "涙の軌道2"
+    },
+    {
+      "Id": "ParamTears3",
+      "GroupId": "",
+      "Name": "涙の軌道3"
+    },
+    {
+      "Id": "Param_Position",
+      "GroupId": "",
+      "Name": "位置調整"
+    },
+    {
+      "Id": "Param_angry_eyebrows",
+      "GroupId": "",
+      "Name": "■怒る眉"
+    },
+    {
+      "Id": "Param_angry_eyebrows2",
+      "GroupId": "",
+      "Name": "■怒る2眉"
+    },
+    {
+      "Id": "Param_aozame_eyebrows",
+      "GroupId": "",
+      "Name": "■青ざめ眉"
+    },
+    {
+      "Id": "Param_cry_eyebrows",
+      "GroupId": "",
+      "Name": "■泣く眉"
+    },
+    {
+      "Id": "Param_doya_eyebrows",
+      "GroupId": "",
+      "Name": "■ドヤ眉"
+    },
+    {
+      "Id": "Param_fun_eyebrows",
+      "GroupId": "",
+      "Name": "■楽しい眉"
+    },
+    {
+      "Id": "Param_ganngimari_eyebrows",
+      "GroupId": "",
+      "Name": "■ガンギマリ眉"
+    },
+    {
+      "Id": "Param_panic_eyebrows",
+      "GroupId": "",
+      "Name": "■パニック眉"
+    },
+    {
+      "Id": "Param_sad_eyebrows",
+      "GroupId": "",
+      "Name": "■哀しみ眉"
+    },
+    {
+      "Id": "Param_tears_puru",
+      "GroupId": "",
+      "Name": "涙のぷるぷる"
+    },
+    {
+      "Id": "Param_tokusyu_eyebrows",
+      "GroupId": "",
+      "Name": "■がんばろ～眉"
+    },
+    {
+      "Id": "Param_wakuwaku_eyebrows",
+      "GroupId": "",
+      "Name": "■ワクワク眉"
+    },
+    {
+      "Id": "Paramangry",
+      "GroupId": "",
+      "Name": "△怒り1"
+    },
+    {
+      "Id": "Paramangry2",
+      "GroupId": "",
+      "Name": "△怒り2"
+    },
+    {
+      "Id": "Paramangry3",
+      "GroupId": "",
+      "Name": "△怒り3"
+    },
+    {
+      "Id": "ParamcheekONOFF",
+      "GroupId": "",
+      "Name": "頬非表示"
+    },
+    {
+      "Id": "Paramcry1",
+      "GroupId": "",
+      "Name": "△泣く"
+    },
+    {
+      "Id": "Paramdoya",
+      "GroupId": "",
+      "Name": "△ドヤ顔"
+    },
+    {
+      "Id": "ParameyeLlashShakingX",
+      "GroupId": "",
+      "Name": "左目まつげ揺れ"
+    },
+    {
+      "Id": "ParameyeRlashShakingX",
+      "GroupId": "",
+      "Name": "右目まつげ揺れ"
+    },
+    {
+      "Id": "ParameyelidL",
+      "GroupId": "",
+      "Name": "左目_下まぶた"
+    },
+    {
+      "Id": "ParameyelidR",
+      "GroupId": "",
+      "Name": "右目_下まぶた"
+    },
+    {
+      "Id": "Paramganngimari",
+      "GroupId": "",
+      "Name": "△ガンギマリ"
+    },
+    {
+      "Id": "ParamguruguruLR",
+      "GroupId": "",
+      "Name": "ぐるぐる目　ぐるぐる"
+    },
+    {
+      "Id": "ParammikennON1",
+      "GroupId": "",
+      "Name": "■眉間表示"
+    },
+    {
+      "Id": "ParammikennON2",
+      "GroupId": "",
+      "Name": "■眉間2表示"
+    },
+    {
+      "Id": "Parampanic",
+      "GroupId": "",
+      "Name": "△パニック"
+    },
+    {
+      "Id": "Paramsad1",
+      "GroupId": "",
+      "Name": "△哀しい"
+    },
+    {
+      "Id": "Paramsad2",
+      "GroupId": "",
+      "Name": "△コミカル哀しい2"
+    },
+    {
+      "Id": "Paramsekimenn",
+      "GroupId": "",
+      "Name": "△赤面"
+    },
+    {
+      "Id": "Paramsmile2",
+      "GroupId": "",
+      "Name": "△笑顔大"
+    },
+    {
+      "Id": "Paramsmile3",
+      "GroupId": "",
+      "Name": "△コミカル笑顔"
+    },
+    {
+      "Id": "Paramsmile4",
+      "GroupId": "",
+      "Name": "△コミカル照笑"
+    },
+    {
+      "Id": "Paramsurprised2",
+      "GroupId": "",
+      "Name": "△驚き小"
+    },
+    {
+      "Id": "Paramsurprised_01",
+      "GroupId": "",
+      "Name": "△表情_驚き"
+    },
+    {
+      "Id": "ParamsweatON",
+      "GroupId": "",
+      "Name": "汗 表示"
+    },
+    {
+      "Id": "ParamsweatON2",
+      "GroupId": "",
+      "Name": "汗2 表示"
+    },
+    {
+      "Id": "Paramtokysyu1",
+      "GroupId": "",
+      "Name": "△がんばろ~"
+    },
+    {
+      "Id": "Paramwakuwaku1",
+      "GroupId": "",
+      "Name": "△ワクワク(しいたけ)"
+    },
+    {
+      "Id": "Paramwakuwaku2",
+      "GroupId": "",
+      "Name": "△ワクワク(ハート目)"
+    },
+    {
+      "Id": "hand_R_01",
+      "GroupId": "",
+      "Name": "右手_通常外"
+    },
+    {
+      "Id": "hand_R_02",
+      "GroupId": "",
+      "Name": "右手_通常内"
+    },
+    {
+      "Id": "hand_R_03",
+      "GroupId": "",
+      "Name": "右手_握り外"
+    },
+    {
+      "Id": "hand_R_04",
+      "GroupId": "",
+      "Name": "右手_握り内"
+    },
+    {
+      "Id": "hand_R_05",
+      "GroupId": "",
+      "Name": "右手_開き外"
+    },
+    {
+      "Id": "hand_R_06",
+      "GroupId": "",
+      "Name": "右手_開き内"
+    },
+    {
+      "Id": "hand_R_07",
+      "GroupId": "",
+      "Name": "右手_人差し指"
+    },
+    {
+      "Id": "hand_R_08",
+      "GroupId": "",
+      "Name": "右手_手を組む"
+    },
+    {
+      "Id": "hand_R_09",
+      "GroupId": "",
+      "Name": "右手_内広げ"
+    },
+    {
+      "Id": "hand_R_10",
+      "GroupId": "",
+      "Name": "右手_腰当て"
+    },
+    {
+      "Id": "hand_l_01",
+      "GroupId": "",
+      "Name": "左手_通常外"
+    },
+    {
+      "Id": "hand_l_02",
+      "GroupId": "",
+      "Name": "左手_通常内"
+    },
+    {
+      "Id": "hand_l_03",
+      "GroupId": "",
+      "Name": "左手_握り外"
+    },
+    {
+      "Id": "hand_l_04",
+      "GroupId": "",
+      "Name": "左手_握り内"
+    },
+    {
+      "Id": "hand_l_05",
+      "GroupId": "",
+      "Name": "左手_開き外"
+    },
+    {
+      "Id": "hand_l_06",
+      "GroupId": "",
+      "Name": "左手_開き内"
+    },
+    {
+      "Id": "hand_l_08",
+      "GroupId": "",
+      "Name": "左手_人差し指"
+    },
+    {
+      "Id": "hand_l_10",
+      "GroupId": "",
+      "Name": "左手_手を組む"
+    },
+    {
+      "Id": "hand_l_11",
+      "GroupId": "",
+      "Name": "左手_内広げ"
+    },
+    {
+      "Id": "hand_l_12",
+      "GroupId": "",
+      "Name": "左手_腰当て"
+    },
+    {
+      "Id": "paramArmL01",
+      "GroupId": "",
+      "Name": "左上腕"
+    },
+    {
+      "Id": "paramArmL01_contraction",
+      "GroupId": "",
+      "Name": "左上腕の伸縮"
+    },
+    {
+      "Id": "paramArmL02",
+      "GroupId": "",
+      "Name": "左前腕"
+    },
+    {
+      "Id": "paramArmL02_contraction",
+      "GroupId": "",
+      "Name": "左前腕の伸縮"
+    },
+    {
+      "Id": "paramArmL03",
+      "GroupId": "",
+      "Name": "左手首"
+    },
+    {
+      "Id": "paramArmL04",
+      "GroupId": "",
+      "Name": "左手"
+    },
+    {
+      "Id": "paramArmL_layer",
+      "GroupId": "",
+      "Name": "左前腕_表示順"
+    },
+    {
+      "Id": "paramArmL_layer2",
+      "GroupId": "",
+      "Name": "左肘_表示順"
+    },
+    {
+      "Id": "paramArmL_layer3",
+      "GroupId": "",
+      "Name": "左上腕_表示順"
+    },
+    {
+      "Id": "paramArmR01",
+      "GroupId": "",
+      "Name": "右上腕"
+    },
+    {
+      "Id": "paramArmR01_contraction",
+      "GroupId": "",
+      "Name": "右上腕の伸縮"
+    },
+    {
+      "Id": "paramArmR01_contraction2",
+      "GroupId": "",
+      "Name": "右差分切り替え"
+    },
+    {
+      "Id": "paramArmR01_contraction3",
+      "GroupId": "",
+      "Name": "左差分切り替え"
+    },
+    {
+      "Id": "paramArmR02",
+      "GroupId": "",
+      "Name": "右前腕"
+    },
+    {
+      "Id": "paramArmR02_contraction",
+      "GroupId": "",
+      "Name": "右前腕の伸縮"
+    },
+    {
+      "Id": "paramArmR03",
+      "GroupId": "",
+      "Name": "右手首"
+    },
+    {
+      "Id": "paramArmR04",
+      "GroupId": "",
+      "Name": "右手"
+    },
+    {
+      "Id": "paramArmR_layer",
+      "GroupId": "",
+      "Name": "右前腕_表示順"
+    },
+    {
+      "Id": "paramArmR_layer2",
+      "GroupId": "",
+      "Name": "右肘_表示順"
+    },
+    {
+      "Id": "paramArmR_layer3",
+      "GroupId": "",
+      "Name": "右上腕_表示順"
+    }
+  ],
+  "ParameterGroups": [],
+  "Parts": [
+    {
+      "Id": "Part101",
+      "Name": "スカート"
+    },
+    {
+      "Id": "Part102",
+      "Name": "左腕_素体"
+    },
+    {
+      "Id": "Part103",
+      "Name": "表情"
+    },
+    {
+      "Id": "Part104",
+      "Name": "左目"
+    },
+    {
+      "Id": "Part105",
+      "Name": "上まつげ"
+    },
+    {
+      "Id": "Part106",
+      "Name": "カーディガン右_2"
+    },
+    {
+      "Id": "Part107",
+      "Name": "右目"
+    },
+    {
+      "Id": "Part108",
+      "Name": "カーディガン左_2"
+    },
+    {
+      "Id": "Part109",
+      "Name": "上まつげ"
+    },
+    {
+      "Id": "Part110",
+      "Name": "輪郭影左"
+    },
+    {
+      "Id": "Part115",
+      "Name": "前腕"
+    },
+    {
+      "Id": "Part116",
+      "Name": "前腕"
+    },
+    {
+      "Id": "Part125",
+      "Name": "下まつげ"
+    },
+    {
+      "Id": "Part126",
+      "Name": "二重"
+    },
+    {
+      "Id": "Part127",
+      "Name": "ハイライト"
+    },
+    {
+      "Id": "Part128",
+      "Name": "瞳"
+    },
+    {
+      "Id": "Part129",
+      "Name": "下まつげ"
+    },
+    {
+      "Id": "Part130",
+      "Name": "二重"
+    },
+    {
+      "Id": "Part131",
+      "Name": "ハイライト"
+    },
+    {
+      "Id": "Part132",
+      "Name": "瞳"
+    },
+    {
+      "Id": "Part138",
+      "Name": "頬"
+    },
+    {
+      "Id": "Part139",
+      "Name": "握り外"
+    },
+    {
+      "Id": "Part140",
+      "Name": "握り内"
+    },
+    {
+      "Id": "Part141",
+      "Name": "自然内"
+    },
+    {
+      "Id": "Part142",
+      "Name": "握り外"
+    },
+    {
+      "Id": "Part143",
+      "Name": "握り内"
+    },
+    {
+      "Id": "Part144",
+      "Name": "自然内"
+    },
+    {
+      "Id": "Part15",
+      "Name": "汗"
+    },
+    {
+      "Id": "Part159",
+      "Name": "後ろ髪"
+    },
+    {
+      "Id": "Part160",
+      "Name": "三つ編み左"
+    },
+    {
+      "Id": "Part161",
+      "Name": "三つ編み"
+    },
+    {
+      "Id": "Part162",
+      "Name": "サイド後ろ髪"
+    },
+    {
+      "Id": "Part163",
+      "Name": "サイド後ろ髪左"
+    },
+    {
+      "Id": "Part164",
+      "Name": "中央後ろ髪"
+    },
+    {
+      "Id": "Part165",
+      "Name": "後ろ髪左"
+    },
+    {
+      "Id": "Part166",
+      "Name": "後ろ髪"
+    },
+    {
+      "Id": "Part167",
+      "Name": "後頭部"
+    },
+    {
+      "Id": "Part168",
+      "Name": "つむじ"
+    },
+    {
+      "Id": "Part19",
+      "Name": "頭部"
+    },
+    {
+      "Id": "Part192",
+      "Name": "ベルトスカート"
+    },
+    {
+      "Id": "Part195",
+      "Name": "上半身服"
+    },
+    {
+      "Id": "Part196",
+      "Name": "口"
+    },
+    {
+      "Id": "Part20",
+      "Name": "怒りマーク"
+    },
+    {
+      "Id": "Part201",
+      "Name": "表情影"
+    },
+    {
+      "Id": "Part25",
+      "Name": "身体_素体"
+    },
+    {
+      "Id": "Part26",
+      "Name": "コミカル涙"
+    },
+    {
+      "Id": "Part27",
+      "Name": "涙（大）"
+    },
+    {
+      "Id": "Part28",
+      "Name": "目差分"
+    },
+    {
+      "Id": "Part29",
+      "Name": "上腕_カーディガン"
+    },
+    {
+      "Id": "Part30",
+      "Name": "リボン"
+    },
+    {
+      "Id": "Part31",
+      "Name": "開き外"
+    },
+    {
+      "Id": "Part32",
+      "Name": "上腕_カーディガン"
+    },
+    {
+      "Id": "Part33",
+      "Name": "開き内"
+    },
+    {
+      "Id": "Part34",
+      "Name": "首"
+    },
+    {
+      "Id": "Part35",
+      "Name": "開き外"
+    },
+    {
+      "Id": "Part36",
+      "Name": "開き内"
+    },
+    {
+      "Id": "Part38",
+      "Name": "肩"
+    },
+    {
+      "Id": "Part39",
+      "Name": "肩"
+    },
+    {
+      "Id": "Part40",
+      "Name": "前髪"
+    },
+    {
+      "Id": "Part41",
+      "Name": "眉"
+    },
+    {
+      "Id": "Part42",
+      "Name": "瞳差分"
+    },
+    {
+      "Id": "Part43",
+      "Name": "胸"
+    },
+    {
+      "Id": "Part44",
+      "Name": "腰"
+    },
+    {
+      "Id": "Part45",
+      "Name": "瞳差分"
+    },
+    {
+      "Id": "Part46",
+      "Name": "肘"
+    },
+    {
+      "Id": "Part47",
+      "Name": "肘"
+    },
+    {
+      "Id": "Part48",
+      "Name": "鼻"
+    },
+    {
+      "Id": "Part49",
+      "Name": "輪郭"
+    },
+    {
+      "Id": "Part5",
+      "Name": "右涙"
+    },
+    {
+      "Id": "Part50",
+      "Name": "輪郭影右"
+    },
+    {
+      "Id": "Part51",
+      "Name": "右腕"
+    },
+    {
+      "Id": "Part53",
+      "Name": "左腕"
+    },
+    {
+      "Id": "Part55",
+      "Name": "手"
+    },
+    {
+      "Id": "Part56",
+      "Name": "手"
+    },
+    {
+      "Id": "Part57",
+      "Name": "右耳"
+    },
+    {
+      "Id": "Part58",
+      "Name": "左耳"
+    },
+    {
+      "Id": "Part6",
+      "Name": "右涙"
+    },
+    {
+      "Id": "Part60",
+      "Name": "眉間の皴"
+    },
+    {
+      "Id": "Part61",
+      "Name": "右胸（大）"
+    },
+    {
+      "Id": "Part64",
+      "Name": "右脚"
+    },
+    {
+      "Id": "Part66",
+      "Name": "左脚"
+    },
+    {
+      "Id": "Part67",
+      "Name": "中央前髪"
+    },
+    {
+      "Id": "Part68",
+      "Name": "コアパーツ"
+    },
+    {
+      "Id": "Part7",
+      "Name": "耳ふち隠し用(コピー)"
+    },
+    {
+      "Id": "Part77",
+      "Name": "左胸（大）"
+    },
+    {
+      "Id": "Part78",
+      "Name": "右前髪"
+    },
+    {
+      "Id": "Part8",
+      "Name": "耳ふち隠し用(コピー)"
+    },
+    {
+      "Id": "Part80",
+      "Name": "左サイド髪"
+    },
+    {
+      "Id": "Part81",
+      "Name": "左前髪"
+    },
+    {
+      "Id": "Part82",
+      "Name": "手"
+    },
+    {
+      "Id": "Part85",
+      "Name": "人差し"
+    },
+    {
+      "Id": "Part86",
+      "Name": "手を組む"
+    },
+    {
+      "Id": "Part87",
+      "Name": "内広げ"
+    },
+    {
+      "Id": "Part88",
+      "Name": "腰当て"
+    },
+    {
+      "Id": "Part89",
+      "Name": "手"
+    },
+    {
+      "Id": "Part90",
+      "Name": "リボン"
+    },
+    {
+      "Id": "Part91",
+      "Name": "ベルト"
+    },
+    {
+      "Id": "Part92",
+      "Name": "右腕_素体"
+    },
+    {
+      "Id": "Part93",
+      "Name": "人差し"
+    },
+    {
+      "Id": "Part94",
+      "Name": "手を組む"
+    },
+    {
+      "Id": "Part96",
+      "Name": "内広げ"
+    },
+    {
+      "Id": "Part97",
+      "Name": "腰当て"
+    },
+    {
+      "Id": "Part98",
+      "Name": "カーディガン_2"
+    }
+  ]
+}
