@@ -1,0 +1,2800 @@
+{
+  "version": "Sample 1.0.0",
+  "conf_ver": 2,
+  "type": 0,
+  "motions": {
+    "ui_motion_body": [
+      {
+        "name": "motion_000",
+        "file": "assets/motions/community_dc3c2dbf369bdb4b5d6ff884.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_001",
+        "file": "assets/motions/community_0e18a3eb9d7a15cdc34ea17c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_002",
+        "file": "assets/motions/community_9b577c88b4fc7e7bda748f56.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_003",
+        "file": "assets/motions/community_1663ae86979cb9825c1a923f.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_004",
+        "file": "assets/motions/community_5af13c758d4e9f208c9b4040.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_005",
+        "file": "assets/motions/community_d57b88f62b2a4ee25dd11b39.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_006",
+        "file": "assets/motions/community_f4219d241a218513714f07e0.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_007",
+        "file": "assets/motions/community_1d5d73f9d5829462e1cd9e76.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_008",
+        "file": "assets/motions/community_e9f856ab51bfd875be16ef03.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_009",
+        "file": "assets/motions/community_42210d749bb4471f4b7c35c8.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_010",
+        "file": "assets/motions/community_c7d51206d16d708b10173989.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_011",
+        "file": "assets/motions/community_50f435d5bf876617243d92e0.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_012",
+        "file": "assets/motions/community_dc4a16d15d32f101737bc8c9.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_013",
+        "file": "assets/motions/community_0de02955f4f1cc511e6c9c84.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_014",
+        "file": "assets/motions/community_c9de1eaa2cbbae78ff846f66.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_015",
+        "file": "assets/motions/community_7dbc5ba1d74c785c94e2803b.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_016",
+        "file": "assets/motions/community_3ae6f2667c89526714032f55.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_017",
+        "file": "assets/motions/community_5cc245344c8279c92d8131ec.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_018",
+        "file": "assets/motions/community_dc3ba2251e719580b03d3b7c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_019",
+        "file": "assets/motions/community_448d02f1950cb7b05950b7a3.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_020",
+        "file": "assets/motions/community_d49427a1c0aa3ea016411f48.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_021",
+        "file": "assets/motions/community_f8ba3c1baf0ddbb1fcb193fc.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_022",
+        "file": "assets/motions/community_be33f3dd530a866aae2c6e46.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_023",
+        "file": "assets/motions/community_3996073c335d8e55e8a7b749.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_024",
+        "file": "assets/motions/community_c89848b41b25580c6d5db008.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_025",
+        "file": "assets/motions/community_8d62e4ba189e37bcb81e3e0c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_026",
+        "file": "assets/motions/community_bf84de7599370c70938de112.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_027",
+        "file": "assets/motions/community_617abbf15e495edc1212ead2.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_028",
+        "file": "assets/motions/community_3e527dd8c54a052880ab630e.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_029",
+        "file": "assets/motions/community_2173ead69f0b28b56ba540a2.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_030",
+        "file": "assets/motions/community_6efa21e7274caa3f65efd4c7.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_031",
+        "file": "assets/motions/community_f1a0b8f03d7c9c64b13ce01e.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_032",
+        "file": "assets/motions/community_247a8b74b669f7958fc1643e.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_033",
+        "file": "assets/motions/community_bd9a9f508c2a02a795f98234.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_034",
+        "file": "assets/motions/community_066a25816221a8110d9cc8c7.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_035",
+        "file": "assets/motions/community_061ad2e9edcfb74873dba4ba.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_036",
+        "file": "assets/motions/community_42e08962348f9a8f89bbe56c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_037",
+        "file": "assets/motions/community_7bc6c44b9553f356439efc12.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_038",
+        "file": "assets/motions/community_ed69a1eaaeb2333f8b5407c5.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_039",
+        "file": "assets/motions/community_0a4801a8e50ccb30de65ba07.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_040",
+        "file": "assets/motions/community_72b27ac9348edfc5bd23904a.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_041",
+        "file": "assets/motions/community_6eae17c5e9f23cd54a163824.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      },
+      {
+        "name": "motion_042",
+        "file": "assets/motions/community_cf35a9b6ef80298d5a52d3c2.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "next_mtn": "idle",
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_manual_action_finished_5#9"
+      }
+    ],
+    "ui_expression#3": [
+      {
+        "name": "exp_000",
+        "command": "clear_exp; set_exp assets/expressions/community_704587e24ab71b79a2fcf4f6.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_001",
+        "command": "clear_exp; set_exp assets/expressions/community_600c45fc550b5b28150408c4.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_002",
+        "command": "clear_exp; set_exp assets/expressions/community_87093e84fa45077d30d13d30.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_003",
+        "command": "clear_exp; set_exp assets/expressions/community_9257a1715839439fe12ded26.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_004",
+        "command": "clear_exp; set_exp assets/expressions/community_f64bdd11686929dc4fd69b69.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_005",
+        "command": "clear_exp; set_exp assets/expressions/community_d25d68ec18692c0cd4af0193.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_006",
+        "command": "clear_exp; set_exp assets/expressions/community_a54d49086b393a5147e10812.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_007",
+        "command": "clear_exp; set_exp assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_008",
+        "command": "clear_exp; set_exp assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_009",
+        "command": "clear_exp; set_exp assets/expressions/community_9bd8074bffde3b72446a8162.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_010",
+        "command": "clear_exp; set_exp assets/expressions/community_ad856bf5b8436c1913b8ff98.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_011",
+        "command": "clear_exp; set_exp assets/expressions/community_d415d29b0cd16be50393cc96.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_012",
+        "command": "clear_exp; set_exp assets/expressions/community_6919f0906ab930551420e87e.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_013",
+        "command": "clear_exp; set_exp assets/expressions/community_e2d97ee45c8e52186d32ebef.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_014",
+        "command": "clear_exp; set_exp assets/expressions/community_13ca96c6b26368da5e7d2007.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_015",
+        "command": "clear_exp; set_exp assets/expressions/community_1b8ad3012d91003a4a42326f.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_016",
+        "command": "clear_exp; set_exp assets/expressions/community_34d61edfa52fd5c890d40132.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_017",
+        "command": "clear_exp; set_exp assets/expressions/community_72aab76f8eff7e42413a7769.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_018",
+        "command": "clear_exp; set_exp assets/expressions/community_3fe61dc486bffdbb58275e65.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_019",
+        "command": "clear_exp; set_exp assets/expressions/community_f06b5a3a0cc710c40dc786ad.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_020",
+        "command": "clear_exp; set_exp assets/expressions/community_6b17b9a6e521ec31f1653c40.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_021",
+        "command": "clear_exp; set_exp assets/expressions/community_e6e1869af8546adfa6f9a729.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_022",
+        "command": "clear_exp; set_exp assets/expressions/community_20ddfa7f6c2defef81c399b5.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_023",
+        "command": "clear_exp; set_exp assets/expressions/community_e45583d0ddda65cc756e71ab.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_024",
+        "command": "clear_exp; set_exp assets/expressions/community_bed349e572c202ba5bed2267.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_025",
+        "command": "clear_exp; set_exp assets/expressions/community_8d4fa4065e7b651b172e21ac.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_026",
+        "command": "clear_exp; set_exp assets/expressions/community_6a9a5466a1fefff62b0ba4c7.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "exp_027",
+        "command": "clear_exp; set_exp assets/expressions/community_fc6bab95dd8a97953fef118b.json",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true
+      }
+    ],
+    "ui_tap_body#6": [
+      {
+        "name": "all",
+        "command": "stop_mtn 8; stop_mtn 1; stop_mtn 0; animations unlock; parameters unlock; start_mtn ournotes_l2d_carrier_viola ws_manual_action_started_5#9",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true,
+        "next_mtn": "ui_motion_body",
+        "var_floats": []
+      }
+    ],
+    "ui_tap_left#6": [
+      {
+        "name": "all",
+        "command": "stop_mtn 8; stop_mtn 1; stop_mtn 0; animations unlock; parameters unlock; start_mtn ournotes_l2d_carrier_viola ws_manual_action_started_5#9",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true,
+        "next_mtn": "ui_motion_body",
+        "var_floats": []
+      }
+    ],
+    "ui_tap_right#6": [
+      {
+        "name": "all",
+        "command": "stop_mtn 8; stop_mtn 1; stop_mtn 0; animations unlock; parameters unlock; start_mtn ournotes_l2d_carrier_viola ws_manual_action_started_5#9",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true,
+        "next_mtn": "ui_motion_body",
+        "var_floats": []
+      }
+    ],
+    "ui_tap_voice#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola carrier_tap_voice"
+      }
+    ],
+    "ui_captions_on#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": []
+      }
+    ],
+    "ui_prepare_voice_caption#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_viola ws_hide_text#5; stop_mtn 7; stop_mtn 2; stop_all_sounds; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_started_5#9",
+        "next_mtn": "ws_voice_1_0#2",
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ui_heart_expression#6": [
+      {
+        "name": "all",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ui_expression#3",
+        "var_floats": []
+      }
+    ],
+    "ui_heart_boot#6": [
+      {
+        "name": "initialize",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "heart_ready_9773f6c99b3627e3",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "heart_ready_9773f6c99b3627e3",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola carrier_finish_costume"
+      },
+      {
+        "name": "ready",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "heart_ready_9773f6c99b3627e3",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola carrier_finish_costume"
+      }
+    ],
+    "web_reset#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_viola ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn idle",
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_show_page_loop_action_0#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_set_page_loop_action_0#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn idle",
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_set_page_loop_action_1#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn idle",
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_show_page_loop_voice_0#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_set_page_loop_voice_0#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "stop_mtn 7; stop_mtn 2; stop_all_sounds; lip_sync enable",
+        "var_floats": [
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_set_page_loop_voice_1#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "stop_mtn 7; stop_mtn 2; stop_all_sounds; lip_sync enable",
+        "var_floats": [
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_set_page_loop_costume_0#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "",
+        "var_floats": [
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_set_page_loop_costume_1#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "",
+        "var_floats": [
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_action_run": [
+      {
+        "name": "action_0",
+        "file": "assets/motions/community_dc3c2dbf369bdb4b5d6ff884.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_1",
+        "file": "assets/motions/community_0e18a3eb9d7a15cdc34ea17c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_2",
+        "file": "assets/motions/community_9b577c88b4fc7e7bda748f56.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_3",
+        "file": "assets/motions/community_1663ae86979cb9825c1a923f.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_4",
+        "file": "assets/motions/community_5af13c758d4e9f208c9b4040.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_5",
+        "file": "assets/motions/community_d57b88f62b2a4ee25dd11b39.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_6",
+        "file": "assets/motions/community_f4219d241a218513714f07e0.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_7",
+        "file": "assets/motions/community_1d5d73f9d5829462e1cd9e76.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_8",
+        "file": "assets/motions/community_e9f856ab51bfd875be16ef03.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_9",
+        "file": "assets/motions/community_42210d749bb4471f4b7c35c8.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_10",
+        "file": "assets/motions/community_c7d51206d16d708b10173989.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_11",
+        "file": "assets/motions/community_50f435d5bf876617243d92e0.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_12",
+        "file": "assets/motions/community_dc4a16d15d32f101737bc8c9.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_13",
+        "file": "assets/motions/community_0de02955f4f1cc511e6c9c84.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_14",
+        "file": "assets/motions/community_c9de1eaa2cbbae78ff846f66.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_15",
+        "file": "assets/motions/community_7dbc5ba1d74c785c94e2803b.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_16",
+        "file": "assets/motions/community_3ae6f2667c89526714032f55.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_17",
+        "file": "assets/motions/community_5cc245344c8279c92d8131ec.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_18",
+        "file": "assets/motions/community_dc3ba2251e719580b03d3b7c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_19",
+        "file": "assets/motions/community_448d02f1950cb7b05950b7a3.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_20",
+        "file": "assets/motions/community_d49427a1c0aa3ea016411f48.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_21",
+        "file": "assets/motions/community_f8ba3c1baf0ddbb1fcb193fc.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_22",
+        "file": "assets/motions/community_be33f3dd530a866aae2c6e46.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_23",
+        "file": "assets/motions/community_3996073c335d8e55e8a7b749.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_24",
+        "file": "assets/motions/community_c89848b41b25580c6d5db008.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_25",
+        "file": "assets/motions/community_8d62e4ba189e37bcb81e3e0c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_26",
+        "file": "assets/motions/community_bf84de7599370c70938de112.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_27",
+        "file": "assets/motions/community_617abbf15e495edc1212ead2.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_28",
+        "file": "assets/motions/community_3e527dd8c54a052880ab630e.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_29",
+        "file": "assets/motions/community_2173ead69f0b28b56ba540a2.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_30",
+        "file": "assets/motions/community_6efa21e7274caa3f65efd4c7.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_31",
+        "file": "assets/motions/community_f1a0b8f03d7c9c64b13ce01e.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_32",
+        "file": "assets/motions/community_247a8b74b669f7958fc1643e.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_33",
+        "file": "assets/motions/community_bd9a9f508c2a02a795f98234.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_34",
+        "file": "assets/motions/community_066a25816221a8110d9cc8c7.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_35",
+        "file": "assets/motions/community_061ad2e9edcfb74873dba4ba.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_36",
+        "file": "assets/motions/community_42e08962348f9a8f89bbe56c.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_37",
+        "file": "assets/motions/community_7bc6c44b9553f356439efc12.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_38",
+        "file": "assets/motions/community_ed69a1eaaeb2333f8b5407c5.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_39",
+        "file": "assets/motions/community_0a4801a8e50ccb30de65ba07.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_40",
+        "file": "assets/motions/community_72b27ac9348edfc5bd23904a.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_41",
+        "file": "assets/motions/community_6eae17c5e9f23cd54a163824.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      },
+      {
+        "name": "action_42",
+        "file": "assets/motions/community_cf35a9b6ef80298d5a52d3c2.mtn",
+        "priority": 3,
+        "interruptable": true,
+        "fade_in": 1000,
+        "fade_out": 1000,
+        "fade_in_loop": 1000,
+        "file_loop": false,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_finished_5#9; start_mtn ws_action_gap#8",
+        "wrap_mode": 0
+      }
+    ],
+    "ws_action_gap#8": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 12000,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_action_ready_5#9"
+      }
+    ],
+    "ws_voice_0_1#2": [
+      {
+        "name": "voice_0",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_151.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_1",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_093.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_2",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_053.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_3",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_051.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_4",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_160.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_5",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_081.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_6",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_176.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_7",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_013.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_8",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_070.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_9",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_087.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_10",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_088.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_11",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_048.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_12",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_079.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_13",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_046.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_14",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_050.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_15",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_069.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_16",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_105.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_17",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_015.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_18",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_019.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_19",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_161.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_20",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_143.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_21",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_138.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_22",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_159.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_23",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_056.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_24",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_114.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_25",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_057.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_26",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_20_006.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_27",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_067.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_28",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_147.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_29",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_049.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      }
+    ],
+    "ws_voice_1_0#2": [
+      {
+        "name": "voice_0",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_151.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "今天非常感谢各位来参加妖精花束的首次活动！\n我是队长薇欧拉！"
+      },
+      {
+        "name": "voice_1",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_093.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "这可是我们的第一次活动呢，\n希望能很多人来"
+      },
+      {
+        "name": "voice_2",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_053.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "你明白的吧？ \n为了让薇欧拉在真品面前也能闪耀，这是必不可少的"
+      },
+      {
+        "name": "voice_3",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_051.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "只要还能被赋予价值，\n薇欧拉不管多少次都能重获新生哦"
+      },
+      {
+        "name": "voice_4",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_160.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "对了！\n我们也组建了新组合哦♡"
+      },
+      {
+        "name": "voice_5",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_081.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "即便如此！\n大家开心的笑脸、声音！都让我成为了薇欧拉！"
+      },
+      {
+        "name": "voice_6",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_176.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "薇欧拉呢，一直有个遗憾"
+      },
+      {
+        "name": "voice_7",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_013.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "我是大家的妹妹，薇欧拉哦～"
+      },
+      {
+        "name": "voice_8",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_070.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "我都这么求你别走了～\n律还是要跑去小阿拉蕾那边……"
+      },
+      {
+        "name": "voice_9",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_087.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "那时候的小阿拉蕾，乖乖地不发声了，\n所以我本来觉得做到这种程度就差不多了吧～"
+      },
+      {
+        "name": "voice_10",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_088.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "不过你说小阿拉蕾还没结束……？\n呀哈，确实可能是这样！毕竟，她还没彻底完蛋呢♪"
+      },
+      {
+        "name": "voice_11",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_048.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "就是说啊～吸引新粉丝也是必须的，\n我们要不要讨论一下组合的发展方向之类的～？"
+      },
+      {
+        "name": "voice_12",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_079.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "所以呢～小律是好学生，A子是傲娇，\n小阿拉蕾是天然呆，我是妹妹角色，就这样定啦……"
+      },
+      {
+        "name": "voice_13",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_046.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "因为是连载前的作品，本来以为再也看不到了……\n没想到单行本里居然收录进来了"
+      },
+      {
+        "name": "voice_14",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_050.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "因为从一开始就不曾拥有，\n所以无论怎么努力都无法获得那种闪耀的光芒"
+      },
+      {
+        "name": "voice_15",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_069.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "可是，我对克蕾玛琪丝和小阿拉蕾的心意是不会变的。\n所以，我才打算也支持MewType——"
+      },
+      {
+        "name": "voice_16",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_105.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "因为在网上，别人都在随心所欲地造我的谣。\n所以我很害怕，不知道都子同学会怎么看我……"
+      },
+      {
+        "name": "voice_17",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_015.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "A子大概也掺和进来了吧。\n真想帮忙的话，那时候站出来不就好了"
+      },
+      {
+        "name": "voice_18",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_019.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "你给我发了好多消息，我没看到对不起。\n最近工作太忙了……"
+      },
+      {
+        "name": "voice_19",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_161.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "而且我们接下来要举办第一次线下活动了！\n我还想请小阿拉蕾来呢～"
+      },
+      {
+        "name": "voice_20",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_143.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "所以我就去查了一下这画是谁画的，\n然后就找到了这篇报道"
+      },
+      {
+        "name": "voice_21",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_138.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "啊，不好意思。\n刚才在书店不小心听见你们的对话了"
+      },
+      {
+        "name": "voice_22",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_159.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "哈哈，我知道哦～\n毕竟是我最喜欢的小阿拉蕾的最新消息嘛"
+      },
+      {
+        "name": "voice_23",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_056.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "但是，老师的故事，\n就好像在告诉我，即便如此也没关系……"
+      },
+      {
+        "name": "voice_24",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_114.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "但不是每个人都能理解我……"
+      },
+      {
+        "name": "voice_25",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_057.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "……小阿拉蕾也是夜子老师的粉丝啊。\n跟我一样"
+      },
+      {
+        "name": "voice_26",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_20_006.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "小阿拉蕾。\n明天放学后，要不要一起去唱卡拉OK？"
+      },
+      {
+        "name": "voice_27",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_067.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "怎么会……\n克蕾玛琪丝的事，我明明真的很难过……"
+      },
+      {
+        "name": "voice_28",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_147.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "不好意思。\n占用了老师的时间"
+      },
+      {
+        "name": "voice_29",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_049.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_manual_voice_finished_5#9",
+        "priority": 9,
+        "interruptable": true,
+        "text": "……明明这么舍不得，\n却要一个人走吗？"
+      }
+    ],
+    "ws_voice_1_1#2": [
+      {
+        "name": "voice_0",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_151.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "今天非常感谢各位来参加妖精花束的首次活动！\n我是队长薇欧拉！"
+      },
+      {
+        "name": "voice_1",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_093.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "这可是我们的第一次活动呢，\n希望能很多人来"
+      },
+      {
+        "name": "voice_2",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_053.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "你明白的吧？ \n为了让薇欧拉在真品面前也能闪耀，这是必不可少的"
+      },
+      {
+        "name": "voice_3",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_051.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "只要还能被赋予价值，\n薇欧拉不管多少次都能重获新生哦"
+      },
+      {
+        "name": "voice_4",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_160.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "对了！\n我们也组建了新组合哦♡"
+      },
+      {
+        "name": "voice_5",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_081.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "即便如此！\n大家开心的笑脸、声音！都让我成为了薇欧拉！"
+      },
+      {
+        "name": "voice_6",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_07_176.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "薇欧拉呢，一直有个遗憾"
+      },
+      {
+        "name": "voice_7",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_013.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "我是大家的妹妹，薇欧拉哦～"
+      },
+      {
+        "name": "voice_8",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_070.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "我都这么求你别走了～\n律还是要跑去小阿拉蕾那边……"
+      },
+      {
+        "name": "voice_9",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_087.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "那时候的小阿拉蕾，乖乖地不发声了，\n所以我本来觉得做到这种程度就差不多了吧～"
+      },
+      {
+        "name": "voice_10",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_05_088.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "不过你说小阿拉蕾还没结束……？\n呀哈，确实可能是这样！毕竟，她还没彻底完蛋呢♪"
+      },
+      {
+        "name": "voice_11",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_048.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "就是说啊～吸引新粉丝也是必须的，\n我们要不要讨论一下组合的发展方向之类的～？"
+      },
+      {
+        "name": "voice_12",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_079.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "所以呢～小律是好学生，A子是傲娇，\n小阿拉蕾是天然呆，我是妹妹角色，就这样定啦……"
+      },
+      {
+        "name": "voice_13",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_046.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "因为是连载前的作品，本来以为再也看不到了……\n没想到单行本里居然收录进来了"
+      },
+      {
+        "name": "voice_14",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_050.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "因为从一开始就不曾拥有，\n所以无论怎么努力都无法获得那种闪耀的光芒"
+      },
+      {
+        "name": "voice_15",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_069.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "可是，我对克蕾玛琪丝和小阿拉蕾的心意是不会变的。\n所以，我才打算也支持MewType——"
+      },
+      {
+        "name": "voice_16",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_105.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "因为在网上，别人都在随心所欲地造我的谣。\n所以我很害怕，不知道都子同学会怎么看我……"
+      },
+      {
+        "name": "voice_17",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_015.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "A子大概也掺和进来了吧。\n真想帮忙的话，那时候站出来不就好了"
+      },
+      {
+        "name": "voice_18",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_019.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "你给我发了好多消息，我没看到对不起。\n最近工作太忙了……"
+      },
+      {
+        "name": "voice_19",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_161.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "而且我们接下来要举办第一次线下活动了！\n我还想请小阿拉蕾来呢～"
+      },
+      {
+        "name": "voice_20",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_143.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "所以我就去查了一下这画是谁画的，\n然后就找到了这篇报道"
+      },
+      {
+        "name": "voice_21",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_138.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "啊，不好意思。\n刚才在书店不小心听见你们的对话了"
+      },
+      {
+        "name": "voice_22",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_02_159.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "哈哈，我知道哦～\n毕竟是我最喜欢的小阿拉蕾的最新消息嘛"
+      },
+      {
+        "name": "voice_23",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_056.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "但是，老师的故事，\n就好像在告诉我，即便如此也没关系……"
+      },
+      {
+        "name": "voice_24",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_114.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "但不是每个人都能理解我……"
+      },
+      {
+        "name": "voice_25",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_057.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "……小阿拉蕾也是夜子老师的粉丝啊。\n跟我一样"
+      },
+      {
+        "name": "voice_26",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_20_006.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "小阿拉蕾。\n明天放学后，要不要一起去唱卡拉OK？"
+      },
+      {
+        "name": "voice_27",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_067.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "怎么会……\n克蕾玛琪丝的事，我明明真的很难过……"
+      },
+      {
+        "name": "voice_28",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_147.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "不好意思。\n占用了老师的时间"
+      },
+      {
+        "name": "voice_29",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_049.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_viola ws_voice_finished_5#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "text": "……明明这么舍不得，\n却要一个人走吗？"
+      }
+    ],
+    "ws_voice_run#6": [
+      {
+        "name": "captions_1_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "next_mtn": "ws_voice_1_1#2"
+      },
+      {
+        "name": "captions_1_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "next_mtn": "ws_voice_0_1#2"
+      }
+    ],
+    "ws_voice_gap#7": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 2500,
+        "post_command": "start_mtn ournotes_l2d_carrier_viola ws_voice_ready_5#9"
+      }
+    ],
+    "web_cycle_action#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_toggle_action#9"
+      }
+    ],
+    "web_cycle_voice#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_toggle_voice#9"
+      }
+    ],
+    "web_cycle_costume#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_toggle_costume#9"
+      }
+    ],
+    "ui_close#4": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_viola ws_hide_text#5",
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_menu_timeout#5": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 60000,
+        "next_mtn": "ws_menu_close#6"
+      }
+    ],
+    "ws_menu_close#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_viola ws_hide_text#5",
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_refresh_menu#9": [
+      {
+        "name": "000",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_000#9"
+      },
+      {
+        "name": "001",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_001#9"
+      },
+      {
+        "name": "010",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_010#9"
+      },
+      {
+        "name": "011",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_011#9"
+      },
+      {
+        "name": "100",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_100#9"
+      },
+      {
+        "name": "101",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_101#9"
+      },
+      {
+        "name": "110",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_110#9"
+      },
+      {
+        "name": "111",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola_costume_005_menu state_111#9"
+      }
+    ],
+    "ws_menu_mark_open#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_viola ws_hide_text#5; start_mtn ws_menu_timeout#5"
+      }
+    ],
+    "idle": [
+      {
+        "name": "idle",
+        "file": "assets/motions/community_badd5bec80454f0cc619d647.mtn",
+        "priority": 2,
+        "interruptable": true,
+        "fade_out": 1000,
+        "fade_in": 1000,
+        "fade_in_loop": 1000
+      }
+    ],
+    "start": [
+      {
+        "name": "initialize_visible_costume",
+        "motion_duration": 150,
+        "priority": 9,
+        "interruptable": false,
+        "command": "stop_all_sounds; parameters unlock; parts unlock; animations unlock; clear_exp; parameters lock PARAM_IMPORT 20.4 0",
+        "post_command": "replace_tex 0 assets/textures/community_feef8ac55e4d3812c041147c.png; replace_tex 1 assets/textures/community_8f0b874fb8c12979e2024081.png; replace_tex 2 assets/textures/community_5d2694dd5ef39484bebb62e1.png; replace_tex 3 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 4 assets/textures/community_6513bae5e3b3f7af3a2a4303.png; replace_tex 5 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 6 assets/textures/community_4affbc5520256dcf6f45702b.png; replace_tex 7 assets/textures/community_7aecf27a65f563129fc5a8e3.png; replace_tex 8 assets/textures/community_e818e31b0aca097eace7ba6f.png; replace_tex 9 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 10 assets/textures/community_feef8ac55e4d3812c041147c.png; replace_tex 11 assets/textures/community_0c8b9e2267ebd913634cf05c.png; replace_tex 12 assets/textures/community_72c1408c7cbc4fbe6826f72a.png; replace_tex 13 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 14 assets/textures/community_addfb9f45b261791f5a0b7f7.png; replace_tex 15 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 16 assets/textures/community_4ff04966260296795c2bbda7.png; replace_tex 17 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 18 assets/textures/community_cfbd526825fb906951a0e4a4.png; replace_tex 19 assets/textures/community_a2274fd63f48b1a278ba965e.png; replace_tex 20 assets/textures/community_feef8ac55e4d3812c041147c.png; replace_tex 21 assets/textures/community_d3fab7e2537c498243d8965b.png; replace_tex 22 assets/textures/community_4a5afdbde27b890584ce33e7.png; replace_tex 23 assets/textures/community_a2664fe1a6941242dd274220.png; replace_tex 24 assets/textures/community_4affbc5520256dcf6f45702b.png; replace_tex 25 assets/textures/community_7aecf27a65f563129fc5a8e3.png; replace_tex 26 assets/textures/community_632508d79c9896440a3ffefb.png; replace_tex 27 assets/textures/community_c414b67281056c747706fae3.png; replace_tex 28 assets/textures/community_feef8ac55e4d3812c041147c.png; replace_tex 29 assets/textures/community_e5191956c530950d1af823d8.png; start_mtn ui_heart_boot#6",
+        "file": "assets/motions/community_badd5bec80454f0cc619d647.mtn",
+        "file_loop": true,
+        "next_mtn": "idle",
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "fade_out": 1000,
+        "fade_in": 1000,
+        "fade_in_loop": 1000
+      }
+    ]
+  },
+  "options": {
+    "id": "ournotes_l2d_carrier_viola_costume_005",
+    "name": "薇欧拉 · 常服",
+    "tex_fixed": true,
+    "tex_type": 0,
+    "scale_factor": 0.9
+  },
+  "hit_areas": [],
+  "model": "assets/models/community_969d328b812f7fdbb321605c.moc",
+  "textures": [
+    "assets/textures/community_feef8ac55e4d3812c041147c.png",
+    "assets/textures/community_8f0b874fb8c12979e2024081.png",
+    "assets/textures/community_5d2694dd5ef39484bebb62e1.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_6513bae5e3b3f7af3a2a4303.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_4affbc5520256dcf6f45702b.png",
+    "assets/textures/community_7aecf27a65f563129fc5a8e3.png",
+    "assets/textures/community_e818e31b0aca097eace7ba6f.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_feef8ac55e4d3812c041147c.png",
+    "assets/textures/community_0c8b9e2267ebd913634cf05c.png",
+    "assets/textures/community_72c1408c7cbc4fbe6826f72a.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_addfb9f45b261791f5a0b7f7.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_4ff04966260296795c2bbda7.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_cfbd526825fb906951a0e4a4.png",
+    "assets/textures/community_a2274fd63f48b1a278ba965e.png",
+    "assets/textures/community_feef8ac55e4d3812c041147c.png",
+    "assets/textures/community_d3fab7e2537c498243d8965b.png",
+    "assets/textures/community_4a5afdbde27b890584ce33e7.png",
+    "assets/textures/community_a2664fe1a6941242dd274220.png",
+    "assets/textures/community_4affbc5520256dcf6f45702b.png",
+    "assets/textures/community_7aecf27a65f563129fc5a8e3.png",
+    "assets/textures/community_632508d79c9896440a3ffefb.png",
+    "assets/textures/community_c414b67281056c747706fae3.png",
+    "assets/textures/community_feef8ac55e4d3812c041147c.png",
+    "assets/textures/community_e5191956c530950d1af823d8.png"
+  ],
+  "physics": "assets/configs/community_d0b06e1ed1d7a59ea3517fb3.json",
+  "expressions": [
+    {
+      "name": "anon/angry01",
+      "file": "assets/expressions/community_704587e24ab71b79a2fcf4f6.json"
+    },
+    {
+      "name": "anon/angry02",
+      "file": "assets/expressions/community_600c45fc550b5b28150408c4.json"
+    },
+    {
+      "name": "anon/angry03",
+      "file": "assets/expressions/community_87093e84fa45077d30d13d30.json"
+    },
+    {
+      "name": "anon/angry04",
+      "file": "assets/expressions/community_9257a1715839439fe12ded26.json"
+    },
+    {
+      "name": "anon/bye01",
+      "file": "assets/expressions/community_f64bdd11686929dc4fd69b69.json"
+    },
+    {
+      "name": "anon/cry01",
+      "file": "assets/expressions/community_d25d68ec18692c0cd4af0193.json"
+    },
+    {
+      "name": "anon/cry02",
+      "file": "assets/expressions/community_a54d49086b393a5147e10812.json"
+    },
+    {
+      "name": "anon/default",
+      "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json"
+    },
+    {
+      "name": "anon/idle01",
+      "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json"
+    },
+    {
+      "name": "anon/kandou01",
+      "file": "assets/expressions/community_9bd8074bffde3b72446a8162.json"
+    },
+    {
+      "name": "anon/kandou02",
+      "file": "assets/expressions/community_ad856bf5b8436c1913b8ff98.json"
+    },
+    {
+      "name": "anon/kime01",
+      "file": "assets/expressions/community_d415d29b0cd16be50393cc96.json"
+    },
+    {
+      "name": "anon/kime02",
+      "file": "assets/expressions/community_6919f0906ab930551420e87e.json"
+    },
+    {
+      "name": "anon/sad01",
+      "file": "assets/expressions/community_e2d97ee45c8e52186d32ebef.json"
+    },
+    {
+      "name": "anon/sad02",
+      "file": "assets/expressions/community_13ca96c6b26368da5e7d2007.json"
+    },
+    {
+      "name": "anon/serious01",
+      "file": "assets/expressions/community_1b8ad3012d91003a4a42326f.json"
+    },
+    {
+      "name": "anon/serious02",
+      "file": "assets/expressions/community_34d61edfa52fd5c890d40132.json"
+    },
+    {
+      "name": "anon/shame01",
+      "file": "assets/expressions/community_72aab76f8eff7e42413a7769.json"
+    },
+    {
+      "name": "anon/shame02",
+      "file": "assets/expressions/community_3fe61dc486bffdbb58275e65.json"
+    },
+    {
+      "name": "anon/smile01",
+      "file": "assets/expressions/community_f06b5a3a0cc710c40dc786ad.json"
+    },
+    {
+      "name": "anon/smile02",
+      "file": "assets/expressions/community_6b17b9a6e521ec31f1653c40.json"
+    },
+    {
+      "name": "anon/smile03",
+      "file": "assets/expressions/community_e6e1869af8546adfa6f9a729.json"
+    },
+    {
+      "name": "anon/smile04",
+      "file": "assets/expressions/community_20ddfa7f6c2defef81c399b5.json"
+    },
+    {
+      "name": "anon/surprised01",
+      "file": "assets/expressions/community_e45583d0ddda65cc756e71ab.json"
+    },
+    {
+      "name": "anon/thinking01",
+      "file": "assets/expressions/community_bed349e572c202ba5bed2267.json"
+    },
+    {
+      "name": "anon/thinking02",
+      "file": "assets/expressions/community_8d4fa4065e7b651b172e21ac.json"
+    },
+    {
+      "name": "anon/thinking03",
+      "file": "assets/expressions/community_6a9a5466a1fefff62b0ba4c7.json"
+    },
+    {
+      "name": "anon/wink01",
+      "file": "assets/expressions/community_fc6bab95dd8a97953fef118b.json"
+    }
+  ],
+  "init_params": [
+    {
+      "id": "PARAM_IMPORT",
+      "value": 20.4
+    },
+    {
+      "id": "PARAM_MOUTH_FORM_01",
+      "value": 0.554
+    },
+    {
+      "id": "_PARAM_mask_1",
+      "value": 1
+    }
+  ],
+  "name": "薇欧拉 · 社区衣装 · 女仆假面"
+}
