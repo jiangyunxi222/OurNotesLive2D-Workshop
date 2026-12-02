@@ -697,7 +697,7 @@
         },
         {
           "Name": "restore_004",
-          "Command": "remove_submodel 004_wardrobe.model.json; remove_submodel 004_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 004_wardrobe.model.json; remove_submodel 004_menu.model.json; add_submodel 004_costume.model.json -3; add_submodel 004_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -711,7 +711,7 @@
         },
         {
           "Name": "restore_005",
-          "Command": "remove_submodel 005_wardrobe.model.json; remove_submodel 005_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 005_wardrobe.model.json; remove_submodel 005_menu.model.json; add_submodel 005_costume.model.json -3; add_submodel 005_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -5579,7 +5579,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 004_costume.model.json -3; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -5618,7 +5618,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 004_costume.model.json -3; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -5657,7 +5657,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 004_costume.model.json -3; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -5696,7 +5696,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 004_costume.model.json -3; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -5735,7 +5735,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 004_costume.model.json -3; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -6004,7 +6004,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 005_costume.model.json -3; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -6043,7 +6043,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 005_costume.model.json -3; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -6082,7 +6082,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 005_costume.model.json -3; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -6121,7 +6121,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 005_costume.model.json -3; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -6160,7 +6160,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 005_costume.model.json -3; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
