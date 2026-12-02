@@ -1,0 +1,19 @@
+name: Build wardrobe Workshop release
+on:
+  push:
+    branches: ['codex/workshop-wardrobe-20261202']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 165
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WORKSHOP_TAG: v1.1.0
+      WORKSHOP_SOURCE: 9635e6cc25a1d45e7c154ac5c0ebe988e028d685
+    steps:
+      - name: Check out the source and build scripts
+        run: gh repo clone "$GITHUB_REPOSITORY" . -- --depth 1 --branch "$GITHUB_REF_NAME"
+      - name: Build, validate, and upload Workshop models
+        run: python3 .release-build/wardrobe_hosted.py
