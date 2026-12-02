@@ -1,0 +1,256 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "assets/wardrobe/005.moc",
+  "textures": [
+    "assets/wardrobe/page_01.png"
+  ],
+  "options": {
+    "id": "ournotes_l2d_carrier_sakiko_wardrobe_005",
+    "name": "丰川祥子 · 高中一年级夏季校服",
+    "tex_fixed": true,
+    "tex_type": 0,
+    "scale_factor": 0.9
+  },
+  "hit_areas": [
+    {
+      "name": "choice_0",
+      "id": "choice_0",
+      "motion": "tap_choice_0",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_1",
+      "id": "choice_1",
+      "motion": "tap_choice_1",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_2",
+      "id": "choice_2",
+      "motion": "tap_choice_2",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_3",
+      "id": "choice_3",
+      "motion": "tap_choice_3",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_4",
+      "id": "choice_4",
+      "motion": "tap_choice_4",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_5",
+      "id": "choice_5",
+      "motion": "tap_choice_5",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_6",
+      "id": "choice_6",
+      "motion": "tap_choice_6",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_7",
+      "id": "choice_7",
+      "motion": "tap_choice_7",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_8",
+      "id": "choice_8",
+      "motion": "tap_choice_8",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "back",
+      "id": "back",
+      "motion": "tap_back",
+      "order": 110,
+      "ignore_visibility": true
+    }
+  ],
+  "motions": {
+    "start": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "tap_back": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_open_menu_5#9"
+      }
+    ],
+    "tap_choice_0": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_001#9"
+      }
+    ],
+    "tap_choice_1": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_002#9"
+      }
+    ],
+    "tap_choice_2": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_003#9"
+      }
+    ],
+    "tap_choice_3": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_004#9"
+      }
+    ],
+    "tap_choice_4": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_005#9"
+      }
+    ],
+    "tap_choice_5": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_006#9"
+      }
+    ],
+    "tap_choice_6": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_007#9"
+      }
+    ],
+    "tap_choice_7": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_008#9"
+      }
+    ],
+    "tap_choice_8": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sakiko ws_wardrobe_select_009#9"
+      }
+    ]
+  }
+}

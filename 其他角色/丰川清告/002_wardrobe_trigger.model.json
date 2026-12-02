@@ -1,0 +1,32 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "assets/wardrobe/002_trigger.moc",
+  "textures": [
+    "assets/wardrobe/transparent.png"
+  ],
+  "options": {
+    "tex_fixed": true,
+    "scale_factor": 0.9,
+    "id": "ournotes_fd826dd1c65b6955_1_wardrobe_trigger"
+  },
+  "hit_areas": [
+    {
+      "name": "wardrobe",
+      "id": "wardrobe",
+      "motion": "tap_wardrobe",
+      "order": 110,
+      "ignore_visibility": true
+    }
+  ],
+  "motions": {
+    "tap_wardrobe": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_fd826dd1c65b6955_1 ws_wardrobe_show#9"
+      }
+    ]
+  }
+}

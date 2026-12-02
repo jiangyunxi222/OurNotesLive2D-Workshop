@@ -1,0 +1,72 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "assets/wardrobe/001.moc",
+  "textures": [
+    "assets/wardrobe/page_01.png"
+  ],
+  "options": {
+    "id": "ournotes_l2d_carrier_sub_raikas_fathers_secretary_wardrobe_001",
+    "name": "蕾叶父亲的秘书 · 西装（静态）",
+    "tex_fixed": true,
+    "tex_type": 0,
+    "scale_factor": 0.9
+  },
+  "hit_areas": [
+    {
+      "name": "choice_0",
+      "id": "choice_0",
+      "motion": "tap_choice_0",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "back",
+      "id": "back",
+      "motion": "tap_back",
+      "order": 110,
+      "ignore_visibility": true
+    }
+  ],
+  "motions": {
+    "start": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "tap_back": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_open_menu_1#9"
+      }
+    ],
+    "tap_choice_0": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_wardrobe_select_001#9"
+      }
+    ]
+  }
+}

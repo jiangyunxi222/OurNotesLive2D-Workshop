@@ -4276,22 +4276,6 @@
         "command": "start_mtn ournotes_l2d_carrier_uika ws_toggle_costume#9"
       }
     ],
-    "ui_close#4": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn ournotes_l2d_carrier_uika ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_uika ws_hide_text#5",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
-      }
-    ],
     "ws_menu_timeout#5": [
       {
         "name": "run",
@@ -4574,6 +4558,22 @@
         "fade_out": 1000,
         "fade_in": 1000,
         "fade_in_loop": 1000
+      }
+    ],
+    "ws_wardrobe_pause_menu#6": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "stop_mtn 4; stop_mtn 5",
+        "var_floats": [
+          {
+            "name": "ws_menu_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
       }
     ]
   },

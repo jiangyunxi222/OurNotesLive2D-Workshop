@@ -264,6 +264,73 @@
           "Name": "切换表情",
           "Command": "next_exp"
         }
+      ],
+      "Start": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "Command": "add_submodel 001_wardrobe_trigger.model.json 2",
+          "VarFloats": [
+            {
+              "Name": "ws_wardrobe_open",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ]
+        }
+      ],
+      "ws_wardrobe_show#9": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_wardrobe_open",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_wardrobe_open",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "Command": "remove_submodel 001_wardrobe_trigger.model.json; add_submodel 001_wardrobe.model.json 3"
+        }
+      ],
+      "ws_wardrobe_close#9": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_wardrobe_open",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_wardrobe_open",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "Command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_wardrobe_trigger.model.json 2"
+        }
+      ],
+      "ws_wardrobe_select_001#9": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_wardrobe_close#9"
+        }
       ]
     },
     "Physics": "assets/d2dd30c9f7dc351493a7749a.physics3.json",
