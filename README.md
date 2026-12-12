@@ -4,6 +4,12 @@
 
 按乐队浏览封面、衣装数量和单角色 WPK。下载后可在 Live2DViewerEX 或 LuvPet 导入。[角色封面介绍](workshop/SHOWCASE.md) · [GitHub 发布](https://github.com/jiangyunxi222/OurNotesLive2D-Workshop/releases/latest)
 
+## 2026-12-12 资源更新
+
+MyGO!!!!! 五人各新增冬季常服和外套版，琴平凪新增生日服。角色源文件现有 53 人、283 套衣装。另修订 3 条简中字幕，剧情道具 [LOGOUT](workshop/props/logout/logout.model3.json) 单独收录。
+
+以上更新尚待 EX Studio 打包和导入测试。已发布的 v1.1.0 WPK 保持原版。
+
 ## 交互
 
 点击头部切换表情，脸部播放语音，上身与左右手臂播放动作，腰部换装，下身打开菜单。

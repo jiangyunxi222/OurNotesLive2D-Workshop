@@ -62,6 +62,20 @@
       "ignore_visibility": true
     },
     {
+      "name": "choice_7",
+      "id": "choice_7",
+      "motion": "tap_choice_7",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_8",
+      "id": "choice_8",
+      "motion": "tap_choice_8",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
       "name": "back",
       "id": "back",
       "motion": "tap_back",
@@ -204,6 +218,38 @@
           }
         ],
         "command": "start_mtn ournotes_l2d_carrier_soyo ws_wardrobe_select_007#9"
+      }
+    ],
+    "tap_choice_7": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_soyo ws_wardrobe_select_008#9"
+      }
+    ],
+    "tap_choice_8": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_soyo ws_wardrobe_select_009#9"
       }
     ]
   }

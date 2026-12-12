@@ -12,10 +12,10 @@
   "coverCostume": 1,
   "coverSha256": "7c11ea356f0fb464bd423152222abf4e1b27b908376c3e85013ea24229415252",
   "counts": {
-    "costumes": 8,
+    "costumes": 10,
     "voices": 30,
-    "actions": 419,
-    "expressions": 279
+    "actions": 545,
+    "expressions": 343
   },
   "release": {
     "state": "published",
@@ -23,6 +23,14 @@
     "nativeMenu": "code-verified",
     "wpkVerification": "pending",
     "genderTagReview": false,
-    "codeAudit": "passed"
+    "codeAudit": "passed",
+    "sourceUpdate": {
+      "date": "2026-12-12",
+      "state": "pending-repack",
+      "costumes": [
+        9,
+        10
+      ]
+    }
   }
 }

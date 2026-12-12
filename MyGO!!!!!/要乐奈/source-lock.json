@@ -191,6 +191,20 @@
       "viewerexFollowup": [
         "lipSync"
       ]
+    },
+    {
+      "file": "010_costume.model3.json",
+      "provider": "story",
+      "model": "adv_live2d_rana_003_casual_winter_01",
+      "manifest": "https://storage.bdon.moe/moenotes/models/adv_live2d_rana_003_casual_winter_01.json",
+      "manifest_sha256": "b5af7d0d96945b47398792e7d8d019c480f657d20c9d7258c1d3cf19c97c728e"
+    },
+    {
+      "file": "011_costume.model3.json",
+      "provider": "story",
+      "model": "adv_live2d_rana_003_casual_winter_01_outer",
+      "manifest": "https://storage.bdon.moe/moenotes/models/adv_live2d_rana_003_casual_winter_01_outer.json",
+      "manifest_sha256": "20125b43f804dd4ef0e0690f3bc1885e6b32cf9fad92cd79d12e092aed2d39ff"
     }
   ],
   "assets": {
@@ -198,7 +212,9 @@
       "https://storage.bdon.moe/moenotes/assets/47af3ac1be66fbedfcd286c5fcdd4b0c26bf6820f561a5c6a4e6414f8a8a3b3c.json.gz#expression=exp_smile05.exp3"
     ],
     "assets/expressions/087b685da30e440406d232cec0154a77.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_sad01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_sad01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_sad01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_sad01.exp3"
     ],
     "assets/expressions/0e8381199e101c90a86393eed7e67188.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/47af3ac1be66fbedfcd286c5fcdd4b0c26bf6820f561a5c6a4e6414f8a8a3b3c.json.gz#expression=exp_kime02.exp3"
@@ -207,14 +223,18 @@
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_kime02.exp3"
     ],
     "assets/expressions/14466384a69b3287d55d6f98a5fe9e55.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_serious01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_serious01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_serious01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_serious01.exp3"
     ],
     "assets/expressions/16612a22117ac3b0d579668d75076b75.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_shadow01.exp3",
       "https://storage.bdon.moe/moenotes/assets/47af3ac1be66fbedfcd286c5fcdd4b0c26bf6820f561a5c6a4e6414f8a8a3b3c.json.gz#expression=exp_shadow01.exp3",
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_shadow01.exp3",
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_shadow01.exp3",
-      "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_shadow01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_shadow01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_shadow01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_shadow01.exp3"
     ],
     "assets/expressions/19d079e9585166ffabbd7254f777e7f0.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_smile05.exp3"
@@ -259,7 +279,9 @@
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_smile04.exp3"
     ],
     "assets/expressions/4552c9d4a95d6001de9efc916165b294.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_idle02.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_idle02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_idle02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_idle02.exp3"
     ],
     "assets/expressions/45ef2f6523b12ef609613957a0c06748.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_surprised01.exp3"
@@ -277,7 +299,9 @@
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_cry01.exp3"
     ],
     "assets/expressions/5b6e8766769bdbd9ec2b01e252f8f9e2.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_angry01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_angry01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_angry01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_angry01.exp3"
     ],
     "assets/expressions/5dc200479ee0977db2e4d571f4a4cd18.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_kime01.exp3"
@@ -292,10 +316,14 @@
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_smile05.exp3"
     ],
     "assets/expressions/735323476071f6e9e3d2a1caacfe1347.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_kime02.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_kime02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_kime02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_kime02.exp3"
     ],
     "assets/expressions/737ac01c62c76c92432e5c4394cb9d42.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile06.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile06.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_smile06.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_smile06.exp3"
     ],
     "assets/expressions/7584cebba44e9227c78a86ba717e1277.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_kime01.exp3"
@@ -319,10 +347,14 @@
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_idle02.exp3"
     ],
     "assets/expressions/8cf9ec990a09186720ae0645b85f4ca7.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_idle01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_idle01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_idle01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_idle01.exp3"
     ],
     "assets/expressions/91bdea1a1cb0a2e300075c7fcc7bd41f.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_idle03.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_idle03.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_idle03.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_idle03.exp3"
     ],
     "assets/expressions/91c039e372a85d2360530780c61dfa62.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_cry01.exp3"
@@ -340,10 +372,14 @@
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_pale01.exp3"
     ],
     "assets/expressions/a4f2cf8094e0c8d1bd895f51234681f0.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile03.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile03.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_smile03.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_smile03.exp3"
     ],
     "assets/expressions/a825c9369082d55cf52dde942433b299.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile02.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_smile02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_smile02.exp3"
     ],
     "assets/expressions/aa94a73021bd7bb72cd7df73237ead53.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_pale01.exp3"
@@ -379,16 +415,24 @@
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_smile03.exp3"
     ],
     "assets/expressions/c1940ac5db46ffa0969cb8091de986b1.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_pale01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_pale01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_pale01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_pale01.exp3"
     ],
     "assets/expressions/c7be18d424c18caad78e0f0109b0cd5a.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile05.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile05.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_smile05.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_smile05.exp3"
     ],
     "assets/expressions/c94f3982c836e46d186dd76274cd8cd3.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_surprised01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_surprised01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_surprised01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_surprised01.exp3"
     ],
     "assets/expressions/cc524e3ba7aa050d5acf07ae8a13eae8.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile04.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile04.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_smile04.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_smile04.exp3"
     ],
     "assets/expressions/cfaea593efa53deb72456f65ed8d5301.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_cry01.exp3"
@@ -407,10 +451,14 @@
       "https://storage.bdon.moe/moenotes/assets/47af3ac1be66fbedfcd286c5fcdd4b0c26bf6820f561a5c6a4e6414f8a8a3b3c.json.gz#expression=exp_pale02.exp3",
       "https://storage.bdon.moe/moenotes/assets/82c0108aa0cdfe7b83f33c2be21cb2c69de65ab147026be2925b112b613853cc.json.gz#expression=exp_pale02.exp3",
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_pale02.exp3",
-      "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_pale02.exp3"
+      "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_pale02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_pale02.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_pale02.exp3"
     ],
     "assets/expressions/d3ea99f4d345a54a07b65000de793a80.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_kime01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_kime01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_kime01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_kime01.exp3"
     ],
     "assets/expressions/d6d7cc76bb6b9e87d35d72e98a533831.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/db090e753237981d9071ce5228306599b3a23b880ef2c3cfb57cad03d596ae58.json.gz#expression=exp_sad01.exp3"
@@ -428,7 +476,9 @@
       "https://storage.bdon.moe/moenotes/assets/47af3ac1be66fbedfcd286c5fcdd4b0c26bf6820f561a5c6a4e6414f8a8a3b3c.json.gz#expression=exp_idle01.exp3"
     ],
     "assets/expressions/e64890297474bed4240d06eb740ff3c7.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_cry01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_cry01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_cry01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_cry01.exp3"
     ],
     "assets/expressions/e9c43edc271dc5297191ec2aaa949bd5.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_smile01.exp3"
@@ -443,7 +493,9 @@
       "https://storage.bdon.moe/moenotes/assets/93b307f748d872e63e2dc6b1d4c64cbb73ef2505015b0c307cd8f495aac1fd0f.json.gz#expression=exp_smile06.exp3"
     ],
     "assets/expressions/f1fb7e07b217e5745c3db18613b08085.exp3.json": [
-      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile01.exp3"
+      "https://storage.bdon.moe/moenotes/assets/01828c6f213a92adddc22bece3f54b80e7821d1f18ff758a4899570140d01e35.json.gz#expression=exp_smile01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#expression=exp_smile01.exp3",
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#expression=exp_smile01.exp3"
     ],
     "assets/expressions/f25f3360a198a50fbecec2685cf27f5b.exp3.json": [
       "https://storage.bdon.moe/moenotes/assets/47af3ac1be66fbedfcd286c5fcdd4b0c26bf6820f561a5c6a4e6414f8a8a3b3c.json.gz#expression=exp_smile02.exp3"
@@ -6320,6 +6372,372 @@
     ],
     "assets/motions/voice_mouth_4e1c91d8708a607924afe356.mtn": [
       "derived-from:assets/voices/curated_adv_voice_mujica_002_1_08_048.wav#sha256=4408a76c407ed83054044f45a950a4be90ed2b1c2ed868b4551ec2e1f1a692d9"
+    ],
+    "assets/models/upstream_3d8dfe10e95d5c14887c9043.moc3": [
+      "https://storage.bdon.moe/moenotes/assets/3d8dfe10e95d5c14887c9043d082fa68778da74b8240cbe72a235371ff0dcf9f.moc3.gz"
+    ],
+    "assets/textures/upstream_eb68b65646ef8852faf10f15.png": [
+      "https://storage.bdon.moe/moenotes/assets/eb68b65646ef8852faf10f1532abfd41bd9f14651f10959f6952a09bac8d407d.png"
+    ],
+    "assets/textures/upstream_abb4cba622c5b8b1520dab04.png": [
+      "https://storage.bdon.moe/moenotes/assets/abb4cba622c5b8b1520dab04980abc20b7b692884db61158af4ed6e7c66de31c.png"
+    ],
+    "assets/physics/source_1fbbed0a8c74e39c4e0435f7.physics3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#physics"
+    ],
+    "assets/motions/upstream_sync_de7207c5b7e7d6dddadbbf25.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_thinking01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_17465a31da1163a7dd854031.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_surprised01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_5d17a26cff6846367b887ad5.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_nod01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_e3fe5e04c681ed3476629a78.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_check01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_2e2ef1c47f324a4293b0fc97.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_bye02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_23651c02d74b0ffb2f2b0fe5.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_bye01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0e8a912c455ffe383cdaa3be.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_bye02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ec67478f5943050d390073bf.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_cry01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_b7382511aa59a80e5e97de94.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_bye01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_9242e32d3b37660d8ce3cb9f.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_look02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0288ebb9b2d71a77b8a4865d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_smile02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_65aef37ad0c2f68aa60b2de3.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_smile02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_1ca0cab8e5238ec375ff2802.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_question01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_5356524b213d2e23d6b47210.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_thinking01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_b0ca5917519d5b4dd0b0ff8e.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_look01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_f80c7aba998ad98462cf5580.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_surprised01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ad70fa5bcd9266ba343d9302.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_sad01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_999159d246ef6ab3919b5261.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_check01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_125373d0cee08aece2e0bb10.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_nod01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_3d4fe9c55941ac4600ebe127.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_smile01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_9bb7a23aa0e08b214c39a16a.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_nod02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_3fddff72910d93496a32366e.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_nod01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_05daf00697655f7c80a3559b.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_sad01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_63fc22da2bc91dd8390e2f01.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_look01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_dbf83506e0caa1d654db2ed6.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_question01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_97051b3793e4b316206a6adf.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_angry01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_b1494308f11ab06b0bd7afbd.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_kime01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_662b322771a9662468a0e711.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_nod02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_8b7b234d815eccd755f254bd.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_look02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6ab456e712cc8719ebe73961.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_angry01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_e45c538a6b4135ad749fd755.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_sad01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_3bb5e402b162ae71f1d03072.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_surprised01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0e012ee83b234c0c50d557ae.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_look01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_287118a6e3efe5a2946a6262.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_look02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a3c4c34d3352eeb9c6ae3e7f.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_denial01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_1751da9c85b3ab9d4d99a4fa.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_serious01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_f2f9c88e7cd2a98f19ca1a2e.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_smile01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_bb4dc24dd0d83f04f1056561.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_bye01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_7178f4dc0b71e5773683af3f.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_serious01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_46fa0090273d011f91a82c9e.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_kime01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_835f7e958098849fb9662c03.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_idle01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6020b77ac6138ec511e5ff6b.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_cry01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a5f2d405285301e94960fa83.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_question01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_b3b9327888f1f006c721d56a.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_serious01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_4b8e939392422130a2c2e755.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_idle01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_5bd0c8de4f3a289e89df5ad6.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_denial01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_d67ceffed3b50ff7b58bd89a.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_check01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_5c20609903055f12ad4f8618.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_smile02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_df9cb91bdee97c11079fa934.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_nod02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_44eb544b3e314a5e75c85ade.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_angry01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_535a5be14f2f2e4aeafc1168.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_bye02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_bb62da8f1518d794d04ba065.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_smile01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_4602a15a431cbff7c452d01b.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_thinking01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_c8b7b2ba53fe1d19905c5833.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_kime01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ef5f6c410a6732432b9ac9b1.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_denial01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a01475320b4fc356200e5a9d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_cry01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_8a355ab63d86039a56245f3d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/847d327a5cd07ec3791ebb206dcb563f36caa6dccce3887e498180a5fd1f01c4.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01%2Fcommon%2Fmotions%2Fmtn_idle01_C.motion3.json"
+    ],
+    "assets/models/upstream_a3c1516496281ee3d8ff546c.moc3": [
+      "https://storage.bdon.moe/moenotes/assets/a3c1516496281ee3d8ff546c7a75f1aa4be75eb71f5a8518b191a6c7704f3b56.moc3.gz"
+    ],
+    "assets/textures/upstream_cc1fd0e4b8fc9f1bef55bd8d.png": [
+      "https://storage.bdon.moe/moenotes/assets/cc1fd0e4b8fc9f1bef55bd8df2c10c1f9a79c1924fdc629e723b3aeef99410f3.png"
+    ],
+    "assets/textures/upstream_cbf4b6eab8473298f2aa0077.png": [
+      "https://storage.bdon.moe/moenotes/assets/cbf4b6eab8473298f2aa0077ab3f9ea2f8519420e8c87e2af754b882a80f3f32.png"
+    ],
+    "assets/physics/source_649d0b720bb5dc5bc0b55f84.physics3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#physics"
+    ],
+    "assets/motions/upstream_sync_2f5e67167aa4b556fe44b7e1.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_thinking01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a5cbd86efb529209827740a9.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_surprised01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6d2fa64db5aa2a3652acea42.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_nod01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6a2d9bc6b3dc15e82cee9dff.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_check01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0babac43064a24fb33d02bd7.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_bye02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0e6ac498c14f68e22b22dd17.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_bye01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a2d8a18efb19ca906538fd8d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_bye02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_c8eb7b4015377b8dfc9f86ee.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_cry01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_562b4e5348147bb4e7f34ea1.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_bye01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_4597e11b623ca870a72cd274.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_look02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_13300c73e4dabb383dc04eb1.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_smile02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ede32740395ed2e6e56d2639.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_smile02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_039c142e498ba0bd172cfc68.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_question01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_f8892f27af0b6ea9d556a91d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_thinking01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_8a0b57621d9689a3759b615f.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_look01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ee3fe5f1da8406b118059fcb.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_surprised01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6ad12f95537052c8a6a7dd6d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_sad01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_2b69eeb11f0d626748d527e4.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_check01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6666bdd4e8712a457ea96ed5.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_nod01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_bfc6b783d9a180d818ebad5c.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_smile01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_cf427c4cfcafd269cb5cebd3.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_nod02_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_67abef011059c0ef8d31456f.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_nod01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_02020cc93f99551f8aa4fd74.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_sad01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_38f995c78f05580baae0bbd3.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_look01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_74ef2461cb986ecf5e60c9f6.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_question01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0e9f1d2ab77d597f4c3fa129.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_angry01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_6d436bc4d5d0adf9f1e34c5d.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_kime01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_89b97e5daeeb32fabd6e7a35.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_nod02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_8b48a0777d90e6951668b0a5.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_look02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_e86ac3e922f488810fb2fb16.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_angry01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_5d854b98ba725a9b0911dfcc.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_sad01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_593c8c9afda3bbf289d4cb47.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_surprised01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_07440a26f88f9db28797a79c.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_look01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_b09c849d0b7079fa21453dfc.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_look02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_0f3173aac2dd2131cc6a9b4b.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_denial01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_71125ce02a9a14c23ba633a8.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_serious01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_9e0c9d1944134d59075ed0c5.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_smile01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_fae6a2cac44cf69328cf23a7.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_bye01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_462a644d68967e289b88cbbb.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_serious01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_643659da482fdd1251576e6b.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_kime01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_817b65ef1e4a0a28fcaa6b06.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_idle01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_800887a238ab7fb5cf4d672e.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_cry01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_e9df74fe80600858851be3ed.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_question01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_622e789d5781393ef688879f.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_serious01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ac4f4cf210c9e666714e8ad2.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_idle01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_9d9e92c4a9d0908f948d6cf1.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_denial01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_400c3f5884571333d10f8abc.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_check01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_b8d1d8def1efab116dcbe727.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_smile02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_ba88204ae22d0df02c6b0204.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_nod02_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a5122b601541018cac913e15.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_angry01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a5690076271d37bb7032e78c.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_bye02_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_453bb7ad979eecf368bb8d8b.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_smile01_R.motion3.json"
+    ],
+    "assets/motions/upstream_sync_1cee0cd5b06fad3b21391d91.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_thinking01_C.motion3.json"
+    ],
+    "assets/motions/upstream_sync_91e747aa0242908f9fe1e289.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_kime01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_a6c3416b12d0263f23a18760.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_denial01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_13097894692b6f02f4cfa168.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_cry01_L.motion3.json"
+    ],
+    "assets/motions/upstream_sync_e2f4e788d49840377833e2d2.motion3.json": [
+      "https://storage.bdon.moe/moenotes/assets/9d500bd83aa46dc18dc9d9f22d21c0dc024a6589b9e3df55e7bea384f887c33e.json.gz#motion=Assets%2FAddressableResources%2FCharacter%2FLive2D%2F003_adv%2Fadv_live2d_rana_003_casual_winter_01_outer%2Fcommon%2Fmotions%2Fmtn_idle01_C.motion3.json"
     ]
   }
 }

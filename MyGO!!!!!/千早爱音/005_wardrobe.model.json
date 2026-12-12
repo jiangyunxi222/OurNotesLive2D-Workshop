@@ -205,6 +205,20 @@
           }
         ],
         "command": "start_mtn ournotes_l2d_carrier_anon ws_wardrobe_select_002#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_anon ws_wardrobe_select_012#9"
       }
     ],
     "tap_choice_2": [
@@ -221,6 +235,20 @@
           }
         ],
         "command": "start_mtn ournotes_l2d_carrier_anon ws_wardrobe_select_003#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn ournotes_l2d_carrier_anon ws_wardrobe_select_013#9"
       }
     ],
     "tap_choice_3": [
