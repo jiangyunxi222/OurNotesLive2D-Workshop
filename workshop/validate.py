@@ -37,7 +37,7 @@ def strings(value):
             yield from strings(item)
 
 
-def check_native(root, reference_models):
+def check_native(root, reference_models, game=None, tracked_assets=None):
     documents = {}
     pending = []
     model_files = [*root.glob("*.model*.json"), *(root / "assets/hitareas").glob("*.json"),
@@ -60,7 +60,7 @@ def check_native(root, reference_models):
         outer = {key: value for key, value in model.items() if key not in ("FileReferences", "motions")}
         pending.extend((identity, value) for value in strings(outer) if value.split(":")[0] in groups)
     visited = set()
-    allowed = {"循环动作", "停止动作", "循环语音", "停止语音", "循环换装", "停止换装", "恢复待机", "关闭菜单"}
+    allowed = {"循环动作", "停止动作", "循环语音", "停止语音", "循环换装", "停止换装", "恢复待机", "选择衣装"}
     while pending:
         identity, target = pending.pop()
         group, _, motion = target.partition(":")
@@ -80,9 +80,23 @@ def check_native(root, reference_models):
                 pending.append((identity, next_motion))
             choices = field(row, "Choices", [])
             if choices:
-                assert group == "ui_main#4" and len(choices) <= 5, (file, group)
+                assert field(row, "Text") == game and field(row, "TextDuration") == 30000, (file, group)
+                assert field(row, "Interruptable") is True
+                # Only restart the subtitle timer on open. Dismissal must leave the loops alone.
+                assert field(row, "Command", "") in ("", "stop_mtn 11; start_mtn ws_hold_captions#11")
+                assert not any(field(row, k) for k in ("PostCommand", "NextMtn", "PreMtn"))
+                assert all(field(v, "Type") == 1 for v in field(row, "VarFloats", []))
+                if group == "ui_main#4":
+                    assert len(choices) == 5 and len(rows) == 8, (file, group)
+                else:
+                    assert re.fullmatch(r"ui_wardrobe_\d+#4", group) and len(choices) <= 13, (file, group)
             for choice in choices:
-                assert field(choice, "Text") in allowed, (file, choice)
+                if group == "ui_main#4":
+                    assert field(choice, "Text") in allowed, (file, choice)
+                else:
+                    assert field(choice, "Text") and re.fullmatch(
+                        r"ui_main#4|ui_wardrobe_\d+#4|ws_wardrobe_select_\d+#9", field(choice, "NextMtn")
+                    ), (file, choice)
                 pending.append((identity, field(choice, "NextMtn")))
             for key in ("Command", "PostCommand"):
                 command_text = field(row, key, "")
@@ -96,9 +110,11 @@ def check_native(root, reference_models):
                     if words[:1] in (["add_submodel"], ["remove_submodel"], ["change_model"]):
                         assert len(words) >= 2 and words[1] in collected, (file, group, "model missing from package", words)
                     if words[:1] == ["replace_tex"]:
-                        assert len(words) >= 3 and (root / words[2]).is_file(), (file, group, "missing texture", words)
+                        assert len(words) >= 3
+                        exists = (root / words[2]).is_file() if tracked_assets is None else words[2] in tracked_assets
+                        assert exists, (file, group, "missing texture", words)
                     if words == ["hide_text"]:
-                        assert file.parent == root and file.name.startswith("00_integrated."), (file, group, "submodel hide_text aborts playback controls")
+                        assert file.parent == root and (file.name.startswith("00_integrated.") or group == "ws_wardrobe_close#9"), (file, group, "submodel hide_text aborts playback controls")
                     if words[:1] == ["start_mtn"]:
                         if len(words) == 2:
                             pending.append((identity, words[1]))
@@ -151,7 +167,7 @@ def validate():
         for name, expected in resources["files_sha256"].items():
             actual = read_bytes(role_root + "/" + name)
             assert hashlib.sha256(actual).hexdigest() == expected, (relative, name, "content hash mismatch")
-        check_native(ROOT / role_root, resources.get("reference_models", {}))
+        check_native(ROOT / role_root, resources.get("reference_models", {}), entry["game"])
         native = read_json(entry["model"])
         assert native.get("FileReferences") or native.get("model"), relative
 

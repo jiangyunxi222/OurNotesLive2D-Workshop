@@ -21,13 +21,7 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "Command": "add_submodel 001_wardrobe_trigger.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
+          "VarFloats": []
         }
       ],
       "ws_wardrobe_show#9": [
@@ -36,40 +30,16 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "remove_submodel 001_wardrobe_trigger.model.json; add_submodel 001_wardrobe.model.json 3"
+          "NextMtn": "ui_wardrobe_1#4"
         }
       ],
       "ws_wardrobe_close#9": [
         {
-          "Name": "run",
+          "Name": "dismiss",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
-          "Command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_wardrobe_trigger.model.json 2"
+          "Command": "hide_text"
         }
       ],
       "ws_wardrobe_select_001#9": [
@@ -79,6 +49,20 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "NextMtn": "ws_wardrobe_close#9"
+        }
+      ],
+      "ui_wardrobe_1#4": [
+        {
+          "Name": "page_1",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "01  春季便服",
+              "NextMtn": "ws_wardrobe_select_001#9"
+            }
+          ]
         }
       ]
     },

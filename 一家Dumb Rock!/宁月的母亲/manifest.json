@@ -14,8 +14,8 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "a33100aca0a4d42db996ea028b7af813af7548bb5335626c2f300ef1659d60a2",
-    "00_integrated.model3.json": "9a66ec1279746735644287ea88c3a751cf6c6511cc21aeca89c3ef985c0b9e02",
+    "001_costume.model3.json": "c1d8e14dd5508b1175d4f81d9e05b0e0569510840c941460c2471af4ed706156",
+    "00_integrated.model3.json": "2bc902c7663fc9b4d0f2f5f1d7bc28ad31ab079acafdd2d0fe57375df30c61a0",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/1036f7196dd05791c0e38e7909dbd24d.exp3.json": "ee110162979ed4f7d59c3e28d5c391e5cbd866585abb0cbe9f72edc1143183da",
     "assets/expressions/e83d22cd04e050a7d3b4c833204759f0.exp3.json": "8e2f085dd91c2d2218c8c78bf3dae287136125c7329da5d4676fe027dc62dba9",
@@ -69,7 +69,7 @@
   },
   "interaction_repairs": true,
   "menu_version": 2,
-  "menu_policy": "independent_ui_layer_stateless_navigation",
+  "menu_policy": "native_choices",
   "body_voice_tap_opens_menu": false,
   "hit_trigger_policy": "anatomical_overlay_v3",
   "click_overlay_models": 1,
@@ -160,5 +160,11 @@
   "curated_voice_counts": {
     "primary": 21
   },
-  "workshop_wardrobe_revision": 1
+  "workshop_wardrobe_revision": 1,
+  "reference_models": {
+    "001_menu.model.json": "9189e30c6bffc6676b30259a7f09069f90387772686f4e9adc08cf366370588b",
+    "001_wardrobe.model.json": "e50047906d3457a3bb3e4b7cc6e9262d72909d1107c72d68e3476e9e18174f71"
+  },
+  "ex_choice_timeout_ms": 30000,
+  "menu_caption_guard": true
 }

@@ -8983,13 +8983,7 @@
         "motion_duration": 1,
         "command": "start_mtn ournotes_l2d_carrier_arale ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_arale ws_hide_text#5; stop_mtn 7; stop_mtn 2; stop_all_sounds; start_mtn ournotes_l2d_carrier_arale ws_manual_voice_started_13#9",
         "next_mtn": "ws_voice_1_0#2",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
+        "var_floats": []
       }
     ],
     "ui_heart_expression#6": [
@@ -9057,11 +9051,6 @@
           },
           {
             "name": "page_loop_costume",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
-            "name": "ws_menu_open",
             "type": 2,
             "code": "assign 0"
           }
@@ -17161,338 +17150,6 @@
         "post_command": "start_mtn ournotes_l2d_carrier_arale ws_action_ready_13#9"
       }
     ],
-    "ws_voice_0_1#2": [
-      {
-        "name": "voice_0",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_122.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_862d730f373fe050a38b0bb3.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_1",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_047.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_42be9c5e9ea62a5d72e5ecff.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_2",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_020.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_949e996fb6b5bc735fbb8a48.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_3",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_052.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_8ae193ab6103aab3fb7391b9.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_4",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_108.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_4162055bdf65092de6fd203f.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_5",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_001.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_dbd3eb84b994bafb2f17cec8.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_6",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_119.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_fd828b974c7195ba99b551ab.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_7",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_010.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_a459b17ff55ac443906a9c4b.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_8",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_092.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_ef8c35b27188e1bc7bd673e0.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_9",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_158.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_805282210a7bacf50de3a3a2.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_10",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_084.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_715b3a58b0e19a78ca8e3e38.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_11",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_253.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_90c718355657518e53e1aee1.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_12",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_108.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_330494443f536f79952fa5a4.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_13",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_086.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_ef20645106581f9678af56f8.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_14",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_218.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_8fc3191c1cb7d70f0395d754.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_15",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_195.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_e95cfba6cd3d8c2e778408f1.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_16",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_053.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_4ce2797e38db647c774d5c7e.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_17",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_063.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_431771fe8ef59907ac3da392.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_18",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_058.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_e4f15a0122aa819eaa41ca67.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_19",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_091.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_054ca0ce4978aaa85f3f978e.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_20",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_122.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_09b568379c6ec78f654df11d.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_21",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_030.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_87b86aebad344207f9148bd3.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_22",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_026.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_bf5f34664067ccafeb94cec2.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_23",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_20_004.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_e7c35a3ec7edf22bb6401d23.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_24",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_025.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_9667d4af417d894b7629ac7c.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_25",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_012.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_f44046f39c5840d4ba389b77.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_26",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_109.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_9f76a15cc460d5040bbc89ec.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_27",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_01_089.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_04bb71e2ed1c2c2652ed3ce8.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_28",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_094.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_286bb7ec844b27c2b2f1d5b6.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      },
-      {
-        "name": "voice_29",
-        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_028.wav",
-        "command": "lip_sync disable",
-        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true,
-        "file": "assets/motions/voice_mouth_d23faa6ec47b7f0be0f75378.mtn",
-        "fade_in": 0,
-        "fade_out": 80
-      }
-    ],
     "ws_voice_1_0#2": [
       {
         "name": "voice_0",
@@ -17850,6 +17507,338 @@
         "priority": 9,
         "interruptable": true,
         "text": "小律一旦变成那样\n就谁都拦不住了啊！！！",
+        "file": "assets/motions/voice_mouth_d23faa6ec47b7f0be0f75378.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      }
+    ],
+    "ws_voice_0_1#2": [
+      {
+        "name": "voice_0",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_122.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_862d730f373fe050a38b0bb3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_1",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_047.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_42be9c5e9ea62a5d72e5ecff.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_2",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_02_020.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_949e996fb6b5bc735fbb8a48.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_3",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_052.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_8ae193ab6103aab3fb7391b9.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_4",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_108.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_4162055bdf65092de6fd203f.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_5",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_17_001.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_dbd3eb84b994bafb2f17cec8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_6",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_119.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_fd828b974c7195ba99b551ab.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_7",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_010.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_a459b17ff55ac443906a9c4b.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_8",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_092.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ef8c35b27188e1bc7bd673e0.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_9",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_158.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_805282210a7bacf50de3a3a2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_10",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_08_084.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_715b3a58b0e19a78ca8e3e38.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_11",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_253.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_90c718355657518e53e1aee1.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_12",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_108.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_330494443f536f79952fa5a4.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_13",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_11_086.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_ef20645106581f9678af56f8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_14",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_218.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_8fc3191c1cb7d70f0395d754.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_15",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_195.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e95cfba6cd3d8c2e778408f1.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_16",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_053.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_4ce2797e38db647c774d5c7e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_17",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_01_063.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_431771fe8ef59907ac3da392.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_18",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_15_058.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e4f15a0122aa819eaa41ca67.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_19",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_exstory_1_03_091.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_054ca0ce4978aaa85f3f978e.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_20",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_09_122.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_09b568379c6ec78f654df11d.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_21",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_10_030.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_87b86aebad344207f9148bd3.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_22",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_026.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_bf5f34664067ccafeb94cec2.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_23",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_20_004.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_e7c35a3ec7edf22bb6401d23.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_24",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_12_025.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_9667d4af417d894b7629ac7c.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_25",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_13_012.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_f44046f39c5840d4ba389b77.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_26",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_18_109.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_9f76a15cc460d5040bbc89ec.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_27",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_01_089.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_04bb71e2ed1c2c2652ed3ce8.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_28",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_14_094.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
+        "file": "assets/motions/voice_mouth_286bb7ec844b27c2b2f1d5b6.mtn",
+        "fade_in": 0,
+        "fade_out": 80
+      },
+      {
+        "name": "voice_29",
+        "sound": "assets/voices/curated_adv_voice_yumemita_003_1_16_028.wav",
+        "command": "lip_sync disable",
+        "post_command": "lip_sync enable; start_mtn ournotes_l2d_carrier_arale ws_voice_finished_13#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true,
         "file": "assets/motions/voice_mouth_d23faa6ec47b7f0be0f75378.mtn",
         "fade_in": 0,
         "fade_out": 80
@@ -18223,28 +18212,8 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
+        "var_floats": [],
         "next_mtn": "ws_voice_1_1#2"
-      },
-      {
-        "name": "captions_1_1",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "next_mtn": "ws_voice_0_1#2"
       }
     ],
     "ws_voice_gap#7": [
@@ -18254,268 +18223,6 @@
         "interruptable": true,
         "motion_duration": 2500,
         "post_command": "start_mtn ournotes_l2d_carrier_arale ws_voice_ready_13#9"
-      }
-    ],
-    "web_cycle_action#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn ournotes_l2d_carrier_arale ws_toggle_action#9"
-      }
-    ],
-    "web_cycle_voice#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn ournotes_l2d_carrier_arale ws_toggle_voice#9"
-      }
-    ],
-    "web_cycle_costume#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn ournotes_l2d_carrier_arale ws_toggle_costume#9"
-      }
-    ],
-    "ws_menu_timeout#5": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 60000,
-        "next_mtn": "ws_menu_close#6"
-      }
-    ],
-    "ws_menu_close#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn ournotes_l2d_carrier_arale ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_arale ws_hide_text#5",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
-      }
-    ],
-    "ws_refresh_menu#9": [
-      {
-        "name": "000",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_000#9"
-      },
-      {
-        "name": "001",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_001#9"
-      },
-      {
-        "name": "010",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_010#9"
-      },
-      {
-        "name": "011",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_011#9"
-      },
-      {
-        "name": "100",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_100#9"
-      },
-      {
-        "name": "101",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_101#9"
-      },
-      {
-        "name": "110",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_110#9"
-      },
-      {
-        "name": "111",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale_costume_013_menu state_111#9"
-      }
-    ],
-    "ws_menu_mark_open#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ],
-        "command": "start_mtn ournotes_l2d_carrier_arale ws_hide_text#5; start_mtn ws_menu_timeout#5"
       }
     ],
     "idle": [
@@ -18555,32 +18262,11 @@
             "name": "page_loop_costume",
             "type": 2,
             "code": "assign 0"
-          },
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
           }
         ],
         "fade_out": 1000,
         "fade_in": 1000,
         "fade_in_loop": 1000
-      }
-    ],
-    "ws_wardrobe_pause_menu#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "stop_mtn 4; stop_mtn 5",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
       }
     ]
   },

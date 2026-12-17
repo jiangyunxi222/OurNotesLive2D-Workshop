@@ -22,7 +22,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -48,11 +48,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -61,7 +56,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -87,11 +82,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -100,7 +90,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -126,11 +116,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -139,7 +124,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -165,11 +150,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -178,7 +158,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -204,11 +184,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -217,7 +192,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -243,11 +218,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -256,7 +226,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -282,11 +252,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -295,7 +260,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -321,11 +286,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -336,7 +296,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -362,11 +322,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -375,7 +330,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -401,11 +356,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -414,7 +364,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -440,11 +390,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -453,7 +398,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -479,11 +424,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -492,7 +432,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -518,11 +458,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -531,7 +466,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -557,11 +492,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -570,7 +500,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -596,11 +526,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -609,7 +534,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -635,11 +560,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -650,7 +570,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -676,11 +596,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -689,7 +604,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -715,11 +630,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -728,7 +638,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -754,11 +664,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -767,7 +672,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -793,11 +698,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -806,7 +706,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -832,11 +732,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -845,7 +740,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -871,11 +766,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -884,7 +774,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -910,11 +800,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -923,7 +808,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -949,11 +834,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -964,7 +844,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -990,11 +870,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1003,7 +878,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1029,11 +904,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1042,7 +912,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1068,11 +938,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1081,7 +946,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1107,11 +972,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1120,7 +980,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1146,11 +1006,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1159,7 +1014,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1185,11 +1040,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1198,7 +1048,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1224,11 +1074,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1237,7 +1082,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1263,11 +1108,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -1278,7 +1118,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1304,11 +1144,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1317,7 +1152,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1343,11 +1178,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1356,7 +1186,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1382,11 +1212,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1395,7 +1220,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1421,11 +1246,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1434,7 +1254,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1460,11 +1280,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1473,7 +1288,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1499,11 +1314,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1512,7 +1322,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1538,11 +1348,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1551,7 +1356,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1577,11 +1382,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -1592,7 +1392,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1618,11 +1418,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1631,7 +1426,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1657,11 +1452,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1670,7 +1460,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1696,11 +1486,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1709,7 +1494,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1735,11 +1520,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1748,7 +1528,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1774,11 +1554,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1787,7 +1562,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1813,11 +1588,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1826,7 +1596,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1852,11 +1622,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1865,7 +1630,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1891,11 +1656,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -1906,7 +1666,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1932,11 +1692,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1945,7 +1700,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -1971,11 +1726,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -1984,7 +1734,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2010,11 +1760,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2023,7 +1768,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2049,11 +1794,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2062,7 +1802,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2088,11 +1828,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2101,7 +1836,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2127,11 +1862,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2140,7 +1870,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2166,11 +1896,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2179,7 +1904,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2205,11 +1930,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -2220,7 +1940,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2246,11 +1966,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2259,7 +1974,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2285,11 +2000,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2298,7 +2008,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2324,11 +2034,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2337,7 +2042,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2363,11 +2068,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2376,7 +2076,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2402,11 +2102,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2415,7 +2110,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2441,11 +2136,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2454,7 +2144,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2480,11 +2170,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -2493,7 +2178,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; hide_text; remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "remove_submodel 009_costume.model3.json; remove_submodel 009_hitareas.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -2519,11 +2204,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -2893,7 +2573,7 @@
       "restore_costume": [
         {
           "Name": "restore_001",
-          "Command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
+          "Command": "add_submodel 001_costume.model3.json 1; add_submodel 001_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2907,7 +2587,7 @@
         },
         {
           "Name": "restore_002",
-          "Command": "remove_submodel 002_wardrobe.model.json; add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
+          "Command": "add_submodel 002_costume.model3.json 1; add_submodel 002_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2921,7 +2601,7 @@
         },
         {
           "Name": "restore_003",
-          "Command": "remove_submodel 003_wardrobe.model.json; add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
+          "Command": "add_submodel 003_costume.model3.json 1; add_submodel 003_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2935,7 +2615,7 @@
         },
         {
           "Name": "restore_004",
-          "Command": "remove_submodel 004_wardrobe.model.json; add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
+          "Command": "add_submodel 004_costume.model3.json 1; add_submodel 004_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2949,7 +2629,7 @@
         },
         {
           "Name": "restore_005",
-          "Command": "remove_submodel 005_wardrobe.model.json; add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
+          "Command": "add_submodel 005_costume.model3.json 1; add_submodel 005_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2963,7 +2643,7 @@
         },
         {
           "Name": "restore_006",
-          "Command": "remove_submodel 006_wardrobe.model.json; add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
+          "Command": "add_submodel 006_costume.model3.json 1; add_submodel 006_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2977,7 +2657,7 @@
         },
         {
           "Name": "restore_007",
-          "Command": "remove_submodel 007_wardrobe.model.json; add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
+          "Command": "add_submodel 007_costume.model3.json 1; add_submodel 007_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -2991,7 +2671,7 @@
         },
         {
           "Name": "restore_008",
-          "Command": "remove_submodel 008_wardrobe.model.json; add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
+          "Command": "add_submodel 008_costume.model3.json 1; add_submodel 008_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -3005,7 +2685,7 @@
         },
         {
           "Name": "restore_009",
-          "Command": "remove_submodel 009_wardrobe.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "MotionDuration": 1,
           "Priority": 9,
           "Interruptable": true,
@@ -3086,7 +2766,7 @@
               "Code": "assign 0"
             },
             {
-              "Name": "ws_wardrobe_open",
+              "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
             }
@@ -4137,7 +3817,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_2",
@@ -4167,7 +3847,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_3",
@@ -4197,7 +3877,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_4",
@@ -4227,7 +3907,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_5",
@@ -4257,7 +3937,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_6",
@@ -4287,7 +3967,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_7",
@@ -4317,7 +3997,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_8",
@@ -4347,7 +4027,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_9",
@@ -4377,7 +4057,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_set_page_loop_action_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         }
       ],
       "ws_set_page_loop_action_1#9": [
@@ -4409,7 +4089,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_2",
@@ -4439,7 +4119,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_3",
@@ -4469,7 +4149,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_4",
@@ -4499,7 +4179,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_5",
@@ -4529,7 +4209,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_6",
@@ -4559,7 +4239,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_7",
@@ -4589,7 +4269,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_8",
@@ -4619,7 +4299,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_9",
@@ -4649,7 +4329,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_set_page_loop_action_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         }
       ],
       "ws_sync_page_loop_voice#9": [
@@ -5043,7 +4723,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_2",
@@ -5073,7 +4753,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_3",
@@ -5103,7 +4783,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_4",
@@ -5133,7 +4813,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_5",
@@ -5163,7 +4843,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_6",
@@ -5193,7 +4873,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_7",
@@ -5223,7 +4903,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_8",
@@ -5253,7 +4933,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_9",
@@ -5283,7 +4963,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_set_page_loop_voice_0#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         }
       ],
       "ws_set_page_loop_voice_1#9": [
@@ -5315,7 +4995,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_2",
@@ -5345,7 +5025,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_3",
@@ -5375,7 +5055,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_4",
@@ -5405,7 +5085,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_5",
@@ -5435,7 +5115,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_6",
@@ -5465,7 +5145,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_7",
@@ -5495,7 +5175,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_8",
@@ -5525,7 +5205,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_9",
@@ -5555,7 +5235,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_set_page_loop_voice_1#9",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         }
       ],
       "ws_sync_page_loop_costume#9": [
@@ -5944,7 +5624,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_2",
@@ -5969,7 +5649,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_3",
@@ -5994,7 +5674,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_4",
@@ -6019,7 +5699,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_5",
@@ -6044,7 +5724,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_6",
@@ -6069,7 +5749,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_7",
@@ -6094,7 +5774,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_8",
@@ -6119,7 +5799,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_9",
@@ -6144,7 +5824,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_set_page_loop_costume_0#9; stop_mtn 7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         }
       ],
       "ws_set_page_loop_costume_1#9": [
@@ -6171,7 +5851,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_2",
@@ -6196,7 +5876,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_3",
@@ -6221,7 +5901,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_4",
@@ -6246,7 +5926,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_5",
@@ -6271,7 +5951,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_6",
@@ -6296,7 +5976,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_7",
@@ -6321,7 +6001,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_8",
@@ -6346,7 +6026,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         },
         {
           "Name": "costume_9",
@@ -6371,7 +6051,7 @@
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-          "PostCommand": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_refresh_menu#9; start_mtn ws_tick#8"
+          "PostCommand": "start_mtn ws_tick#8"
         }
       ],
       "ws_after_sync#9": [
@@ -6443,6 +6123,11 @@
               "Name": "page_loop_action",
               "Type": 1,
               "Code": "equal 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_set_page_loop_action_0#9"
@@ -6457,6 +6142,11 @@
               "Name": "page_loop_action",
               "Type": 1,
               "Code": "equal 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_set_page_loop_action_1#9"
@@ -6473,6 +6163,11 @@
               "Name": "page_loop_voice",
               "Type": 1,
               "Code": "equal 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_set_page_loop_voice_0#9"
@@ -6487,6 +6182,11 @@
               "Name": "page_loop_voice",
               "Type": 1,
               "Code": "equal 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_set_page_loop_voice_1#9"
@@ -6503,6 +6203,11 @@
               "Name": "page_loop_costume",
               "Type": 1,
               "Code": "equal 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_set_page_loop_costume_0#9"
@@ -6517,6 +6222,11 @@
               "Name": "page_loop_costume",
               "Type": 1,
               "Code": "equal 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_set_page_loop_costume_1#9"
@@ -6573,11 +6283,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 0"
-            },
             {
               "Name": "page_loop_costume",
               "Type": 1,
@@ -6706,13 +6411,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            }
-          ],
+          "VarFloats": [],
           "NextMtn": "ws_action_gate#8"
         }
       ],
@@ -8107,6 +7806,66 @@
       ],
       "ws_voice_gate#8": [
         {
+          "Name": "no_caption_start_1",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_voice_0_1#2"
+        },
+        {
           "Name": "start_1",
           "Priority": 9,
           "Interruptable": true,
@@ -8157,9 +7916,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_2",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_voice_0_1#2"
         },
         {
           "Name": "start_2",
@@ -8212,9 +8036,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_3",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_voice_0_1#2"
         },
         {
           "Name": "start_3",
@@ -8267,9 +8156,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_4",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_voice_0_1#2"
         },
         {
           "Name": "start_4",
@@ -8322,9 +8276,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_5",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 5"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_voice_0_1#2"
         },
         {
           "Name": "start_5",
@@ -8377,9 +8396,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_6",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 6"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_voice_0_1#2"
         },
         {
           "Name": "start_6",
@@ -8432,9 +8516,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_7",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 7"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_voice_0_1#2"
         },
         {
           "Name": "start_7",
@@ -8487,9 +8636,74 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_voice_run#6"
+        },
+        {
+          "Name": "no_caption_start_8",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 8"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_voice_0_1#2"
         },
         {
           "Name": "start_8",
@@ -8542,6 +8756,11 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_voice_run#6"
@@ -8631,6 +8850,66 @@
           ]
         },
         {
+          "Name": "no_caption_start_9",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "NextMtn": "ws_tick#8",
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 9"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_voice_0_1#2"
+        },
+        {
           "Name": "start_9",
           "Priority": 9,
           "Interruptable": true,
@@ -8681,6 +8960,11 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_voice_run#6"
@@ -9809,6 +10093,11 @@
               "Name": "ws_voice_ready",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "ws_reset_child#9"
@@ -9993,134 +10282,6 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_2#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_menu_mark_open#6; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 002_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_3#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_menu_mark_open#6; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 003_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_4#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_menu_mark_open#6; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 004_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_5#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_menu_mark_open#6; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 005_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_6#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_menu_mark_open#6; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 006_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_7#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_menu_mark_open#6; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 007_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_open_menu_8#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_menu_mark_open#6; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 008_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_close_menu#6": [
-        {
-          "Name": "001",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -10128,15 +10289,17 @@
               "Code": "equal 1"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 001_wardrobe.model.json; remove_submodel 001_menu.model.json; add_submodel 001_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_2#9": [
         {
-          "Name": "002",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10147,15 +10310,17 @@
               "Code": "equal 2"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 002_wardrobe.model.json; remove_submodel 002_menu.model.json; add_submodel 002_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_3#9": [
         {
-          "Name": "003",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10166,15 +10331,17 @@
               "Code": "equal 3"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 003_wardrobe.model.json; remove_submodel 003_menu.model.json; add_submodel 003_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_4#9": [
         {
-          "Name": "004",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10185,15 +10352,17 @@
               "Code": "equal 4"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 004_wardrobe.model.json; remove_submodel 004_menu.model.json; add_submodel 004_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_5#9": [
         {
-          "Name": "005",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10204,15 +10373,17 @@
               "Code": "equal 5"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 005_wardrobe.model.json; remove_submodel 005_menu.model.json; add_submodel 005_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_6#9": [
         {
-          "Name": "006",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10223,15 +10394,17 @@
               "Code": "equal 6"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 006_wardrobe.model.json; remove_submodel 006_menu.model.json; add_submodel 006_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_7#9": [
         {
-          "Name": "007",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10242,15 +10415,17 @@
               "Code": "equal 7"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 007_wardrobe.model.json; remove_submodel 007_menu.model.json; add_submodel 007_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_open_menu_8#9": [
         {
-          "Name": "008",
+          "Name": "run",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -10261,31 +10436,28 @@
               "Code": "equal 8"
             },
             {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
+              "Name": "ws_switching",
+              "Type": 1,
+              "Code": "equal 0"
             }
           ],
-          "Command": "remove_submodel 008_wardrobe.model.json; remove_submodel 008_menu.model.json; add_submodel 008_hitareas.model.json 2"
-        },
+          "NextMtn": "ui_main#4"
+        }
+      ],
+      "ws_close_menu#6": [
         {
-          "Name": "009",
+          "Name": "dismiss",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
+          "Command": "stop_mtn 4; hide_text",
           "VarFloats": [
             {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 9"
-            },
-            {
-              "Name": "ws_wardrobe_open",
+              "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
             }
-          ],
-          "Command": "remove_submodel 009_wardrobe.model.json; remove_submodel 009_menu.model.json; add_submodel 009_hitareas.model.json 2"
+          ]
         }
       ],
       "ws_hide_text#5": [
@@ -10294,38 +10466,14 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "hide_text"
-        }
-      ],
-      "ws_wardrobe_enter_001#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
+          "Command": "hide_text",
           "VarFloats": [
             {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
+              "Name": "ws_caption_hold",
               "Type": 2,
-              "Code": "assign 1"
+              "Code": "assign 0"
             }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_001 ws_wardrobe_pause_menu#6; remove_submodel 001_menu.model.json; add_submodel 001_wardrobe.model.json 3"
+          ]
         }
       ],
       "ws_wardrobe_select_001#9": [
@@ -10335,11 +10483,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10354,9 +10497,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10364,11 +10512,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10388,40 +10531,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_000"
-        }
-      ],
-      "ws_wardrobe_enter_002#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 2"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_002 ws_wardrobe_pause_menu#6; remove_submodel 002_menu.model.json; add_submodel 002_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_002#9": [
@@ -10431,11 +10548,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10450,9 +10562,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10460,11 +10577,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10484,40 +10596,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_001"
-        }
-      ],
-      "ws_wardrobe_enter_003#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 3"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_003 ws_wardrobe_pause_menu#6; remove_submodel 003_menu.model.json; add_submodel 003_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_003#9": [
@@ -10527,11 +10613,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10546,9 +10627,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10556,11 +10642,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10580,40 +10661,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_002"
-        }
-      ],
-      "ws_wardrobe_enter_004#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 4"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_004 ws_wardrobe_pause_menu#6; remove_submodel 004_menu.model.json; add_submodel 004_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_004#9": [
@@ -10623,11 +10678,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10642,9 +10692,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10652,11 +10707,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10676,40 +10726,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_003"
-        }
-      ],
-      "ws_wardrobe_enter_005#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 5"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_005 ws_wardrobe_pause_menu#6; remove_submodel 005_menu.model.json; add_submodel 005_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_005#9": [
@@ -10719,11 +10743,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10738,9 +10757,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10748,11 +10772,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10772,40 +10791,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_004"
-        }
-      ],
-      "ws_wardrobe_enter_006#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 6"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_006 ws_wardrobe_pause_menu#6; remove_submodel 006_menu.model.json; add_submodel 006_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_006#9": [
@@ -10815,11 +10808,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10834,9 +10822,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10844,11 +10837,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10868,40 +10856,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_005"
-        }
-      ],
-      "ws_wardrobe_enter_007#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 7"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_007 ws_wardrobe_pause_menu#6; remove_submodel 007_menu.model.json; add_submodel 007_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_007#9": [
@@ -10911,11 +10873,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10930,9 +10887,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -10940,11 +10902,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -10964,40 +10921,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_006"
-        }
-      ],
-      "ws_wardrobe_enter_008#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 8"
-            },
-            {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_switching",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_008 ws_wardrobe_pause_menu#6; remove_submodel 008_menu.model.json; add_submodel 008_wardrobe.model.json 3"
         }
       ],
       "ws_wardrobe_select_008#9": [
@@ -11007,11 +10938,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -11026,9 +10952,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -11036,11 +10967,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -11060,18 +10986,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_007"
-        }
-      ],
-      "ws_wardrobe_keep_costume#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "start_mtn ws_close_menu#6; start_mtn ws_start_costume_timer#9"
         }
       ],
       "carrier_switch_008": [
@@ -11080,7 +11002,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 001_wardrobe.model.json; hide_text; remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 001_costume.model3.json; remove_submodel 001_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11106,11 +11028,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11119,7 +11036,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 002_wardrobe.model.json; hide_text; remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 002_costume.model3.json; remove_submodel 002_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11145,11 +11062,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11158,7 +11070,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 003_wardrobe.model.json; hide_text; remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 003_costume.model3.json; remove_submodel 003_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11184,11 +11096,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11197,7 +11104,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 004_wardrobe.model.json; hide_text; remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 004_costume.model3.json; remove_submodel 004_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11223,11 +11130,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11236,7 +11138,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 005_wardrobe.model.json; hide_text; remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 005_costume.model3.json; remove_submodel 005_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11262,11 +11164,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11275,7 +11172,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 006_wardrobe.model.json; hide_text; remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 006_costume.model3.json; remove_submodel 006_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11301,11 +11198,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11314,7 +11206,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 007_wardrobe.model.json; hide_text; remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 007_costume.model3.json; remove_submodel 007_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11340,11 +11232,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         },
@@ -11353,7 +11240,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 008_wardrobe.model.json; hide_text; remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
+          "Command": "remove_submodel 008_costume.model3.json; remove_submodel 008_hitareas.model.json; add_submodel 009_costume.model3.json 1; add_submodel 009_hitareas.model.json 2",
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11379,11 +11266,6 @@
               "Name": "costume_loading",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ]
         }
@@ -11596,22 +11478,6 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "remove_submodel 009_wardrobe.model.json; start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_menu_mark_open#6; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 009_menu.model.json 2",
-          "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_wardrobe_enter_009#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
           "VarFloats": [
             {
               "Name": "selected_costume",
@@ -11619,22 +11485,12 @@
               "Code": "equal 9"
             },
             {
-              "Name": "costume_loading",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
               "Name": "ws_switching",
               "Type": 1,
               "Code": "equal 0"
-            },
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 2,
-              "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_nagi_costume_009 ws_wardrobe_pause_menu#6; remove_submodel 009_menu.model.json; add_submodel 009_wardrobe.model.json 3"
+          "NextMtn": "ui_main#4"
         }
       ],
       "ws_wardrobe_select_009#9": [
@@ -11644,11 +11500,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -11663,9 +11514,14 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
-          "NextMtn": "ws_wardrobe_keep_costume#9"
+          "NextMtn": "ws_start_costume_timer#9"
         },
         {
           "Name": "switch",
@@ -11673,11 +11529,6 @@
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
-            {
-              "Name": "ws_wardrobe_open",
-              "Type": 1,
-              "Code": "equal 1"
-            },
             {
               "Name": "costume_loading",
               "Type": 1,
@@ -11697,9 +11548,466 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "NextMtn": "carrier_switch_008"
+        }
+      ],
+      "ui_main#4": [
+        {
+          "Name": "state_000",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "循环动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "循环语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "循环换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_001",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "循环动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "循环语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "停止换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_010",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "循环动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "停止语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "循环换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_011",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "循环动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "停止语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "停止换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_100",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "停止动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "循环语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "循环换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_101",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "停止动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "循环语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "停止换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_110",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "停止动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "停止语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "循环换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        },
+        {
+          "Name": "state_111",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "停止动作",
+              "NextMtn": "ws_toggle_action#9"
+            },
+            {
+              "Text": "停止语音",
+              "NextMtn": "ws_toggle_voice#9"
+            },
+            {
+              "Text": "停止换装",
+              "NextMtn": "ws_toggle_costume#9"
+            },
+            {
+              "Text": "恢复待机",
+              "NextMtn": "ws_reset#9"
+            },
+            {
+              "Text": "选择衣装",
+              "NextMtn": "ui_wardrobe_1#4"
+            }
+          ],
+          "VarFloats": [
+            {
+              "Name": "page_loop_action",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_voice",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "page_loop_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        }
+      ],
+      "ui_wardrobe_1#4": [
+        {
+          "Name": "page_1",
+          "Text": "OurNotes",
+          "TextDuration": 30000,
+          "Interruptable": true,
+          "Choices": [
+            {
+              "Text": "01  常服",
+              "NextMtn": "ws_wardrobe_select_001#9"
+            },
+            {
+              "Text": "02  童年常服",
+              "NextMtn": "ws_wardrobe_select_002#9"
+            },
+            {
+              "Text": "03  演出服",
+              "NextMtn": "ws_wardrobe_select_003#9"
+            },
+            {
+              "Text": "04  初中二年级夏季校服",
+              "NextMtn": "ws_wardrobe_select_004#9"
+            },
+            {
+              "Text": "05  高中一年级冬季校服",
+              "NextMtn": "ws_wardrobe_select_005#9"
+            },
+            {
+              "Text": "06  初中二年级冬季校服",
+              "NextMtn": "ws_wardrobe_select_006#9"
+            },
+            {
+              "Text": "07  初中三年级冬季校服",
+              "NextMtn": "ws_wardrobe_select_007#9"
+            },
+            {
+              "Text": "08  演出服01（舞台·高精度）",
+              "NextMtn": "ws_wardrobe_select_008#9"
+            },
+            {
+              "Text": "09  生日服·2026–2027",
+              "NextMtn": "ws_wardrobe_select_009#9"
+            },
+            {
+              "Text": "返回主菜单",
+              "NextMtn": "ui_main#4"
+            }
+          ],
+          "Command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+        }
+      ],
+      "ws_hold_captions#11": [
+        {
+          "Name": "hold",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 30000,
+          "VarFloats": [
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "ws_release_captions#11"
+        }
+      ],
+      "ws_release_captions#11": [
+        {
+          "Name": "release",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ]
         }
       ]
     }

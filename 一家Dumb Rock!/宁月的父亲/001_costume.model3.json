@@ -411,290 +411,6 @@
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_action_ready_1#9"
         }
       ],
-      "web_cycle_action#6": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_toggle_action#9"
-        }
-      ],
-      "web_cycle_voice#6": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_toggle_voice#9"
-        }
-      ],
-      "web_cycle_costume#6": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_toggle_costume#9"
-        }
-      ],
-      "ws_menu_timeout#5": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 60000,
-          "NextMtn": "ws_menu_close#6"
-        }
-      ],
-      "ws_menu_close#6": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_hide_text#5",
-          "VarFloats": []
-        }
-      ],
-      "ws_refresh_menu#9": [
-        {
-          "Name": "000",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 0"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_000#9"
-        },
-        {
-          "Name": "001",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_001#9"
-        },
-        {
-          "Name": "010",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 0"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_010#9"
-        },
-        {
-          "Name": "011",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_011#9"
-        },
-        {
-          "Name": "100",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 0"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_100#9"
-        },
-        {
-          "Name": "101",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_101#9"
-        },
-        {
-          "Name": "110",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 0"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_110#9"
-        },
-        {
-          "Name": "111",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            }
-          ],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father_costume_001_menu state_111#9"
-        }
-      ],
-      "ws_menu_mark_open#6": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "Command": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_hide_text#5; start_mtn ws_menu_timeout#5"
-        }
-      ],
-      "ws_voice_0_1#2": [
-        {
-          "Name": "voice_0",
-          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_067.wav",
-          "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
-          "Priority": 9,
-          "Interruptable": true
-        },
-        {
-          "Name": "voice_1",
-          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_068.wav",
-          "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
-          "Priority": 9,
-          "Interruptable": true
-        },
-        {
-          "Name": "voice_2",
-          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_080.wav",
-          "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
-          "Priority": 9,
-          "Interruptable": true
-        },
-        {
-          "Name": "voice_3",
-          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_078.wav",
-          "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
-          "Priority": 9,
-          "Interruptable": true
-        }
-      ],
       "ws_voice_1_0#2": [
         {
           "Name": "voice_0",
@@ -731,6 +447,40 @@
           "Priority": 9,
           "Interruptable": true,
           "Text": "！这样啊，这样啊。\n原来宁月喜欢图画书啊"
+        }
+      ],
+      "ws_voice_0_1#2": [
+        {
+          "Name": "voice_0",
+          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_067.wav",
+          "Command": "lip_sync enforce",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "voice_1",
+          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_068.wav",
+          "Command": "lip_sync enforce",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "voice_2",
+          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_080.wav",
+          "Command": "lip_sync enforce",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "Priority": 9,
+          "Interruptable": true
+        },
+        {
+          "Name": "voice_3",
+          "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_078.wav",
+          "Command": "lip_sync enforce",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "Priority": 9,
+          "Interruptable": true
         }
       ],
       "ws_voice_1_1#2": [
@@ -777,28 +527,8 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "ws_menu_open",
-              "Type": 1,
-              "Code": "equal 0"
-            }
-          ],
+          "VarFloats": [],
           "NextMtn": "ws_voice_1_1#2"
-        },
-        {
-          "Name": "menu_1",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "ws_menu_open",
-              "Type": 1,
-              "Code": "equal 1"
-            }
-          ],
-          "NextMtn": "ws_voice_0_1#2"
         }
       ],
       "ws_voice_gap#7": [
@@ -808,22 +538,6 @@
           "Interruptable": true,
           "MotionDuration": 2500,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_father ws_voice_ready_1#9"
-        }
-      ],
-      "ws_wardrobe_pause_menu#6": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "Command": "stop_mtn 4; stop_mtn 5",
-          "VarFloats": [
-            {
-              "Name": "ws_menu_open",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
         }
       ]
     },
