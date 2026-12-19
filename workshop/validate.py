@@ -158,8 +158,7 @@ def check_native(root, reference_models, game=None, tracked_assets=None):
         if "ws_tick#8" in groups:
             check_sequences(groups, documents)
     visited = set()
-    labels = {"循环动作", "停止动作", "循环语音", "停止语音", "循环换装", "停止换装", "恢复待机", "选择衣装"}
-    allowed = {f"\n{label}\n" for label in labels}
+    allowed = {"循环动作", "停止动作", "循环语音", "停止语音", "循环换装", "停止换装", "恢复待机", "选择衣装"}
     while pending:
         identity, target = pending.pop()
         group, _, motion = target.partition(":")
@@ -179,10 +178,7 @@ def check_native(root, reference_models, game=None, tracked_assets=None):
                 pending.append((identity, next_motion))
             choices = field(row, "Choices", [])
             if choices:
-                # EX reserves space for × in the title. A zero-width rich-text
-                # spacer matches the padded choices without resizing the label.
-                title = game + "<size=27>\u200b</size>" if group == "ui_main#4" else game
-                assert field(row, "Text") == title and field(row, "TextDuration") == 30000, (file, group)
+                assert field(row, "Text") == game and field(row, "TextDuration") == 30000, (file, group)
                 assert field(row, "Interruptable") is True
                 # Only restart the subtitle timer on open. Dismissal must leave the loops alone.
                 assert field(row, "Command", "") in ("", "stop_mtn 11; start_mtn ws_hold_captions#11")

@@ -24,7 +24,6 @@ def check_loops(groups):
         expected = [(("停止" if bit == "equal 1" else "循环") + label, f"ws_toggle_{loop}#9")
                     for bit, (loop, label) in zip(bits, LOOPS.items())]
         expected.extend([("恢复待机", "ws_reset#9"), ("选择衣装", "ui_wardrobe_1#4")])
-        expected = [(f"\n{label}\n", target) for label, target in expected]
         assert [(field(c, "Text"), field(c, "NextMtn")) for c in field(row, "Choices")] == expected
     assert states == set(itertools.product(("equal 0", "equal 1"), repeat=3))
 
