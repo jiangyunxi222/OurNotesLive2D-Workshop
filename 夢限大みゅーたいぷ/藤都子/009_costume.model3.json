@@ -20,7 +20,7 @@
       "File": "assets/physics/upstream_ad3e1f719a1530373fb6eef3.physics3.json"
     },
     "Motions": {
-      "Idle": [
+      "ws_stand": [
         {
           "Name": "idle",
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
@@ -28,7 +28,8 @@
           "Interruptable": true,
           "FadeOut": 1000,
           "FadeIn": 1000,
-          "FadeInLoop": 1000
+          "FadeInLoop": 1000,
+          "FileLoop": true
         }
       ],
       "ui_motion_body": [
@@ -37,9 +38,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -48,9 +48,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -59,9 +58,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -70,9 +68,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -81,9 +78,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -92,9 +88,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -103,8 +98,7 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
@@ -114,9 +108,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -125,9 +118,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -136,9 +128,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -147,9 +138,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -158,9 +148,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -169,9 +158,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -180,9 +168,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -191,9 +178,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -202,9 +188,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -213,9 +198,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -224,9 +208,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -235,9 +218,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -246,9 +228,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -257,9 +238,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -268,9 +248,8 @@
           "File": "assets/motions/upstream_053a2431e644c0da5e8498d8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -278,9 +257,8 @@
           "File": "assets/motions/upstream_1e21bcd9b68474ee46cd779f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -288,9 +266,8 @@
           "File": "assets/motions/upstream_d23e4875875405afb2534864.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -298,9 +275,8 @@
           "File": "assets/motions/upstream_21db9b4221a7447bc54e1589.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -308,9 +284,8 @@
           "File": "assets/motions/upstream_c1de144208a8f8e24c602745.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -318,9 +293,8 @@
           "File": "assets/motions/upstream_c4b6a21702ba8b597c79ea1b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -328,9 +302,8 @@
           "File": "assets/motions/upstream_cabaa34ff9e8a96216d6ce36.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -338,9 +311,8 @@
           "File": "assets/motions/upstream_980e2885289418861a9c7c3f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -348,9 +320,8 @@
           "File": "assets/motions/upstream_36971dd7499072ad968bb822.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -358,9 +329,8 @@
           "File": "assets/motions/upstream_132f16a0b3a97dccf89eb23c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -368,9 +338,8 @@
           "File": "assets/motions/upstream_bd00449a4e0ff8122835267b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -378,9 +347,8 @@
           "File": "assets/motions/upstream_496849e8a8d6b1b354e555ef.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -388,9 +356,8 @@
           "File": "assets/motions/upstream_b7ca9c327f3975654238121d.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -398,9 +365,8 @@
           "File": "assets/motions/upstream_1b0456938a5c76fcd655c47b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -408,9 +374,8 @@
           "File": "assets/motions/upstream_4370c9c0cf1862e591b87965.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -418,9 +383,8 @@
           "File": "assets/motions/upstream_13857fc1befa36c866a6234b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -428,9 +392,8 @@
           "File": "assets/motions/upstream_116f32ef886f1f528d10a9ca.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -438,9 +401,8 @@
           "File": "assets/motions/upstream_7217b594e1f12c68b4b3144f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -448,9 +410,8 @@
           "File": "assets/motions/upstream_7a84d336a8657088573db5ef.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -458,9 +419,8 @@
           "File": "assets/motions/upstream_b2070a91398a3031aeda0ca1.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -468,9 +428,8 @@
           "File": "assets/motions/upstream_cc431142be2314c533cefce7.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -478,9 +437,8 @@
           "File": "assets/motions/upstream_308ae052f57ff026fcb9a029.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -488,9 +446,8 @@
           "File": "assets/motions/upstream_062bc24ef871d97333d9e717.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -498,9 +455,8 @@
           "File": "assets/motions/upstream_08576f298b1e572111ec87b5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -508,9 +464,8 @@
           "File": "assets/motions/upstream_3f4f7c033c437a6840bc6cc3.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -518,9 +473,8 @@
           "File": "assets/motions/upstream_08e51baf6e2298bfce588d11.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -528,9 +482,8 @@
           "File": "assets/motions/upstream_4b00307116c8e86beabd72b5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -538,9 +491,8 @@
           "File": "assets/motions/upstream_3474b54a9e5b4c8e3e48d68a.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -548,9 +500,8 @@
           "File": "assets/motions/upstream_5c6f126078d07a7e3bc7f59b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -558,9 +509,8 @@
           "File": "assets/motions/upstream_6a54c49ffa1361f82931833e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -568,9 +518,8 @@
           "File": "assets/motions/upstream_d207167771106dd0994453c5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -578,9 +527,8 @@
           "File": "assets/motions/upstream_3e3ecdb34e279c3aa5a43957.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -588,9 +536,8 @@
           "File": "assets/motions/upstream_e5aeb3e70d2b9fa9a20c137e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -598,9 +545,8 @@
           "File": "assets/motions/upstream_1e92773dab8ee3f0f10f8739.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -608,9 +554,8 @@
           "File": "assets/motions/upstream_620d82fc86568a080aa175dc.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -618,9 +563,8 @@
           "File": "assets/motions/upstream_499627505f0ce1e1bce8bffd.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -628,9 +572,8 @@
           "File": "assets/motions/upstream_6abfee1cb0ac5d42ef46f070.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -638,9 +581,8 @@
           "File": "assets/motions/upstream_6d70b98fdb6ba6ffe74c104c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -648,9 +590,8 @@
           "File": "assets/motions/upstream_1cd6d2d1d1ebc2efd1093d3b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -658,9 +599,8 @@
           "File": "assets/motions/upstream_ab61c8b8937a1c2ed063966d.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -668,9 +608,8 @@
           "File": "assets/motions/upstream_3456c18182f931de09ba6e91.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -678,9 +617,8 @@
           "File": "assets/motions/upstream_0b1e9774c1f9c36e15b981b2.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -688,9 +626,8 @@
           "File": "assets/motions/upstream_f6154ea0eac8012bd9f76981.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -698,9 +635,8 @@
           "File": "assets/motions/upstream_4594c7e5b13819b72a5ab4c1.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -708,9 +644,8 @@
           "File": "assets/motions/upstream_a7fb25e7d364e807ede9e3bf.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -718,9 +653,8 @@
           "File": "assets/motions/upstream_637414aa8f46a55936df6138.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -728,9 +662,8 @@
           "File": "assets/motions/upstream_1ddabb8f1dabc1a81fc52e44.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -738,9 +671,8 @@
           "File": "assets/motions/upstream_577e9a30be9db9ce5292969f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -748,9 +680,8 @@
           "File": "assets/motions/upstream_87ed4eda1dbaa9f4d6547685.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -758,9 +689,8 @@
           "File": "assets/motions/upstream_4fad3f41e1dfdfe93c7d6ac6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -768,9 +698,8 @@
           "File": "assets/motions/upstream_07c6121716729e17f5c435d8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -778,9 +707,8 @@
           "File": "assets/motions/upstream_8d582a8578cb731616f9bb51.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -788,9 +716,8 @@
           "File": "assets/motions/upstream_17a6fa2d30bbda7282ade061.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -798,9 +725,8 @@
           "File": "assets/motions/upstream_5c9362b5cf36f2018b92a0e5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -808,9 +734,8 @@
           "File": "assets/motions/upstream_8ceec9ee0ca0088fa654da10.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -818,9 +743,8 @@
           "File": "assets/motions/upstream_9687f825a82ba2fccea82f17.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -828,9 +752,8 @@
           "File": "assets/motions/upstream_3536f8dab28000032ab5dc51.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -838,9 +761,8 @@
           "File": "assets/motions/upstream_41f1a373d30e247e7590cc18.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -848,9 +770,8 @@
           "File": "assets/motions/upstream_fa55249428327044d942de48.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -858,9 +779,8 @@
           "File": "assets/motions/upstream_5768768d12015eed9eeb4d28.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -868,9 +788,8 @@
           "File": "assets/motions/upstream_4dc6714d721ce6f8c30a03d4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -878,9 +797,8 @@
           "File": "assets/motions/upstream_30d75518dc5827fd078cfda1.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -888,9 +806,8 @@
           "File": "assets/motions/upstream_60e354cf116e27c0c762a075.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -898,9 +815,8 @@
           "File": "assets/motions/upstream_e16f78f32c4e7ad317212baa.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -908,9 +824,8 @@
           "File": "assets/motions/upstream_ae4bfc162e84f84616559a74.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -918,9 +833,8 @@
           "File": "assets/motions/upstream_414e6229de1aef3b3a9d359a.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -928,9 +842,8 @@
           "File": "assets/motions/upstream_0e078cd9713c8097506abe5c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -938,9 +851,8 @@
           "File": "assets/motions/upstream_a260c2cf6e79867c61fc19ea.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -948,9 +860,8 @@
           "File": "assets/motions/upstream_f4acf27904cbaaea5ae63b1c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -958,9 +869,8 @@
           "File": "assets/motions/upstream_d2486370e474ba60afba59cc.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -968,9 +878,8 @@
           "File": "assets/motions/upstream_06c42adcac89a0335ae8f30e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -978,9 +887,8 @@
           "File": "assets/motions/upstream_d47ac53ee155afa9800acd49.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -988,9 +896,8 @@
           "File": "assets/motions/upstream_b575daa07ff6fccff822e31a.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -998,9 +905,8 @@
           "File": "assets/motions/upstream_d2849ee03763c84b885de16a.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -1008,9 +914,8 @@
           "File": "assets/motions/upstream_aee16fad68d3f4df45b06b3d.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -1018,9 +923,8 @@
           "File": "assets/motions/upstream_ba07a85be6519232d1ae1494.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -1028,9 +932,8 @@
           "File": "assets/motions/upstream_5cf819ae235f965ef2ca9ab5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
         {
@@ -1038,9 +941,8 @@
           "File": "assets/motions/upstream_bbf9b182aa55724b97d567af.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         }
       ],
@@ -1050,9 +952,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1061,9 +962,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1072,9 +972,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1083,9 +982,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1094,9 +992,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1105,9 +1002,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1116,9 +1012,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1127,9 +1022,8 @@
           "File": "assets/motions/upstream_7325d2a754714f2c9bc3285a.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1138,9 +1032,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1149,9 +1042,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1160,9 +1052,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1171,9 +1062,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1182,9 +1072,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1193,9 +1082,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1204,9 +1092,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1215,9 +1102,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1226,9 +1112,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1237,9 +1122,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1248,9 +1132,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1259,9 +1142,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1270,9 +1152,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         }
@@ -1283,9 +1164,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1294,9 +1174,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1305,9 +1184,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1316,9 +1194,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1327,9 +1204,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1338,9 +1214,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1349,9 +1224,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1360,9 +1234,8 @@
           "File": "assets/motions/upstream_24537bc24704105683630797.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1371,9 +1244,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1382,9 +1254,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1393,9 +1264,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1404,9 +1274,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1415,9 +1284,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1426,9 +1294,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1437,9 +1304,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1448,9 +1314,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1459,9 +1324,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1470,9 +1334,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1481,9 +1344,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1492,9 +1354,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         },
@@ -1503,9 +1364,8 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_manual_action_finished_9#9"
         }
@@ -1844,24 +1704,7 @@
           "PostCommand": "replace_tex 0 assets/textures/upstream_1abe94fbb62206ce5edf9593.png; replace_tex 1 assets/textures/upstream_6b26ca7c6b26fafc0b2ac4cc.png; replace_tex 2 assets/textures/upstream_190d7388d6750a03c3646e7f.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "FileLoop": true,
-          "NextMtn": "Idle",
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
+          "NextMtn": "ws_stand",
           "FadeOut": 1000,
           "FadeIn": 1000,
           "FadeInLoop": 1000
@@ -1980,7 +1823,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_miyako ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_miyako ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn Idle",
+          "Command": "start_mtn ournotes_l2d_carrier_miyako ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_miyako ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -2021,7 +1864,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -2037,7 +1880,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -2133,7 +1976,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2145,7 +1988,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2157,7 +2000,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2169,7 +2012,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2181,7 +2024,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2193,7 +2036,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2204,7 +2047,7 @@
           "File": "assets/motions/upstream_094c6877807399dd314eac0e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -2217,7 +2060,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2229,7 +2072,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2241,7 +2084,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2253,7 +2096,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2265,7 +2108,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2277,7 +2120,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2289,7 +2132,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2301,7 +2144,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2313,7 +2156,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2325,7 +2168,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2337,7 +2180,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2349,7 +2192,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2361,7 +2204,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2373,7 +2216,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2385,7 +2228,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2397,7 +2240,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2409,7 +2252,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2421,7 +2264,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2433,7 +2276,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2445,7 +2288,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2457,7 +2300,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2469,7 +2312,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2481,7 +2324,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2493,7 +2336,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2505,7 +2348,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2517,7 +2360,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2529,7 +2372,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2541,7 +2384,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2553,7 +2396,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2565,7 +2408,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2577,7 +2420,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2589,7 +2432,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2601,7 +2444,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2613,7 +2456,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2625,7 +2468,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2637,7 +2480,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2649,7 +2492,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2661,7 +2504,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2673,7 +2516,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2685,7 +2528,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2697,7 +2540,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2709,7 +2552,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2721,7 +2564,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2733,7 +2576,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2745,7 +2588,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2757,7 +2600,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2769,7 +2612,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2781,7 +2624,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2793,7 +2636,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2805,7 +2648,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2817,7 +2660,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2829,7 +2672,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2841,7 +2684,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2853,7 +2696,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2865,7 +2708,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2877,7 +2720,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
@@ -2889,7 +2732,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2900,7 +2743,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2911,7 +2754,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2922,7 +2765,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2933,7 +2776,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2944,7 +2787,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2955,7 +2798,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2966,7 +2809,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2977,7 +2820,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2988,7 +2831,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2999,7 +2842,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3010,7 +2853,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3021,7 +2864,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3032,7 +2875,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3043,7 +2886,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3054,7 +2897,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3065,7 +2908,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3076,7 +2919,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3087,7 +2930,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3098,7 +2941,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3109,7 +2952,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3120,7 +2963,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3131,7 +2974,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3142,7 +2985,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3153,7 +2996,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3164,7 +3007,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3175,7 +3018,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3186,7 +3029,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3197,7 +3040,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3208,7 +3051,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3219,7 +3062,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3230,7 +3073,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3241,7 +3084,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3252,7 +3095,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3263,7 +3106,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3274,7 +3117,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3285,7 +3128,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3296,7 +3139,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3307,7 +3150,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3318,7 +3161,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3329,7 +3172,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3340,7 +3183,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3351,7 +3194,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3362,7 +3205,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3373,7 +3216,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3384,7 +3227,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3395,7 +3238,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3406,7 +3249,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3417,7 +3260,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3428,7 +3271,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3439,7 +3282,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3450,7 +3293,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3461,7 +3304,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3472,7 +3315,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3483,7 +3326,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3494,7 +3337,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3505,7 +3348,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3516,7 +3359,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3527,7 +3370,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3538,7 +3381,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3549,7 +3392,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3560,7 +3403,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3571,7 +3414,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3582,7 +3425,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3593,7 +3436,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3604,7 +3447,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3615,7 +3458,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3626,7 +3469,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3637,7 +3480,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3648,7 +3491,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3659,7 +3502,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3670,7 +3513,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3681,7 +3524,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3692,7 +3535,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3703,7 +3546,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3714,7 +3557,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3725,7 +3568,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -3736,7 +3579,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_miyako ws_action_finished_9#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0

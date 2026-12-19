@@ -19,7 +19,7 @@
       "File": "assets/physics/f44e6f5c82b175a73cfbe8625692b0de.physics3.json"
     },
     "Motions": {
-      "Idle": [
+      "ws_stand": [
         {
           "Name": "idle",
           "File": "assets/motions/863dd10bfb29e46a2ab6977d5bc15267.motion3.json",
@@ -27,7 +27,8 @@
           "Interruptable": true,
           "FadeIn": 1000,
           "FadeOut": 1000,
-          "FadeInLoop": 1000
+          "FadeInLoop": 1000,
+          "FileLoop": true
         }
       ],
       "ui_motion_body": [
@@ -36,9 +37,8 @@
           "File": "assets/motions/863dd10bfb29e46a2ab6977d5bc15267.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_bota ws_manual_action_finished_1#9"
         }
@@ -49,9 +49,8 @@
           "File": "assets/motions/863dd10bfb29e46a2ab6977d5bc15267.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_bota ws_manual_action_finished_1#9"
         }
@@ -62,9 +61,8 @@
           "File": "assets/motions/863dd10bfb29e46a2ab6977d5bc15267.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_bota ws_manual_action_finished_1#9"
         }
@@ -79,24 +77,7 @@
           "PostCommand": "replace_tex 0 assets/textures/06254cb09bb7d2374d848f71c59701e7.png; replace_tex 1 assets/textures/5d4db34e7901381ebbd95c96179c53d4.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/863dd10bfb29e46a2ab6977d5bc15267.motion3.json",
           "FileLoop": true,
-          "NextMtn": "Idle",
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
+          "NextMtn": "ws_stand",
           "FadeIn": 1000,
           "FadeOut": 1000,
           "FadeInLoop": 1000
@@ -224,7 +205,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_bota ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_bota ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn Idle",
+          "Command": "start_mtn ournotes_l2d_carrier_sub_bota ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_bota ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -265,7 +246,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -281,7 +262,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -362,7 +343,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_bota ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -374,7 +355,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_bota ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -386,7 +367,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_bota ws_action_finished_1#9; start_mtn ws_action_gap#8",

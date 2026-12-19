@@ -19,7 +19,7 @@
       "File": "assets/physics/00388f2f95aeb6527ee6f53852eb440f.physics3.json"
     },
     "Motions": {
-      "Idle": [
+      "ws_stand": [
         {
           "Name": "idle",
           "File": "assets/motions/7c2548c2fdc4b16c97e75c39ce8fe251.motion3.json",
@@ -27,7 +27,8 @@
           "Interruptable": true,
           "FadeIn": 1000,
           "FadeOut": 1000,
-          "FadeInLoop": 1000
+          "FadeInLoop": 1000,
+          "FileLoop": true
         }
       ],
       "ui_motion_body": [
@@ -36,9 +37,8 @@
           "File": "assets/motions/7c2548c2fdc4b16c97e75c39ce8fe251.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_manual_action_finished_5#9"
         },
@@ -47,9 +47,8 @@
           "File": "assets/motions/a09b13e1f864229612e6fd29ba8aae04.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_manual_action_finished_5#9"
         }
@@ -60,9 +59,8 @@
           "File": "assets/motions/7c2548c2fdc4b16c97e75c39ce8fe251.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_manual_action_finished_5#9"
         }
@@ -73,9 +71,8 @@
           "File": "assets/motions/7c2548c2fdc4b16c97e75c39ce8fe251.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_manual_action_finished_5#9"
         }
@@ -127,24 +124,7 @@
           "PostCommand": "replace_tex 0 assets/textures/acfa8f3983bbdfeed272a76f086fa9fa.png; replace_tex 1 assets/textures/83bedf81c5f4074fd85a269f5dc7c52b.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/7c2548c2fdc4b16c97e75c39ce8fe251.motion3.json",
           "FileLoop": true,
-          "NextMtn": "Idle",
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
+          "NextMtn": "ws_stand",
           "FadeIn": 1000,
           "FadeOut": 1000,
           "FadeInLoop": 1000
@@ -263,7 +243,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_arale ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_arale ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn Idle",
+          "Command": "start_mtn ournotes_l2d_carrier_arale ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_arale ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -304,7 +284,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -320,7 +300,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -416,7 +396,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_action_finished_5#9; start_mtn ws_action_gap#8",
@@ -428,7 +408,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_action_finished_5#9; start_mtn ws_action_gap#8",
@@ -440,7 +420,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_action_finished_5#9; start_mtn ws_action_gap#8",
@@ -452,7 +432,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_arale ws_action_finished_5#9; start_mtn ws_action_gap#8",

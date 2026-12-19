@@ -16,7 +16,7 @@
     ],
     "PhysicsV2": {},
     "Motions": {
-      "Idle": [
+      "ws_stand": [
         {
           "Name": "idle",
           "File": "assets/motions/rig_sync_2febe1d3688858efd3d28682.motion3.json",
@@ -24,7 +24,8 @@
           "Interruptable": true,
           "FadeOut": 1000,
           "FadeIn": 1000,
-          "FadeInLoop": 1000
+          "FadeInLoop": 1000,
+          "FileLoop": true
         }
       ],
       "ui_motion_body": [
@@ -33,8 +34,7 @@
           "File": "assets/motions/rig_sync_2febe1d3688858efd3d28682.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -44,8 +44,7 @@
           "File": "assets/motions/rig_sync_c8c77007d72c528a5159cba6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -55,8 +54,7 @@
           "File": "assets/motions/rig_sync_2876565ed0490d5bef7e4c43.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -66,8 +64,7 @@
           "File": "assets/motions/rig_sync_aacbd32bc9fb9ec38d18a6df.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -77,8 +74,7 @@
           "File": "assets/motions/rig_sync_10555280732b98be99dcfd91.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -90,8 +86,7 @@
           "File": "assets/motions/rig_sync_0e975feb70491f7011abd89f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -101,8 +96,7 @@
           "File": "assets/motions/rig_sync_3d4878df2d8ae382e0200bb5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -112,8 +106,7 @@
           "File": "assets/motions/rig_sync_5c275e908d20d19fbc8b5876.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -123,8 +116,7 @@
           "File": "assets/motions/rig_sync_8a4426b0571dd50ceb47085f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -134,8 +126,7 @@
           "File": "assets/motions/rig_sync_bba75828653943d405180c8b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -147,8 +138,7 @@
           "File": "assets/motions/rig_sync_735deb65ad8571b339c9b620.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -158,8 +148,7 @@
           "File": "assets/motions/rig_sync_e62746a2ef04c023dc0a3e59.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -169,8 +158,7 @@
           "File": "assets/motions/rig_sync_3d6e0b0799ee06249ee7a49c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -180,8 +168,7 @@
           "File": "assets/motions/rig_sync_5ab135267abed7542cf86ce3.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -191,8 +178,7 @@
           "File": "assets/motions/rig_sync_8db58212760396222b5f2fc4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_manual_action_finished_2#9"
@@ -378,24 +364,7 @@
           "PostCommand": "replace_tex 0 assets/textures/033c1c2c7d1841251638f2f768213f1d.png; replace_tex 1 assets/textures/f758b79b0d346c7b561f8c8760f53ed8.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/rig_sync_2febe1d3688858efd3d28682.motion3.json",
           "FileLoop": true,
-          "NextMtn": "Idle",
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
+          "NextMtn": "ws_stand",
           "FadeOut": 1000,
           "FadeIn": 1000,
           "FadeInLoop": 1000
@@ -514,7 +483,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_itsuki ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn Idle",
+          "Command": "start_mtn ournotes_l2d_carrier_sub_itsuki ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_itsuki ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -555,7 +524,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -571,7 +540,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -651,7 +620,7 @@
           "File": "assets/motions/rig_sync_2febe1d3688858efd3d28682.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -663,7 +632,7 @@
           "File": "assets/motions/rig_sync_c8c77007d72c528a5159cba6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -675,7 +644,7 @@
           "File": "assets/motions/rig_sync_2876565ed0490d5bef7e4c43.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -687,7 +656,7 @@
           "File": "assets/motions/rig_sync_aacbd32bc9fb9ec38d18a6df.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -699,7 +668,7 @@
           "File": "assets/motions/rig_sync_10555280732b98be99dcfd91.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -711,7 +680,7 @@
           "File": "assets/motions/rig_sync_0e975feb70491f7011abd89f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -723,7 +692,7 @@
           "File": "assets/motions/rig_sync_3d4878df2d8ae382e0200bb5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -735,7 +704,7 @@
           "File": "assets/motions/rig_sync_5c275e908d20d19fbc8b5876.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -747,7 +716,7 @@
           "File": "assets/motions/rig_sync_8a4426b0571dd50ceb47085f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -759,7 +728,7 @@
           "File": "assets/motions/rig_sync_bba75828653943d405180c8b.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -771,7 +740,7 @@
           "File": "assets/motions/rig_sync_735deb65ad8571b339c9b620.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -783,7 +752,7 @@
           "File": "assets/motions/rig_sync_e62746a2ef04c023dc0a3e59.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -795,7 +764,7 @@
           "File": "assets/motions/rig_sync_3d6e0b0799ee06249ee7a49c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -807,7 +776,7 @@
           "File": "assets/motions/rig_sync_5ab135267abed7542cf86ce3.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -819,7 +788,7 @@
           "File": "assets/motions/rig_sync_8db58212760396222b5f2fc4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -831,7 +800,7 @@
           "File": "assets/motions/41affeae8263ce717fc8eaf358bedbb6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,

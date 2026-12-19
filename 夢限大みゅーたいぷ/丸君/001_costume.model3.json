@@ -18,7 +18,7 @@
       "File": "assets/physics/27fe47a66a32194f976eea6ce392c3f9.physics3.json"
     },
     "Motions": {
-      "Idle": [
+      "ws_stand": [
         {
           "Name": "idle",
           "File": "assets/motions/bb6db53bedd3bae035cb583dc15e91ab.motion3.json",
@@ -26,7 +26,8 @@
           "Interruptable": true,
           "FadeIn": 1000,
           "FadeOut": 1000,
-          "FadeInLoop": 1000
+          "FadeInLoop": 1000,
+          "FileLoop": true
         }
       ],
       "ui_motion_body": [
@@ -35,9 +36,8 @@
           "File": "assets/motions/6b9fc7538a5e8ad94c1bf7cafa55f3be.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -46,9 +46,8 @@
           "File": "assets/motions/b0042055cadb151982f090aeb9b96080.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -57,9 +56,8 @@
           "File": "assets/motions/8139266020267b64824a706fe1eb253e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -68,9 +66,8 @@
           "File": "assets/motions/bb6db53bedd3bae035cb583dc15e91ab.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -79,9 +76,8 @@
           "File": "assets/motions/c47bf7763f54ec3f13867dbfbfba9a00.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -90,9 +86,8 @@
           "File": "assets/motions/489d939671387614ccc00481929f5042.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         }
@@ -103,9 +98,8 @@
           "File": "assets/motions/1d31dcf3213203f985226672ca748eb1.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -114,9 +108,8 @@
           "File": "assets/motions/edc457c6ddd4c9f87a59293d0bae8a09.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -125,9 +118,8 @@
           "File": "assets/motions/ccccab1934a12a7698ab4cd441d82670.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -136,9 +128,8 @@
           "File": "assets/motions/c6dd410297c7ac5ca562649b4617f092.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -147,9 +138,8 @@
           "File": "assets/motions/ccf9e4ab904f7c3340d5d1ba02546800.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -158,9 +148,8 @@
           "File": "assets/motions/76e803a1667e77ec585792f8b76c85cf.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         }
@@ -171,9 +160,8 @@
           "File": "assets/motions/da2a257f184c62e678a78601b4531c8e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -182,9 +170,8 @@
           "File": "assets/motions/a94518ef25ca01c87b4b0826a3bbafe4.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -193,9 +180,8 @@
           "File": "assets/motions/bc2a014317ddf50f60b2cf23dcefc9d9.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -204,9 +190,8 @@
           "File": "assets/motions/d66c76c2969e41ce4ae88e942af17037.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -215,9 +200,8 @@
           "File": "assets/motions/eb6081c053f84411eeb5e6d3ba91217c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         },
@@ -226,9 +210,8 @@
           "File": "assets/motions/e2341dacd774948c1d4b91b862f7014d.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_manual_action_finished_1#9"
         }
@@ -350,24 +333,7 @@
           "PostCommand": "replace_tex 0 assets/textures/d2138bb4b4591dccab8c8ea654327fbd.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/bb6db53bedd3bae035cb583dc15e91ab.motion3.json",
           "FileLoop": true,
-          "NextMtn": "Idle",
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
+          "NextMtn": "ws_stand",
           "FadeIn": 1000,
           "FadeOut": 1000,
           "FadeInLoop": 1000
@@ -486,7 +452,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_marukun ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_marukun ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn Idle",
+          "Command": "start_mtn ournotes_l2d_carrier_sub_marukun ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_marukun ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -527,7 +493,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -543,7 +509,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -624,7 +590,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -636,7 +602,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -648,7 +614,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -660,7 +626,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -672,7 +638,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -684,7 +650,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -696,7 +662,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -708,7 +674,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -720,7 +686,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -732,7 +698,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -744,7 +710,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -756,7 +722,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -768,7 +734,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -780,7 +746,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -792,7 +758,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -804,7 +770,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -816,7 +782,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",
@@ -828,7 +794,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_marukun ws_action_finished_1#9; start_mtn ws_action_gap#8",

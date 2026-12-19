@@ -14,13 +14,13 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "7cd605d558baa95dbf73fd9ccf81b228499121bd9aa22e03d960f4b2518c2a40",
-    "002_costume.model3.json": "f6f28cac1399513e8dc306bddfa42ad0f71bb5b918f5d652b146e9f57bc8d89d",
-    "003_costume.model3.json": "b13e2b086deb2af1dbc36294030346319936cddfd917813ff5b26b525ac80620",
-    "004_costume.model3.json": "22d49566fe7b70a007c4546b063ef975a0f1ddb23635ceab454aab8910607aba",
-    "005_costume.model3.json": "b10abae20214426bc25019ec6066bdd2156f12de12ea6da409c1512e7fecd14b",
-    "006_costume.model3.json": "a58f31e8b5ea1a66e9f7fd720b634f9dad23ec2ad02b960bce4e7332ce791bcc",
-    "00_integrated.model3.json": "1554a82d42f93b1efdf499da5520fa23a82cd4d25768a69331eec0821d80bc0a",
+    "001_costume.model3.json": "b439455848e6859aaef9137bc5bcd1b45fe06e24212285260a90de7c570991b4",
+    "002_costume.model3.json": "8c94af14c711bcac1e54683c1a29b01c09fd66685c65abb56c3c12e9ddc18c32",
+    "003_costume.model3.json": "5a55b48bf32a38370d90f918060c5e10d7b1e163434b3d8c6b55e373e73d39b6",
+    "004_costume.model3.json": "4c380ae8e4c0e2456ddc29251e4de16e50e838e792895fbd601da92ee28b9ac4",
+    "005_costume.model3.json": "1dd92afb8072211372dec9d00c2e1e7598463b03b91460ce89a80ee4e3184913",
+    "006_costume.model3.json": "b60ff1f968c13b6ae040e0cc77bbadde2f34abec0bba43768afe43769c32b610",
+    "00_integrated.model3.json": "d866aa2678ed570e461a48c2a68340c5eb2db0ad9f04255d34ef70d92be424df",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/02c38cc370421486e4b74f72343ee2c1.exp3.json": "25ab91b738e755aff730139ea15314a861395334d727dbdec58d472324dd2d9f",
     "assets/expressions/043265b8b66d1ffa66b58f6ce416ee1f.exp3.json": "fecd9a842620acc33132a50c89d4c3c4ce6b77f2ca65f168d0b561885b07c0aa",
@@ -7541,5 +7541,6 @@
     "006_wardrobe.model.json": "1956e2b041c9ef22e9b1fe80eeb1578f499c1a80cd8459348ddcd650990f8222"
   },
   "ex_choice_timeout_ms": 30000,
-  "menu_caption_guard": true
+  "menu_caption_guard": true,
+  "hold_action_end": true
 }

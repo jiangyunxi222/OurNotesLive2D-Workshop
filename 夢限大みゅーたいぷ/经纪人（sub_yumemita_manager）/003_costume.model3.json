@@ -19,7 +19,7 @@
       "File": "assets/physics/upstream_c040cf179c9a3c3f00b27871.physics3.json"
     },
     "Motions": {
-      "Idle": [
+      "ws_stand": [
         {
           "Name": "idle",
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
@@ -27,7 +27,8 @@
           "Interruptable": true,
           "FadeOut": 1000,
           "FadeIn": 1000,
-          "FadeInLoop": 1000
+          "FadeInLoop": 1000,
+          "FileLoop": true
         }
       ],
       "ui_motion_body": [
@@ -36,9 +37,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -47,9 +47,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -58,9 +57,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -69,9 +67,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -80,9 +77,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -91,8 +87,7 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
@@ -102,9 +97,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -113,9 +107,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -124,9 +117,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -135,9 +127,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -146,9 +137,8 @@
           "File": "assets/motions/upstream_65fd7f8b29ff2961f8ebca47.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -157,9 +147,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -168,9 +157,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -179,9 +167,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -190,9 +177,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -201,9 +187,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -212,9 +197,8 @@
           "File": "assets/motions/upstream_61fb6b26a92527884e1b8a2f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -222,9 +206,8 @@
           "File": "assets/motions/upstream_6a09155f4d66c05c59a5637e.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -232,9 +215,8 @@
           "File": "assets/motions/upstream_1c34417f772a2de88e4aae93.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -242,9 +224,8 @@
           "File": "assets/motions/upstream_0c1447c5e8066b50d1c078e8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -252,9 +233,8 @@
           "File": "assets/motions/upstream_8e97a92671a258c5d9289111.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -262,9 +242,8 @@
           "File": "assets/motions/upstream_34eeb91b449a32e72c8c696c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -272,9 +251,8 @@
           "File": "assets/motions/upstream_ee3a25a79925062041d91ded.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -282,9 +260,8 @@
           "File": "assets/motions/upstream_23b27f6e46c767a5547719b3.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -292,9 +269,8 @@
           "File": "assets/motions/upstream_487e8b578d66085cbfdfcd6c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -302,9 +278,8 @@
           "File": "assets/motions/upstream_d0526e8eb2165f0251af2403.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -312,9 +287,8 @@
           "File": "assets/motions/upstream_76f37bcd0c24dd38962c8480.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -322,9 +296,8 @@
           "File": "assets/motions/upstream_835b626228c32125bbea3544.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -332,9 +305,8 @@
           "File": "assets/motions/upstream_a97c39041e5535ac4ead3fcc.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -342,9 +314,8 @@
           "File": "assets/motions/upstream_5df58bcc809c99332224332f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -352,9 +323,8 @@
           "File": "assets/motions/upstream_d01336a67c666cd79c6eb6b6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -362,9 +332,8 @@
           "File": "assets/motions/upstream_059e1c8fdd030f15d229f86c.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -372,9 +341,8 @@
           "File": "assets/motions/upstream_c51b0a6cfa85e4c9b211e665.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -382,9 +350,8 @@
           "File": "assets/motions/upstream_1954ef1298a20cf73511e709.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -392,9 +359,8 @@
           "File": "assets/motions/upstream_c29baee826248c2acf00e438.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -402,9 +368,8 @@
           "File": "assets/motions/upstream_09c20b465cab7ada1b6ae760.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -412,9 +377,8 @@
           "File": "assets/motions/upstream_d1596d8838433d7eaf1bd66d.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -422,9 +386,8 @@
           "File": "assets/motions/upstream_b173280c4505e11012059a03.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -432,9 +395,8 @@
           "File": "assets/motions/upstream_cfec7fd3997501f7fd69da83.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -442,9 +404,8 @@
           "File": "assets/motions/upstream_5e87a71e0998ca9f12f6c53a.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -452,9 +413,8 @@
           "File": "assets/motions/upstream_eb6b2a3bdb4c48d8dfbe449f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -462,9 +422,8 @@
           "File": "assets/motions/upstream_06c8d68be5a8b97c595b162f.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -472,9 +431,8 @@
           "File": "assets/motions/upstream_67745b2580e137e0130cae87.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -482,9 +440,8 @@
           "File": "assets/motions/upstream_c7f882814e9c2590602a07ec.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -492,9 +449,8 @@
           "File": "assets/motions/upstream_1ddc193b7e4b2a5b16dbbd16.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -502,9 +458,8 @@
           "File": "assets/motions/upstream_2382885599e68b03787844b5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -512,9 +467,8 @@
           "File": "assets/motions/upstream_006ef8503b31542ff71194cf.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -522,9 +476,8 @@
           "File": "assets/motions/upstream_4c6308c7d7203094b4a33d92.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -532,9 +485,8 @@
           "File": "assets/motions/upstream_8419c0d4d759eea7e753e422.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -542,9 +494,8 @@
           "File": "assets/motions/upstream_29609235d15d05165bcff071.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -552,9 +503,8 @@
           "File": "assets/motions/upstream_5a576b2390e6c403a3723c73.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -562,9 +512,8 @@
           "File": "assets/motions/upstream_2b165394ed38f843c10b33f1.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -572,9 +521,8 @@
           "File": "assets/motions/upstream_9ac5de4b9a8716ce76fbf8b5.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -582,9 +530,8 @@
           "File": "assets/motions/upstream_ec5978c3dcdca1f1686298aa.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -592,9 +539,8 @@
           "File": "assets/motions/upstream_d9cec12b0d71819bcbaeabc6.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -602,9 +548,8 @@
           "File": "assets/motions/upstream_86d67a39cafbd4fb1e48e209.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -612,9 +557,8 @@
           "File": "assets/motions/upstream_ea9b604298b32e31d36c08cb.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -622,9 +566,8 @@
           "File": "assets/motions/upstream_3d77d529af760300cbd62181.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -632,9 +575,8 @@
           "File": "assets/motions/upstream_88932473bfba20120a397b63.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
         {
@@ -642,9 +584,8 @@
           "File": "assets/motions/upstream_33dd4bfe0f2b2e89636e3205.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         }
       ],
@@ -654,9 +595,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -665,9 +605,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -676,9 +615,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -687,9 +625,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -698,9 +635,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -709,9 +645,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -720,9 +655,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -731,9 +665,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -742,9 +675,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -753,9 +685,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -764,9 +695,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -775,9 +705,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -786,9 +715,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -797,9 +725,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -808,9 +735,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -819,9 +745,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         }
@@ -832,9 +757,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -843,9 +767,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -854,9 +777,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -865,9 +787,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -876,9 +797,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -887,9 +807,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -898,9 +817,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -909,9 +827,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -920,9 +837,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -931,9 +847,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -942,9 +857,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -953,9 +867,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -964,9 +877,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -975,9 +887,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -986,9 +897,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         },
@@ -997,9 +907,8 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "NextMtn": "Idle",
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_manual_action_finished_3#9"
         }
@@ -1156,24 +1065,7 @@
           "PostCommand": "replace_tex 0 assets/textures/upstream_29bdd8b04b39dc732c2bdc8b.png; replace_tex 1 assets/textures/upstream_2b191eddfe29d175bf24c98f.png; start_mtn ui_heart_boot#6",
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "FileLoop": true,
-          "NextMtn": "Idle",
-          "VarFloats": [
-            {
-              "Name": "page_loop_action",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_voice",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ],
+          "NextMtn": "ws_stand",
           "FadeOut": 1000,
           "FadeIn": 1000,
           "FadeInLoop": 1000
@@ -1292,7 +1184,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn Idle",
+          "Command": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -1333,7 +1225,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -1349,7 +1241,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn Idle",
+          "Command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -1445,7 +1337,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1457,7 +1349,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1469,7 +1361,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1481,7 +1373,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1493,7 +1385,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1504,7 +1396,7 @@
           "File": "assets/motions/upstream_480a59da63ecb6f0b25c4aa8.motion3.json",
           "Priority": 3,
           "Interruptable": true,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeIn": 1000,
           "FadeInLoop": 1000,
           "FileLoop": false,
@@ -1517,7 +1409,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1529,7 +1421,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1541,7 +1433,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1553,7 +1445,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1565,7 +1457,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1577,7 +1469,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1589,7 +1481,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1601,7 +1493,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1613,7 +1505,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1625,7 +1517,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1637,7 +1529,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1649,7 +1541,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1661,7 +1553,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1673,7 +1565,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1685,7 +1577,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1697,7 +1589,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1709,7 +1601,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1721,7 +1613,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1733,7 +1625,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1745,7 +1637,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1757,7 +1649,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1769,7 +1661,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1781,7 +1673,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1793,7 +1685,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1805,7 +1697,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1817,7 +1709,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1829,7 +1721,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1841,7 +1733,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1853,7 +1745,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1865,7 +1757,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1877,7 +1769,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1889,7 +1781,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1901,7 +1793,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1913,7 +1805,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1925,7 +1817,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1937,7 +1829,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1949,7 +1841,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1961,7 +1853,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1973,7 +1865,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1985,7 +1877,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -1997,7 +1889,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -2009,7 +1901,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
@@ -2021,7 +1913,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2032,7 +1924,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2043,7 +1935,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2054,7 +1946,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2065,7 +1957,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2076,7 +1968,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2087,7 +1979,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2098,7 +1990,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2109,7 +2001,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2120,7 +2012,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2131,7 +2023,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2142,7 +2034,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2153,7 +2045,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2164,7 +2056,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2175,7 +2067,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2186,7 +2078,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2197,7 +2089,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2208,7 +2100,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2219,7 +2111,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2230,7 +2122,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2241,7 +2133,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2252,7 +2144,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2263,7 +2155,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2274,7 +2166,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2285,7 +2177,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2296,7 +2188,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2307,7 +2199,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2318,7 +2210,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2329,7 +2221,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2340,7 +2232,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2351,7 +2243,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2362,7 +2254,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2373,7 +2265,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2384,7 +2276,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2395,7 +2287,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2406,7 +2298,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2417,7 +2309,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2428,7 +2320,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2439,7 +2331,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2450,7 +2342,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2461,7 +2353,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2472,7 +2364,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2483,7 +2375,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0
@@ -2494,7 +2386,7 @@
           "Priority": 3,
           "Interruptable": true,
           "FadeIn": 1000,
-          "FadeOut": 1000,
+          "FadeOut": 0,
           "PostCommand": "start_mtn ournotes_l2d_carrier_sub_yumemita_manager ws_action_finished_3#9; start_mtn ws_action_gap#8",
           "FileLoop": false,
           "WrapMode": 0

@@ -14,16 +14,16 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "cf7436ba2ac371bfebc703507e90d801e9dfe0e04d78045c6cd506963964d9c3",
-    "002_costume.model3.json": "89078628d8b9dd5637aec478f5ea897b9df38b0ae301f8667a063ff8a19c18ac",
-    "003_costume.model3.json": "cd621b805b7fb733a851a9b574c4341429f07fc026145e1297d31d9dc703c95d",
-    "004_costume.model3.json": "a6759da4c6ea2d01e2f4f08b52389ecbbae43551f2408a8219cf304b8e04cd67",
-    "005_costume.model3.json": "8a2fb835dee4595fe559de710df06959acc9c052138487b0cafbcf49fa30d8cd",
-    "006_costume.model3.json": "691719ac57bb8859466933afebad2266b3a907a4020a2594e093dffb3233a9c7",
-    "007_costume.model3.json": "13ff5bc3a62cccc59c0fa2305eed4899f7ca41b24ad8c776aa3060e4143f016b",
-    "008_costume.model3.json": "580c05450e020ddf95a06f58b4ea2669a0f8a06588537e0b31ae6b465bda82d0",
-    "009_costume.model3.json": "a44ad4bda74d3eea33ba793a939a036ef0ab668052c818c05dfaaf1df9c67304",
-    "00_integrated.model3.json": "d989db87a749c1c21580eb52fcb966606262799878fc529ad3de25792af7208c",
+    "001_costume.model3.json": "2fa0853ddd7bfe3d72e528c21118266606e87f16637e60273bcd722ad2d1b4f8",
+    "002_costume.model3.json": "9f1cad72dbd968312f1743b821e7a8fae438824221ea41873260a3e717a580b0",
+    "003_costume.model3.json": "20116fcbbf9eb880403bdd5d4cd519955058404877a504acfbf36d1219608abb",
+    "004_costume.model3.json": "8bc8c983bf4936f96614dede83638eb6223ab6e52e18c252d95fda7929d9c556",
+    "005_costume.model3.json": "7b388a78701a20713880718addab7abf1adbe7083a8c054da4779ac8c08821ec",
+    "006_costume.model3.json": "d5e5edda66053aec5de2108ed30cea44ee53e72fb4e909cb608db88b69189dee",
+    "007_costume.model3.json": "fcc6de7e9254616f3745dd4c10ede54af4d4928661309ef35c344d8938fb0cda",
+    "008_costume.model3.json": "2bf5698dd028ec934ddef586040a2d45ac13ed6a7451813f737c12aa001e41e3",
+    "009_costume.model3.json": "a6c37b5cbbe7b0642ef8f13e255c61a0fad16fd26aa294cf0889d033548dc89d",
+    "00_integrated.model3.json": "d35c005a5c564457e822630a2f168409d331448fdb5671151ba49e79d14a7835",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0077d835cbbc14eea656fc777b691aff.exp3.json": "8cc721d6d2e388a8abd9ebd3e2d4ab062ae40bc4ad94889a79d7d626734844bc",
     "assets/expressions/00ba874f84b832e3fb280080fb1f2f17.exp3.json": "fb1503e9d9f9ac30503d9dfb3b567180d3755ee525f90bf5c4ff83cb253bfdad",
@@ -7312,5 +7312,6 @@
     "009_wardrobe.model.json": "43ed42f708dd0eef76f617f7e38bf095c02e8d432f77d5bd2c4af4279a009a9a"
   },
   "ex_choice_timeout_ms": 30000,
-  "menu_caption_guard": true
+  "menu_caption_guard": true,
+  "hold_action_end": true
 }

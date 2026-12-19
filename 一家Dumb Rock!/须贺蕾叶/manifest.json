@@ -14,14 +14,14 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "cbda5895a8818457049824bf178ef77bff871f835be6a3aba15e931ed4f2c77f",
-    "002_costume.model3.json": "13d4d862c79752178740f9ed1f09dd3aa4f1a2524ea131007e862e54b484b8ba",
-    "003_costume.model3.json": "d133a7d7f73ce60778b68e86b47a4f874aac46069e99e987ae15148b6ccd11fe",
-    "004_costume.model3.json": "36e54efc98208ee1360e7d5fcde9037b70b28406782847b906161f5ef1efd64d",
-    "005_costume.model3.json": "202d4a2ed11d2d78fb5e9fc8b6e4b64f9fda3bc5b4828bee4b01d7cf6c4e6d30",
-    "006_costume.model3.json": "b2217d1e60c8e02429ada3e0f33685d3b21826e4b683e523318108b2897f4bb4",
-    "007_costume.model3.json": "da1e6b531c42ab623fb0637c410dd192b37f3beb5daddc98761591a31d1eb015",
-    "00_integrated.model3.json": "61a84db9832cfc0be829eba9996e451765d4584373b8e48e0fc7260d298de638",
+    "001_costume.model3.json": "672aee57e8efcb14c99d5cf637618aafe4410ac0e078e9e32962c8359a31a769",
+    "002_costume.model3.json": "c5042819326c4d94c886c5aa0f154d82aa1091b16e010ed9b74256ff2cb99d64",
+    "003_costume.model3.json": "436f16e1daec64a3bd408285c00e0d62167508c59fd13b1b815e2e359a23ae85",
+    "004_costume.model3.json": "73bb797df503ebc9e01589541ec41471c796a2609b8de93fece8bb81428c17be",
+    "005_costume.model3.json": "40f0a54fd1739c0c936f5a21bcc799644e62b82a53a2e465dce281d8b20ac86e",
+    "006_costume.model3.json": "4222ba1f43d186ddf264536136295f8924562d029f05df081a0fe54fac8eeddf",
+    "007_costume.model3.json": "586002f4b166ddcebd66f9f42a40b8d457a5cc8121b9ec9d4247df93d1c74f16",
+    "00_integrated.model3.json": "7d216e0534a4899e4a1157b69eedb79da362845100e196ec5ed2980dd944fe49",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/00a5fb1a43cd3c5cc6fef83b54db6ad8.exp3.json": "1dcf2822f75c416eba96bdf82630dbb9781f9b216875b5ae2652637a4336aed4",
     "assets/expressions/00d80cf570b602ddbb572c2897625bc9.exp3.json": "f070e62fd1f9143b5233cc9df5d19f40706bd244ec1d423b134e221ea74e8948",
@@ -12290,5 +12290,6 @@
     "007_wardrobe.model.json": "80d7d8722339dc9875a1e41450c4dcf0045cc742978c237d85a4414e7877f429"
   },
   "ex_choice_timeout_ms": 30000,
-  "menu_caption_guard": true
+  "menu_caption_guard": true,
+  "hold_action_end": true
 }
