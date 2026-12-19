@@ -346,7 +346,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -358,7 +358,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -370,7 +370,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -382,17 +382,8 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_finished_1#1",
           "WrapMode": 0
-        }
-      ],
-      "ws_action_gap#8": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 12000,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_action_ready_1#9"
         }
       ],
       "ws_voice_1_0#2": [
@@ -528,7 +519,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_072.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -536,7 +527,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_068.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -544,7 +535,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_062.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -552,7 +543,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_011.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -560,7 +551,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_067.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -568,7 +559,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_044.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -576,7 +567,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_043.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -584,7 +575,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_066.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -592,7 +583,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_049.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -600,7 +591,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_058.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -608,7 +599,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_021.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -616,7 +607,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_237.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -624,7 +615,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_242.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -632,7 +623,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_015.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         }
@@ -642,7 +633,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_072.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『……下一任队长是小薇欧拉』"
@@ -651,7 +642,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_068.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "感谢一直以来支持我们的各位粉丝"
@@ -660,7 +651,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_062.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……你们两个还是初中生，\n在外面就不要跟粉丝接触了"
@@ -669,7 +660,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_011.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "大家好，初次见面！\n我是『La La La La Girls』的队长歌美，还有——"
@@ -678,7 +669,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_067.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "本人歌美，\n决定退出『La La La La Girls』"
@@ -687,7 +678,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_044.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "我们要签约事务所啦～！"
@@ -696,7 +687,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_043.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "今天有好消息要告诉大家"
@@ -705,7 +696,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_066.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "今天，有件事情要向各位报告"
@@ -714,7 +705,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_049.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "我觉得现在这样就挺好的"
@@ -723,7 +714,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_058.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "不好意思，我们现在正在赶路"
@@ -732,7 +723,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_021.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "这样啊～怎么办呢……"
@@ -741,7 +732,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_237.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "对不起"
@@ -750,7 +741,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_19_242.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……对不起啊……"
@@ -759,29 +750,10 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_yumemita_003_1_06_015.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_utami ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "然后是……"
-        }
-      ],
-      "ws_voice_run#6": [
-        {
-          "Name": "menu_0",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_voice_1_1#2"
-        }
-      ],
-      "ws_voice_gap#7": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 2500,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_utami ws_voice_ready_1#9"
         }
       ]
     }

@@ -350,7 +350,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -362,7 +362,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -374,7 +374,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -386,17 +386,8 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_finished_1#1",
           "WrapMode": 0
-        }
-      ],
-      "ws_action_gap#8": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 12000,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_action_ready_1#9"
         }
       ],
       "ws_voice_1_0#2": [
@@ -595,7 +586,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_055.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -603,7 +594,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_054.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -611,7 +602,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_079.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -619,7 +610,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_044.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -627,7 +618,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_058.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -635,7 +626,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -643,7 +634,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_048.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -651,7 +642,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_062.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -659,7 +650,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_033.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -667,7 +658,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_069.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -675,7 +666,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_057.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -683,7 +674,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_025.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -691,7 +682,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_045.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -699,7 +690,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_042.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -707,7 +698,7 @@
           "Name": "voice_14",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_051.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -715,7 +706,7 @@
           "Name": "voice_15",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_066.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -723,7 +714,7 @@
           "Name": "voice_16",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_053.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -731,7 +722,7 @@
           "Name": "voice_17",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_049.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -739,7 +730,7 @@
           "Name": "voice_18",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_029.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -747,7 +738,7 @@
           "Name": "voice_19",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_060.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -755,7 +746,7 @@
           "Name": "voice_20",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_040.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         }
@@ -765,7 +756,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_055.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『四宫宁月』怎么能和那些来历不明、\n出身低贱的人选一样的东西呢？这种事是绝对不允许的"
@@ -774,7 +765,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_054.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "听好了，你是古典乐界的神童，\n也是音乐家『四宫弦一郎』的女儿"
@@ -783,7 +774,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_079.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "是的，正是这样。\n自由时间她都是在露台上读书的呢"
@@ -792,7 +783,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_044.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "裤子是很不错，\n不过妈妈觉得这件更适合宁月哦"
@@ -801,7 +792,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_058.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "在你能从这里选出正确答案之前\n都要上课。明白了吗"
@@ -810,7 +801,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "答错了。再好好想想。\n要选配得上『四宫宁月』的东西"
@@ -819,7 +810,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_048.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "呵呵，果然。\n那就定这个款式吧。接下来选布料"
@@ -828,7 +819,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_062.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "这一页里，你选的『喜欢的东西』是哪一个？"
@@ -837,7 +828,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_033.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哎呀，每一件都很漂亮呢。\n宁月喜欢哪一件呀？"
@@ -846,7 +837,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_069.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "真好呀。\n父亲说可以挑你自己喜欢的东西呢"
@@ -855,7 +846,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_057.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "我准备了20本时装款式图册"
@@ -864,7 +855,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_025.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "——宁月。去和设计师打个招呼"
@@ -873,7 +864,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_045.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "宁月也喜欢这种的，对吧？"
@@ -882,7 +873,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_042.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……呵呵，这孩子有些好奇心旺盛呢"
@@ -891,7 +882,7 @@
           "Name": "voice_14",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_051.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "你知道今天错在哪里了吗"
@@ -900,7 +891,7 @@
           "Name": "voice_15",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_066.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哎呀，这么多伴手礼？"
@@ -909,7 +900,7 @@
           "Name": "voice_16",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_053.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "说得没错，不过只对了一半"
@@ -918,7 +909,7 @@
           "Name": "voice_17",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_049.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "——宁月。坐到那里去"
@@ -927,7 +918,7 @@
           "Name": "voice_18",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_029.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "宁月"
@@ -936,7 +927,7 @@
           "Name": "voice_19",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_060.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "回答呢"
@@ -945,29 +936,10 @@
           "Name": "voice_20",
           "Sound": "assets/voices/curated_adv_voice_eventstory_8_06_040.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……"
-        }
-      ],
-      "ws_voice_run#6": [
-        {
-          "Name": "menu_0",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_voice_1_1#2"
-        }
-      ],
-      "ws_voice_gap#7": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 2500,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_shizukus_mother ws_voice_ready_1#9"
         }
       ]
     },

@@ -14,14 +14,14 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "ed6ef9cc1eeaf7ed8c693c514a43bd9910f80c670d72efd89c6d83f1754ca403",
-    "002_costume.model3.json": "029a8d9e329707451283e8da52ffdf442c2330119c163208eb2fa212cfcfa811",
-    "003_costume.model3.json": "b69f1bbbc922a92e50266d4f275917618e68793b9204d1c291aa7fc184725811",
-    "004_costume.model3.json": "e5b563b70407221df4f588ae6a6f6b48fcd75faba54dcb24a6a2e56ac5f97014",
-    "005_costume.model3.json": "3fb74a43273ebf87ffe66978b9ee1250fd9962f450933ae8df9427cb2ec92752",
-    "006_costume.model3.json": "b1b5d5edd63b39a02ca00166e6f82488d7cbd69e0988fa038ccd1e96756700d6",
-    "007_costume.model3.json": "7f81ac45ee12dbfc9ab4bd3662033c800f8b0c8ae12c3557cd2e37ec19c005af",
-    "00_integrated.model3.json": "5c9ed7d66a436feba02641614bb2c03f54b62b8176f2b119a40ec8646ea97c0f",
+    "001_costume.model3.json": "60ecae8250525d9f4c31332ba2e829e553b23027ce48004400951918a96adfc1",
+    "002_costume.model3.json": "643e3caa00d495ced65138981910b406994a1fabb68a217d1d794c785f7b10d1",
+    "003_costume.model3.json": "4093914cc8db7b2d3eee073a31aa08d03b2403bb1785d8c2abcdcda6a316f959",
+    "004_costume.model3.json": "5b477290863cdb9c5e3e9746692afb0ae488068482b38fb7b5ecf371a330cc73",
+    "005_costume.model3.json": "e9ae47904ed9011c9d1be8ef3a22a68085c1db538662efc20c161c76d82ab2cb",
+    "006_costume.model3.json": "dc9df1acb68cc896f3835663df76bee1410807ce24f5d8d8b69aa3b5c863a208",
+    "007_costume.model3.json": "a8765e654e5cabcc4caa4c656d9576b51ef71fad5a0a0c64b1d81578318addc5",
+    "00_integrated.model3.json": "6e586fcc5af4ae0e903672cc568abebb1bdb18c237b7c4678b8bdfd3e303b93f",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/004ac2a72a4fffba2984b55a42ea63c5.exp3.json": "28f5adf1602ed9269478ff9621045624aa66d81c9bdb3f98717c1c2157ffd89a",
     "assets/expressions/00dc35beb46b83b7371737ac3a67590f.exp3.json": "00643155a5afe967e893c274bce1a0000d081637d2029cd94b7c395cf04c6531",
@@ -8448,5 +8448,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }

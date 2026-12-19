@@ -360,7 +360,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -372,7 +372,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -384,7 +384,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -396,17 +396,8 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_finished_1#1",
           "WrapMode": 0
-        }
-      ],
-      "ws_action_gap#8": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 12000,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_action_ready_1#9"
         }
       ],
       "ws_voice_1_0#2": [
@@ -686,7 +677,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_030.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -694,7 +685,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_061.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -702,7 +693,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_063.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -710,7 +701,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_028.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -718,7 +709,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_031.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -726,7 +717,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_045.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -734,7 +725,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_059.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -742,7 +733,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_027.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -750,7 +741,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_036.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -758,7 +749,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_050.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -766,7 +757,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -774,7 +765,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_076.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -782,7 +773,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_026.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -790,7 +781,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_041.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -798,7 +789,7 @@
           "Name": "voice_14",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_033.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -806,7 +797,7 @@
           "Name": "voice_15",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_063.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -814,7 +805,7 @@
           "Name": "voice_16",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_034.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -822,7 +813,7 @@
           "Name": "voice_17",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_051.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -830,7 +821,7 @@
           "Name": "voice_18",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_057.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -838,7 +829,7 @@
           "Name": "voice_19",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -846,7 +837,7 @@
           "Name": "voice_20",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_038.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -854,7 +845,7 @@
           "Name": "voice_21",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_047.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -862,7 +853,7 @@
           "Name": "voice_22",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_046.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -870,7 +861,7 @@
           "Name": "voice_23",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_018.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -878,7 +869,7 @@
           "Name": "voice_24",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_023.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -886,7 +877,7 @@
           "Name": "voice_25",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_066.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -894,7 +885,7 @@
           "Name": "voice_26",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_042.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -902,7 +893,7 @@
           "Name": "voice_27",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_08_072.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -910,7 +901,7 @@
           "Name": "voice_28",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_08_063.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -918,7 +909,7 @@
           "Name": "voice_29",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_08_067.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         }
@@ -928,7 +919,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_030.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "是啊，那家旅馆很不错～还有人还在睡懒觉，\n也有人抓紧最后一刻还在泡温泉"
@@ -937,7 +928,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_061.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "你从小一哭就肯定是自己一个人躲起来。\n躲在窗帘后面，蜷着小小的背"
@@ -946,7 +937,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_063.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "你能遇到这么棒的Family。\n有了可以和你一起分担这份难过的人"
@@ -955,7 +946,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_028.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『其实，铃木直接给我打了电话。\n说想谈关于Live House的生意』"
@@ -964,7 +955,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_031.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『我从蕾叶那儿听说了，所以我也拒绝了这件事。\n让蕾叶坚持自己决定的事，是家长的责任啊』"
@@ -973,7 +964,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_045.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『你那天死活要睡帐篷，搞得我们慌慌张张\n跑去买那种不用打地钉的帐篷，这你都忘了？』"
@@ -982,7 +973,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_059.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『作为Family的前辈……作为蕾叶的家长，\n我会全力支持你的决定』"
@@ -991,7 +982,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_027.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "就算是为了夺回Family，\n你也不能去把别人家的演出搅得一团糟啊！！"
@@ -1000,7 +991,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_036.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哎呀，你们几位就是蕾叶的Family吧。\n平时多谢你们照顾我们家蕾叶啦～"
@@ -1009,7 +1000,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_050.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……不过呢，铃木小姐您对几个孩子也没少下狠手，\n就当我们扯平了吧"
@@ -1018,7 +1009,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "蕾叶，你身边有你的Family，也有外婆这些人在。\n这件事你可不能忘了哦"
@@ -1027,7 +1018,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_076.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "那，你回你的Family那边去吧。\n送到这里就可以了"
@@ -1036,7 +1027,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_026.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哎呀，看到你们笑得这么开心，\n下一趟旅行我也能放心出发了"
@@ -1045,7 +1036,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_041.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "大家都攒了一肚子话要说。\n那就开饭吧！两边的Family见个面！！"
@@ -1054,7 +1045,7 @@
           "Name": "voice_14",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_033.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "——所以，这事儿就翻篇了。\n不管你怎么联系我，我都不会让步的"
@@ -1063,7 +1054,7 @@
           "Name": "voice_15",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_063.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『至今都让你按自己的想法去做了……\n你已经很努力了』"
@@ -1072,7 +1063,7 @@
           "Name": "voice_16",
           "Sound": "assets/voices/curated_adv_voice_anotherstory_10454_034.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "咦，我还以为你会更羡慕的。\n会像以前那样喊着『我也好想去啊～！』"
@@ -1081,7 +1072,7 @@
           "Name": "voice_17",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_051.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『Live House的事现在不用担心。\n交给外婆就好』"
@@ -1090,7 +1081,7 @@
           "Name": "voice_18",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_057.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『……能说出这样的话，\n看来你遇到了很好的Family啊，蕾叶』"
@@ -1099,7 +1090,7 @@
           "Name": "voice_19",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『蕾叶你就专心处理自己Family的事吧。\n还没完全解决对吧？』"
@@ -1108,7 +1099,7 @@
           "Name": "voice_20",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_038.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哦，你就是传说中的心玖啊！！\n听说你面对大人非但没怂，反倒把人家给威胁了～？"
@@ -1117,7 +1108,7 @@
           "Name": "voice_21",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_047.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "铃木那家伙跟我抱怨说\n『简直跟被威胁了一样』"
@@ -1126,7 +1117,7 @@
           "Name": "voice_22",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_20_046.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "是我对孙女的管教不周，\n给您添了这么大麻烦，非常抱歉"
@@ -1135,7 +1126,7 @@
           "Name": "voice_23",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_018.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『哦，蕾叶的Family也在一起吗？\n让我见见你们吧！』"
@@ -1144,7 +1135,7 @@
           "Name": "voice_24",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_17_023.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『啊哈哈！\n跟听说的一样，是群有活力的Family，多好啊！』"
@@ -1153,7 +1144,7 @@
           "Name": "voice_25",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_066.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『好～包在我身上！\n哎呀～好久没回日本了，还真挺期待的！』"
@@ -1162,7 +1153,7 @@
           "Name": "voice_26",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_18_042.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "『啊？哦……\n那还不是因为蕾叶你大哭大闹说非要去露营嘛』"
@@ -1171,7 +1162,7 @@
           "Name": "voice_27",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_08_072.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "喂！！别让我宝贝孙女背你这么沉的家伙！"
@@ -1180,7 +1171,7 @@
           "Name": "voice_28",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_08_063.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哦～回来啦！\n今天在学校也开心吗？"
@@ -1189,29 +1180,10 @@
           "Name": "voice_29",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_08_067.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "正要准备呢。\n好了，都动起来，动作快点！"
-        }
-      ],
-      "ws_voice_run#6": [
-        {
-          "Name": "captions_1_0",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_voice_1_1#2"
-        }
-      ],
-      "ws_voice_gap#7": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 2500,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_grandmother ws_voice_ready_1#9"
         }
       ]
     }

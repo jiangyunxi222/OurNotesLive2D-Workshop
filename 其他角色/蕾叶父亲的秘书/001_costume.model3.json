@@ -346,7 +346,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -358,7 +358,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -370,17 +370,8 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_finished_1#1",
           "WrapMode": 0
-        }
-      ],
-      "ws_action_gap#8": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 12000,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_action_ready_1#9"
         }
       ],
       "ws_voice_1_0#2": [
@@ -399,7 +390,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_mujica_002_exstory_1_03_052.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         }
@@ -409,29 +400,10 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_mujica_002_exstory_1_03_052.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "Oblivionis，请收下这束花。\n这是丰川集团为您献上的谢意"
-        }
-      ],
-      "ws_voice_run#6": [
-        {
-          "Name": "menu_0",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_voice_1_1#2"
-        }
-      ],
-      "ws_voice_gap#7": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 2500,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_raikas_fathers_secretary ws_voice_ready_1#9"
         }
       ]
     }

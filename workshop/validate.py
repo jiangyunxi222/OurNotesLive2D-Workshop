@@ -1,5 +1,6 @@
 """Validate Workshop cards against the resources tracked in this repository."""
 
+from functools import lru_cache
 import hashlib
 import json
 from pathlib import Path
@@ -20,9 +21,13 @@ def read_json(relative):
 
 
 
+@lru_cache(maxsize=128)
+def snake_key(name):
+    return re.sub(r"(?<!^)(?=[A-Z])", "_", name).lower()
+
+
 def field(value, name, default=None):
-    snake = re.sub(r"(?<!^)(?=[A-Z])", "_", name).lower()
-    return value.get(name, value.get(snake, default))
+    return value.get(name, value.get(snake_key(name), default))
 
 
 def strings(value):
@@ -42,7 +47,7 @@ def check_costume_playback(file, groups):
     for row in groups.get("Start", groups.get("start", [])):
         for var in field(row, "VarFloats", []):
             assert not (field(var, "Type") == 2 and field(var, "Name").startswith("page_loop_")), file
-    if "ws_action_gap#8" not in groups:
+    if "ws_stand" not in groups:
         return
     # The reserved Idle group runs automatically and would overwrite the final pose.
     assert "ws_action_run" in groups and not any(g.lower() == "idle" for g in groups), file
@@ -56,6 +61,73 @@ def check_costume_playback(file, groups):
             assert not field(row, "NextMtn") and not field(row, "FileLoop"), (file, group)
             assert field(row, "FadeOut") == 0, (file, group)
             assert "action_finished_" in field(row, "PostCommand", ""), (file, group)
+
+
+def check_sequences(groups, documents):
+    """Check every actual EX target, including both ends of each ordered list."""
+    def operations(row, kind):
+        return {field(v, "Name"): field(v, "Code") for v in field(row, "VarFloats", [])
+                if field(v, "Type") == kind}
+
+    initial = operations(groups.get("Start", groups.get("start"))[0], 2)
+    count = len(groups["ws_set_page_loop_costume_1#9"])
+    assert initial["ws_next_costume"] == initial["ws_next_voice"] == "init 0"
+    assert field(groups["ws_costume_wait#7"][0], "MotionDuration") == 30000
+    assert operations(groups["ws_start_costume_timer#9"][0], 1)["ws_auto_loading"] == "equal 1"
+    assert set(operations(groups["ws_after_sync#9"][0], 2)) == {
+        "ws_switching", "ws_action_busy", "ws_voice_busy"}
+    for kind, layer, delay in [("action", 1, 5000), ("voice", 2, 10000)]:
+        gap, = groups[f"ws_{kind}_gap#{layer}"]
+        assert field(gap, "MotionDuration") == delay
+        assert field(gap, "NextMtn") == f"ws_{kind}_ready#{layer}"
+        assert operations(groups[field(gap, "NextMtn")][0], 2) == {f"ws_{kind}_ready": "assign 1"}
+    for key, rows in groups.items():
+        if key.startswith("ws_pick_") or key in ("ws_auto_costume", "Start", "start"):
+            continue
+        for row in rows:
+            assert not any(k.startswith("ws_next_") for k in operations(row, 2)), key
+    auto = {field(r, "Name"): r for r in groups["ws_auto_costume"]}
+    if count == 1:
+        assert operations(auto["only"], 2) == {"ws_switching": "assign 0", "ws_costume_due": "assign 0"}
+    for i in range(1, count + 1):
+        if count > 1:
+            for mode, cursor, test, target in [("first", 0, "equal", i % count + 1),
+                                               ("next", i, "not_equal", i),
+                                               ("skip", i, "equal", i % count + 1)]:
+                r = auto[f"{mode}_{i}"]
+                guards = operations(r, 1)
+                assert guards["ws_next_costume"] == f"equal {cursor}"
+                assert guards["selected_costume"] == f"{test} {i}"
+                assert field(r, "NextMtn") == f"carrier_switch_{target - 1:03}"
+                assert operations(r, 2)["ws_next_costume"] == f"assign {target % count + 1}"
+            for r in groups[f"ws_wardrobe_select_{i:03}#9"]:
+                if field(r, "Name") == "switch":
+                    assert operations(r, 2)["ws_switching"] == "assign 1"
+        for kind, layer, group, resource in [("action", 1, "ws_action_run", "File"),
+                                             ("voice", 2, "ws_voice_1_1#2", "Sound"),
+                                             ("silent", 2, "ws_voice_0_1#2", "Sound")]:
+            cursor = f"ws_next_action_{i}" if layer == 1 else "ws_next_voice"
+            assert initial[cursor] == "init 0"
+            picks = groups[f"ws_pick_{kind}_{i}#{layer}"]
+            child = field(picks[0], "Command").split()[1]
+            file, motions = documents[child]
+            assert file.name.startswith(f"{i:03}_costume.")
+            expected = {}
+            for event in motions[group]:
+                expected.setdefault(field(event, resource), field(event, "Name"))
+                channel = "action" if layer == 1 else "voice"
+                assert f"ws_{channel}_finished_{i}#{layer}" in field(event, "PostCommand")
+            if kind == "voice":
+                sounds = list(expected)
+            if kind == "silent":
+                assert list(expected) == sounds
+            assert len(expected) == len(picks) > 0
+            for j, (motion, pick) in enumerate(zip(expected.values(), picks)):
+                condition = "equal" if j < len(picks) - 1 else "greater_equal"
+                assert operations(pick, 1) == {cursor: f"{condition} {j}"}
+                assert field(pick, "Command") == f"start_mtn {child} {group}:{motion}"
+                assert operations(pick, 2) == {cursor: f"assign {(j + 1) % len(picks)}"}
+
 
 
 def check_native(root, reference_models, game=None, tracked_assets=None):
@@ -82,6 +154,9 @@ def check_native(root, reference_models, game=None, tracked_assets=None):
                        if re.fullmatch(r"start|idle|tap.*|shake.*|tick.*|leave.*|enter.*", name.split("#")[0], re.I))
         outer = {key: value for key, value in model.items() if key not in ("FileReferences", "motions")}
         pending.extend((identity, value) for value in strings(outer) if value.split(":")[0] in groups)
+    for _, groups in documents.values():
+        if "ws_tick#8" in groups:
+            check_sequences(groups, documents)
     visited = set()
     labels = {"循环动作", "停止动作", "循环语音", "停止语音", "循环换装", "停止换装", "恢复待机", "选择衣装"}
     allowed = {f"\n{label}\n" for label in labels}

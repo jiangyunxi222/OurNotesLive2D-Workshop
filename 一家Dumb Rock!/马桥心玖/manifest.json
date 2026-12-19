@@ -14,16 +14,16 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "2fa0853ddd7bfe3d72e528c21118266606e87f16637e60273bcd722ad2d1b4f8",
-    "002_costume.model3.json": "9f1cad72dbd968312f1743b821e7a8fae438824221ea41873260a3e717a580b0",
-    "003_costume.model3.json": "20116fcbbf9eb880403bdd5d4cd519955058404877a504acfbf36d1219608abb",
-    "004_costume.model3.json": "8bc8c983bf4936f96614dede83638eb6223ab6e52e18c252d95fda7929d9c556",
-    "005_costume.model3.json": "7b388a78701a20713880718addab7abf1adbe7083a8c054da4779ac8c08821ec",
-    "006_costume.model3.json": "d5e5edda66053aec5de2108ed30cea44ee53e72fb4e909cb608db88b69189dee",
-    "007_costume.model3.json": "fcc6de7e9254616f3745dd4c10ede54af4d4928661309ef35c344d8938fb0cda",
-    "008_costume.model3.json": "2bf5698dd028ec934ddef586040a2d45ac13ed6a7451813f737c12aa001e41e3",
-    "009_costume.model3.json": "a6c37b5cbbe7b0642ef8f13e255c61a0fad16fd26aa294cf0889d033548dc89d",
-    "00_integrated.model3.json": "d35c005a5c564457e822630a2f168409d331448fdb5671151ba49e79d14a7835",
+    "001_costume.model3.json": "68bd63539dc1ca680fe9cc086cce8a05cc2c8bb504004b25e1caad424608c36e",
+    "002_costume.model3.json": "50fae13b4f92459d69a5f30b6841f1286d6835d16df736e232cc2cb7ac499e86",
+    "003_costume.model3.json": "7975d5f097dab0d605a2adfb2de237092ed13b2be67b25cdb4bcc0002fb2da07",
+    "004_costume.model3.json": "595fb178379aa0422506e23b4b7f921d4a458458c03dab61057ca146d5136989",
+    "005_costume.model3.json": "1eebaff401923315724c84eaae59ec836c4830852c4278dfacd8261a15c65e3e",
+    "006_costume.model3.json": "6e633f4a91314db37c3338351a5e8b1995224295b56e2f6f94675583a7c207c3",
+    "007_costume.model3.json": "bac926bea87889c0cee51c09c890b559d3da93c7f12ef6959375548bc5856388",
+    "008_costume.model3.json": "5311cc4a6c882f143b6eb304e74139a69de8165d0da3fe9cd71a258330fe632a",
+    "009_costume.model3.json": "e00b61e28a2839ca4d5c633779590c6a073378d40b2e72b7cd9a2a4afe6f23c2",
+    "00_integrated.model3.json": "7773cbf0c1bb058ac09144679dd8a872dd0b3f9d813261ec74a2eb6c3901e8e1",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0077d835cbbc14eea656fc777b691aff.exp3.json": "8cc721d6d2e388a8abd9ebd3e2d4ab062ae40bc4ad94889a79d7d626734844bc",
     "assets/expressions/00ba874f84b832e3fb280080fb1f2f17.exp3.json": "fb1503e9d9f9ac30503d9dfb3b567180d3755ee525f90bf5c4ff83cb253bfdad",
@@ -7313,5 +7313,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }

@@ -591,7 +591,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -603,7 +603,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -615,7 +615,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -627,7 +627,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -639,7 +639,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -651,7 +651,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -663,7 +663,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -675,7 +675,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -687,7 +687,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -699,7 +699,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -711,7 +711,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
         },
         {
@@ -723,17 +723,8 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_finished_10#1",
           "WrapMode": 0
-        }
-      ],
-      "ws_action_gap#8": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 12000,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_action_ready_10#9"
         }
       ],
       "ws_voice_1_0#2": [
@@ -1013,7 +1004,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_04_193.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1021,7 +1012,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_04_201.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1029,7 +1020,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_09_065.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1037,7 +1028,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_13_083.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1045,7 +1036,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_13_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1053,7 +1044,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_13_072.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1061,7 +1052,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_20_035.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1069,7 +1060,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_05_018.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1077,7 +1068,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_08_112.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1085,7 +1076,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_09_011.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1093,7 +1084,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_04_035.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1101,7 +1092,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_20_031.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1109,7 +1100,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_20_025.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1117,7 +1108,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_15_019.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1125,7 +1116,7 @@
           "Name": "voice_14",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_16_014.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1133,7 +1124,7 @@
           "Name": "voice_15",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_17_047.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1141,7 +1132,7 @@
           "Name": "voice_16",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_09_109.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1149,7 +1140,7 @@
           "Name": "voice_17",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_11_081.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1157,7 +1148,7 @@
           "Name": "voice_18",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_03_018.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1165,7 +1156,7 @@
           "Name": "voice_19",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_08_032.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1173,7 +1164,7 @@
           "Name": "voice_20",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_03_022.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1181,7 +1172,7 @@
           "Name": "voice_21",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_05_138.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1189,7 +1180,7 @@
           "Name": "voice_22",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_15_004.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1197,7 +1188,7 @@
           "Name": "voice_23",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_11_068.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1205,7 +1196,7 @@
           "Name": "voice_24",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_03_020.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1213,7 +1204,7 @@
           "Name": "voice_25",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_05_135.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1221,7 +1212,7 @@
           "Name": "voice_26",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_07_049.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1229,7 +1220,7 @@
           "Name": "voice_27",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_08_109.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1237,7 +1228,7 @@
           "Name": "voice_28",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_15_016.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -1245,7 +1236,7 @@
           "Name": "voice_29",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_16_023.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true
         }
@@ -1255,7 +1246,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_04_193.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "其实我，那个……看了昨天的演出，\n成了奏多同学的粉丝……♡"
@@ -1264,7 +1255,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_04_201.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "能不能请您……让我加入\n奏多同学的乐队呢"
@@ -1273,7 +1264,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_09_065.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "是的……主旋律不知不觉间，\n已经从吉他转到了钢琴上"
@@ -1282,7 +1273,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_13_083.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "毕竟都喜欢到\n不自觉地跟着唱了呀♡"
@@ -1291,7 +1282,7 @@
           "Name": "voice_4",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_13_064.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "独一无二、浑然天成。\n任谁也模仿不来的另一个层次"
@@ -1300,7 +1291,7 @@
           "Name": "voice_5",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_13_072.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "拼了命地打磨玻璃珠，\n想让它变成钻石……"
@@ -1309,7 +1300,7 @@
           "Name": "voice_6",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_20_035.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "这不是挺好的吗。\n说明大家干劲十足呀♪"
@@ -1318,7 +1309,7 @@
           "Name": "voice_7",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_05_018.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "这样一腔热血的奏多同学，我也觉得非～常迷人哦♡"
@@ -1327,7 +1318,7 @@
           "Name": "voice_8",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_08_112.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "钢琴……就用奏多同学的那台吧。这边请"
@@ -1336,7 +1327,7 @@
           "Name": "voice_9",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_09_011.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……应该是之前和奏多同学\n一起写的新曲乐句"
@@ -1345,7 +1336,7 @@
           "Name": "voice_10",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_04_035.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "是呀。她夸过你，说钢琴弹得非常棒呢"
@@ -1354,7 +1345,7 @@
           "Name": "voice_11",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_20_031.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "呵呵，拿来给新阵容开张，再合适不过了"
@@ -1363,7 +1354,7 @@
           "Name": "voice_12",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_20_025.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "是呢。总算赶出来了，太好了♡"
@@ -1372,7 +1363,7 @@
           "Name": "voice_13",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_15_019.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "说的是……能走到这一步，\n靠的正是枣同学的本事呢♪"
@@ -1381,7 +1372,7 @@
           "Name": "voice_14",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_16_014.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "呵呵。不用担心的，萤同学。\n彩排时你不是发挥得很好嘛"
@@ -1390,7 +1381,7 @@
           "Name": "voice_15",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_17_047.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "可结果呢，\nmillsage不是已经重新活过来了吗"
@@ -1399,7 +1390,7 @@
           "Name": "voice_16",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_09_109.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "呵呵，凪同学这边也算是点头了。\n剩下的，就只有枣同学了呢"
@@ -1408,7 +1399,7 @@
           "Name": "voice_17",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_11_081.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "可想得太多，一直在原地踏步，\n不也很无趣吗？"
@@ -1417,7 +1408,7 @@
           "Name": "voice_18",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_03_018.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "呵呵，我猜对了呢♪\n毕竟你一脸新奇地东张西望来着"
@@ -1426,7 +1417,7 @@
           "Name": "voice_19",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_08_032.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "况且这个支援的提议，\n本来就是汐见同学主动提出来的哦"
@@ -1435,7 +1426,7 @@
           "Name": "voice_20",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_03_022.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "在昏暗狭小的空间里，\n密密麻麻地挤满了一大群人"
@@ -1444,7 +1435,7 @@
           "Name": "voice_21",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_05_138.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "我们3个人认真商量过，\n就这样继续下去是否真的是正确的选择"
@@ -1453,7 +1444,7 @@
           "Name": "voice_22",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_15_004.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "各位，辛苦了♪\n主唱果然是分对了呢"
@@ -1462,7 +1453,7 @@
           "Name": "voice_23",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_11_068.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……呵呵。萤同学和枣同学，\n说不定会成为意外合拍的搭档呢♪"
@@ -1471,7 +1462,7 @@
           "Name": "voice_24",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_03_020.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "不过，这种心情我能体会。\n毕竟Live House是个『特别』的地方呢"
@@ -1480,7 +1471,7 @@
           "Name": "voice_25",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_05_135.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "不过，5个人编制的音乐\n要靠3个人来进行演奏，客观条件上就很难实现"
@@ -1489,7 +1480,7 @@
           "Name": "voice_26",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_07_049.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "在这种状态下继续活动，只会一点点消耗下去"
@@ -1498,7 +1489,7 @@
           "Name": "voice_27",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_08_109.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "那我们这就开始吧♪\n两位也没意见吧？"
@@ -1507,7 +1498,7 @@
           "Name": "voice_28",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_15_016.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "好了……虽然真想再多高兴一会儿，\n但外面天都黑了……"
@@ -1516,29 +1507,10 @@
           "Name": "voice_29",
           "Sound": "assets/voices/curated_adv_voice_millsage_004_1_16_023.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_houka ws_voice_finished_10#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "哎呀，是吗？\n我倒觉得，她比谁都任性呢"
-        }
-      ],
-      "ws_voice_run#6": [
-        {
-          "Name": "captions_1_0",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_voice_1_1#2"
-        }
-      ],
-      "ws_voice_gap#7": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 2500,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_houka ws_voice_ready_10#9"
         }
       ]
     },

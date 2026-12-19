@@ -14,9 +14,9 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "0685915df112d492d8cc464ebf9a66286bfe7b673a89861f06a677b677e5f3eb",
-    "002_costume.model3.json": "2b41df58a91b9670f1eaecaf460c1afc0e8819fb63f134922ba17d1a637b0a41",
-    "00_integrated.model3.json": "c78faf8aceac4c866d84e19615992bf261783fb76dfd01587e0fb1e005a0befc",
+    "001_costume.model3.json": "52513d1089f25a09527f22f3650875a8a20dfe1d2e1a7cb67dc0d820f847f8fb",
+    "002_costume.model3.json": "e1a22545f822b3308d5111a98bdc2ab3f8ba2aede2ea9129eb88f43d311407fb",
+    "00_integrated.model3.json": "1230e103211c822f2a2b21eba34e843e1a3f3d1d79aa3ceb0e8501ed2c5cef43",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0cd515ae82fc8487e1753cf7f2cb73cd.exp3.json": "9a9f30ac876309f12fcff77d56ce53012eefe357369b3b9fd41a590de2fa05da",
     "assets/expressions/26e0398b521fda0684f71726866aec67.exp3.json": "4ac4a835c4d03d650c374f9a9d17701647543030bf3d54f12d70c81bb68312ec",
@@ -217,7 +217,7 @@
     "assets/motions/upstream_65fd7f8b29ff2961f8ebca47.motion3.json": "65fd7f8b29ff2961f8ebca478b6c412a7d3c03233166e044e8b9108544537a63",
     "assets/hitareas/003.moc": "57e2d1f20c8e12cd0fe386154a2f926625d26b77528ec5392304cf233b221649",
     "assets/menu/003.moc": "4ae66f2e5527e840fd70ba46571629ecb47f5f52d229c4d820e53d3991f96222",
-    "003_costume.model3.json": "4cf163b3b0bb7e4058f0bf37c81f6f643d3831a7e1ebb90aa996b5b024a98461",
+    "003_costume.model3.json": "97cca3f6bde95cb71c9562305577dfb3e6885c5a425f303f7c6d8dd9985ba1b2",
     "003_hitareas.model.json": "b3dc3734a301eb3d17acc2aa0028ee3ca9bdae71749fce80bddb0bc953689545",
     "003_menu.model.json": "ab40a1db17a2abcaddf02ba1f9591186ab1717cee8cc60ccea6e4f897daad49f",
     "assets/motions/upstream_006ef8503b31542ff71194cf.motion3.json": "006ef8503b31542ff71194cfe984fbf445ae7510beef0a5100fd6ab8223f2873",
@@ -2519,5 +2519,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }

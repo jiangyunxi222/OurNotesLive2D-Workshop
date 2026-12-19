@@ -14,8 +14,8 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "1fd0c1cc8f454170390a24e90b872cd6e7c1fabe5700414eb0cb1337d5d5066b",
-    "00_integrated.model3.json": "c4f09006a6cc74b1e081f010a50f670bf1c6e6984c5839e50d7c272ef37bc0b4",
+    "001_costume.model3.json": "5ad888b01b92c87bdc2b8d6d88de370860f2cb63d59f98b0e560afc3bb917ea7",
+    "00_integrated.model3.json": "d7255349832e1a4dcf16cebb77cbba4a59db1f84b4c67443845da93f67f51d10",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/models/2757f0ef9b519d90ca93b8be35473017.moc3": "053a380b7d0b27df487f9826bf37a8074c22e227146d3cae04a1a4699a6d561f",
     "assets/models/2e2152a99af1d8ad1ea989f95908aec5.moc3": "053a380b7d0b27df487f9826bf37a8074c22e227146d3cae04a1a4699a6d561f",
@@ -165,5 +165,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }

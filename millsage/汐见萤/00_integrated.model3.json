@@ -434,7 +434,7 @@
       ],
       "carrier_random": [
         {
-          "Name": "random_001",
+          "Name": "next_1",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -442,7 +442,7 @@
             {
               "Name": "selected_costume",
               "Type": 1,
-              "Code": "not_equal 1"
+              "Code": "equal 1"
             },
             {
               "Name": "costume_loading",
@@ -455,26 +455,15 @@
               "Code": "assign 1"
             },
             {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_switching",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_000",
-          "Command": "stop_mtn 7"
+          "NextMtn": "carrier_switch_001"
         },
         {
-          "Name": "random_002",
+          "Name": "next_2",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -482,7 +471,7 @@
             {
               "Name": "selected_costume",
               "Type": 1,
-              "Code": "not_equal 2"
+              "Code": "equal 2"
             },
             {
               "Name": "costume_loading",
@@ -495,26 +484,15 @@
               "Code": "assign 1"
             },
             {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_switching",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_001",
-          "Command": "stop_mtn 7"
+          "NextMtn": "carrier_switch_002"
         },
         {
-          "Name": "random_003",
+          "Name": "next_3",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -522,7 +500,7 @@
             {
               "Name": "selected_costume",
               "Type": 1,
-              "Code": "not_equal 3"
+              "Code": "equal 3"
             },
             {
               "Name": "costume_loading",
@@ -535,26 +513,15 @@
               "Code": "assign 1"
             },
             {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_switching",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_002",
-          "Command": "stop_mtn 7"
+          "NextMtn": "carrier_switch_003"
         },
         {
-          "Name": "random_004",
+          "Name": "next_4",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
@@ -562,7 +529,7 @@
             {
               "Name": "selected_costume",
               "Type": 1,
-              "Code": "not_equal 4"
+              "Code": "equal 4"
             },
             {
               "Name": "costume_loading",
@@ -575,23 +542,12 @@
               "Code": "assign 1"
             },
             {
-              "Name": "page_loop_costume",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_switching",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_003",
-          "Command": "stop_mtn 7"
+          "NextMtn": "carrier_switch_000"
         }
       ],
       "restore_costume": [
@@ -723,6 +679,41 @@
               "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "init 0"
+            },
+            {
+              "Name": "ws_next_voice",
+              "Type": 2,
+              "Code": "init 0"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_next_action_1",
+              "Type": 2,
+              "Code": "init 0"
+            },
+            {
+              "Name": "ws_next_action_2",
+              "Type": 2,
+              "Code": "init 0"
+            },
+            {
+              "Name": "ws_next_action_3",
+              "Type": 2,
+              "Code": "init 0"
+            },
+            {
+              "Name": "ws_next_action_4",
+              "Type": 2,
+              "Code": "init 0"
             }
           ],
           "NextMtn": "carrier_restore_safe",
@@ -1250,7 +1241,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_action_0#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_action_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1280,7 +1271,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_action_0#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_action_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1310,7 +1301,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_action_0#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_action_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1340,7 +1331,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_action_0#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_action_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         }
       ],
@@ -1372,7 +1363,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_action_1#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_action_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1402,7 +1393,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_action_1#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_action_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1432,7 +1423,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_action_1#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_action_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1462,7 +1453,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_action_1#9",
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_action_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         }
       ],
@@ -1656,7 +1647,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_voice_0#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_voice_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1686,7 +1677,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_voice_0#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_voice_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1716,7 +1707,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_voice_0#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_voice_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1746,7 +1737,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_voice_0#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_voice_0#9",
           "PostCommand": "start_mtn ws_tick#8"
         }
       ],
@@ -1778,7 +1769,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_voice_1#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_voice_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1808,7 +1799,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_voice_1#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_set_page_loop_voice_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1838,7 +1829,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_voice_1#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_voice_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         },
         {
@@ -1868,7 +1859,7 @@
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_voice_1#9",
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_set_page_loop_voice_1#9",
           "PostCommand": "start_mtn ws_tick#8"
         }
       ],
@@ -2055,6 +2046,11 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_costume_0#9; stop_mtn 7",
@@ -2078,6 +2074,11 @@
             },
             {
               "Name": "ws_costume_due",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
               "Type": 2,
               "Code": "assign 0"
             }
@@ -2105,6 +2106,11 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_costume_0#9; stop_mtn 7",
@@ -2128,6 +2134,11 @@
             },
             {
               "Name": "ws_costume_due",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
               "Type": 2,
               "Code": "assign 0"
             }
@@ -2157,6 +2168,11 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
@@ -2180,6 +2196,11 @@
             },
             {
               "Name": "ws_costume_due",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
               "Type": 2,
               "Code": "assign 0"
             }
@@ -2207,6 +2228,11 @@
               "Name": "ws_costume_due",
               "Type": 2,
               "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
@@ -2230,6 +2256,11 @@
             },
             {
               "Name": "ws_costume_due",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
               "Type": 2,
               "Code": "assign 0"
             }
@@ -2256,21 +2287,6 @@
               "Code": "assign 0"
             },
             {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            },
-            {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_switching",
               "Type": 2,
               "Code": "assign 0"
@@ -2291,6 +2307,21 @@
               "Name": "page_loop_costume",
               "Type": 1,
               "Code": "equal 1"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_costume_due",
+              "Type": 2,
+              "Code": "assign 0"
             }
           ],
           "Command": "start_mtn ws_costume_wait#7"
@@ -2589,14 +2620,6 @@
             }
           ],
           "NextMtn": "ws_action_gate#8"
-        },
-        {
-          "Name": "wardrobe_open",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_action_gate#8"
         }
       ],
       "ws_action_gate#8": [
@@ -2643,17 +2666,12 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run"
+          "Command": "start_mtn ws_pick_action_1#1"
         },
         {
           "Name": "start_2",
@@ -2698,17 +2716,12 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_action_run"
+          "Command": "start_mtn ws_pick_action_2#1"
         },
         {
           "Name": "start_3",
@@ -2753,17 +2766,12 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run"
+          "Command": "start_mtn ws_pick_action_3#1"
         },
         {
           "Name": "start_4",
@@ -2808,17 +2816,12 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run"
+          "Command": "start_mtn ws_pick_action_4#1"
         },
         {
           "Name": "skip_page_loop_action",
@@ -2905,51 +2908,6 @@
           ]
         }
       ],
-      "ws_action_finished_1#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_action_ready_1#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
       "ws_manual_action_started_1#9": [
         {
           "Name": "run",
@@ -2971,14 +2929,9 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_show_page_loop_action_0#9"
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_show_page_loop_action_0#9"
         }
       ],
       "ws_manual_action_finished_1#9": [
@@ -2997,51 +2950,6 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 0"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
-      "ws_action_finished_2#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 2"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_action_ready_2#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 2"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 1,
-              "Code": "equal 0"
             },
             {
               "Name": "ws_action_ready",
@@ -3072,14 +2980,9 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_show_page_loop_action_0#9"
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_show_page_loop_action_0#9"
         }
       ],
       "ws_manual_action_finished_2#9": [
@@ -3098,51 +3001,6 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 0"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
-      "ws_action_finished_3#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 3"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_action_ready_3#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 3"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 1,
-              "Code": "equal 0"
             },
             {
               "Name": "ws_action_ready",
@@ -3173,14 +3031,9 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_show_page_loop_action_0#9"
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_show_page_loop_action_0#9"
         }
       ],
       "ws_manual_action_finished_3#9": [
@@ -3199,51 +3052,6 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 0"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
-      "ws_action_finished_4#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 4"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_action_ready_4#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 4"
-            },
-            {
-              "Name": "ws_action_busy",
-              "Type": 1,
-              "Code": "equal 0"
             },
             {
               "Name": "ws_action_ready",
@@ -3274,14 +3082,9 @@
               "Name": "ws_action_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_action_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_show_page_loop_action_0#9"
+          "Command": "stop_mtn 1; start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_show_page_loop_action_0#9"
         }
       ],
       "ws_manual_action_finished_4#9": [
@@ -3353,11 +3156,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3368,7 +3166,7 @@
               "Code": "equal 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2"
+          "Command": "start_mtn ws_pick_silent_1#2"
         },
         {
           "Name": "start_1",
@@ -3413,11 +3211,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3428,7 +3221,7 @@
               "Code": "equal 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_run#6"
+          "Command": "start_mtn ws_pick_voice_1#2"
         },
         {
           "Name": "no_caption_start_2",
@@ -3473,11 +3266,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3488,7 +3276,7 @@
               "Code": "equal 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2"
+          "Command": "start_mtn ws_pick_silent_2#2"
         },
         {
           "Name": "start_2",
@@ -3533,11 +3321,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3548,7 +3331,7 @@
               "Code": "equal 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_run#6"
+          "Command": "start_mtn ws_pick_voice_2#2"
         },
         {
           "Name": "no_caption_start_3",
@@ -3593,11 +3376,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3608,7 +3386,7 @@
               "Code": "equal 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2"
+          "Command": "start_mtn ws_pick_silent_3#2"
         },
         {
           "Name": "start_3",
@@ -3653,11 +3431,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3668,7 +3441,7 @@
               "Code": "equal 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_run#6"
+          "Command": "start_mtn ws_pick_voice_3#2"
         },
         {
           "Name": "no_caption_start_4",
@@ -3713,11 +3486,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3728,7 +3496,7 @@
               "Code": "equal 1"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2"
+          "Command": "start_mtn ws_pick_silent_4#2"
         },
         {
           "Name": "start_4",
@@ -3773,11 +3541,6 @@
               "Code": "equal 0"
             },
             {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
@@ -3788,7 +3551,7 @@
               "Code": "equal 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_run#6"
+          "Command": "start_mtn ws_pick_voice_4#2"
         },
         {
           "Name": "skip_page_loop_voice",
@@ -3875,51 +3638,6 @@
           ]
         }
       ],
-      "ws_voice_finished_1#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_voice_ready_1#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 1"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 1,
-              "Code": "equal 0"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
       "ws_manual_voice_started_1#9": [
         {
           "Name": "run",
@@ -3941,14 +3659,9 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_show_page_loop_voice_0#9"
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_show_page_loop_voice_0#9"
         }
       ],
       "ws_manual_voice_finished_1#9": [
@@ -3967,51 +3680,6 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 0"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
-      "ws_voice_finished_2#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 2"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_voice_ready_2#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 2"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 1,
-              "Code": "equal 0"
             },
             {
               "Name": "ws_voice_ready",
@@ -4042,14 +3710,9 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_show_page_loop_voice_0#9"
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_show_page_loop_voice_0#9"
         }
       ],
       "ws_manual_voice_finished_2#9": [
@@ -4068,51 +3731,6 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 0"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
-      "ws_voice_finished_3#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 3"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_voice_ready_3#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 3"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 1,
-              "Code": "equal 0"
             },
             {
               "Name": "ws_voice_ready",
@@ -4143,14 +3761,9 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_show_page_loop_voice_0#9"
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_show_page_loop_voice_0#9"
         }
       ],
       "ws_manual_voice_finished_3#9": [
@@ -4169,51 +3782,6 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 0"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 1"
-            }
-          ]
-        }
-      ],
-      "ws_voice_finished_4#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 4"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 2,
-              "Code": "assign 0"
-            }
-          ]
-        }
-      ],
-      "ws_voice_ready_4#9": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [
-            {
-              "Name": "selected_costume",
-              "Type": 1,
-              "Code": "equal 4"
-            },
-            {
-              "Name": "ws_voice_busy",
-              "Type": 1,
-              "Code": "equal 0"
             },
             {
               "Name": "ws_voice_ready",
@@ -4244,14 +3812,9 @@
               "Name": "ws_voice_busy",
               "Type": 2,
               "Code": "assign 1"
-            },
-            {
-              "Name": "ws_voice_ready",
-              "Type": 2,
-              "Code": "assign 0"
             }
           ],
-          "Command": "start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_show_page_loop_voice_0#9"
+          "Command": "stop_mtn 2; start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_show_page_loop_voice_0#9"
         }
       ],
       "ws_manual_voice_finished_4#9": [
@@ -4284,7 +3847,7 @@
           "Name": "run",
           "Priority": 9,
           "Interruptable": true,
-          "MotionDuration": 15000,
+          "MotionDuration": 30000,
           "VarFloats": [
             {
               "Name": "page_loop_costume",
@@ -4317,11 +3880,94 @@
       ],
       "ws_auto_costume": [
         {
-          "Name": "random_001",
+          "Name": "first_1",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 3"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_001"
+        },
+        {
+          "Name": "skip_1",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 3"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_001"
+        },
+        {
+          "Name": "next_1",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
             {
               "Name": "selected_costume",
               "Type": 1,
@@ -4336,17 +3982,109 @@
               "Name": "quiet_costume_switch",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 2"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_000",
-          "Command": ""
+          "NextMtn": "carrier_switch_000"
         },
         {
-          "Name": "random_002",
+          "Name": "first_2",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 4"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_002"
+        },
+        {
+          "Name": "skip_2",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 4"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_002"
+        },
+        {
+          "Name": "next_2",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
             {
               "Name": "selected_costume",
               "Type": 1,
@@ -4361,17 +4099,109 @@
               "Name": "quiet_costume_switch",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 3"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_001",
-          "Command": ""
+          "NextMtn": "carrier_switch_001"
         },
         {
-          "Name": "random_003",
+          "Name": "first_3",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_003"
+        },
+        {
+          "Name": "skip_3",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_003"
+        },
+        {
+          "Name": "next_3",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
             {
               "Name": "selected_costume",
               "Type": 1,
@@ -4386,17 +4216,109 @@
               "Name": "quiet_costume_switch",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 4"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_002",
-          "Command": ""
+          "NextMtn": "carrier_switch_002"
         },
         {
-          "Name": "random_004",
+          "Name": "first_4",
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
           "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 2"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_000"
+        },
+        {
+          "Name": "skip_4",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "costume_loading",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "quiet_costume_switch",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 2"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ],
+          "NextMtn": "carrier_switch_000"
+        },
+        {
+          "Name": "next_4",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_next_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
             {
               "Name": "selected_costume",
               "Type": 1,
@@ -4411,10 +4333,19 @@
               "Name": "quiet_costume_switch",
               "Type": 2,
               "Code": "assign 1"
+            },
+            {
+              "Name": "ws_next_costume",
+              "Type": 2,
+              "Code": "assign 1"
+            },
+            {
+              "Name": "ws_auto_loading",
+              "Type": 2,
+              "Code": "assign 1"
             }
           ],
-          "NextMtn": "carrier_switch_003",
-          "Command": ""
+          "NextMtn": "carrier_switch_003"
         }
       ],
       "ws_reset#9": [
@@ -4423,7 +4354,7 @@
           "Priority": 9,
           "Interruptable": true,
           "MotionDuration": 1,
-          "Command": "stop_mtn 7; stop_mtn 8; hide_text",
+          "Command": "stop_mtn 1; stop_mtn 2; stop_mtn 7; stop_mtn 8; hide_text",
           "VarFloats": [
             {
               "Name": "page_loop_action",
@@ -4472,6 +4403,11 @@
             },
             {
               "Name": "ws_caption_hold",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_auto_loading",
               "Type": 2,
               "Code": "assign 0"
             }
@@ -4691,17 +4627,11 @@
               "Code": "equal 1"
             },
             {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
             }
-          ],
-          "NextMtn": "ws_start_costume_timer#9"
+          ]
         },
         {
           "Name": "switch",
@@ -4725,9 +4655,9 @@
               "Code": "assign 0"
             },
             {
-              "Name": "ws_costume_due",
+              "Name": "ws_switching",
               "Type": 2,
-              "Code": "assign 0"
+              "Code": "assign 1"
             },
             {
               "Name": "ws_caption_hold",
@@ -4756,17 +4686,11 @@
               "Code": "equal 2"
             },
             {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
             }
-          ],
-          "NextMtn": "ws_start_costume_timer#9"
+          ]
         },
         {
           "Name": "switch",
@@ -4790,9 +4714,9 @@
               "Code": "assign 0"
             },
             {
-              "Name": "ws_costume_due",
+              "Name": "ws_switching",
               "Type": 2,
-              "Code": "assign 0"
+              "Code": "assign 1"
             },
             {
               "Name": "ws_caption_hold",
@@ -4821,17 +4745,11 @@
               "Code": "equal 3"
             },
             {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
             }
-          ],
-          "NextMtn": "ws_start_costume_timer#9"
+          ]
         },
         {
           "Name": "switch",
@@ -4855,9 +4773,9 @@
               "Code": "assign 0"
             },
             {
-              "Name": "ws_costume_due",
+              "Name": "ws_switching",
               "Type": 2,
-              "Code": "assign 0"
+              "Code": "assign 1"
             },
             {
               "Name": "ws_caption_hold",
@@ -4886,17 +4804,11 @@
               "Code": "equal 4"
             },
             {
-              "Name": "ws_costume_due",
-              "Type": 2,
-              "Code": "assign 0"
-            },
-            {
               "Name": "ws_caption_hold",
               "Type": 2,
               "Code": "assign 0"
             }
-          ],
-          "NextMtn": "ws_start_costume_timer#9"
+          ]
         },
         {
           "Name": "switch",
@@ -4920,9 +4832,9 @@
               "Code": "assign 0"
             },
             {
-              "Name": "ws_costume_due",
+              "Name": "ws_switching",
               "Type": 2,
-              "Code": "assign 0"
+              "Code": "assign 1"
             },
             {
               "Name": "ws_caption_hold",
@@ -5364,6 +5276,713 @@
             }
           ]
         }
+      ],
+      "ws_action_finished_1#1": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_action_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_action_gap#1"
+        }
+      ],
+      "ws_action_finished_2#1": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_action_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_action_gap#1"
+        }
+      ],
+      "ws_action_finished_3#1": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_action_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_action_gap#1"
+        }
+      ],
+      "ws_action_finished_4#1": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_action_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_action_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_action_gap#1"
+        }
+      ],
+      "ws_action_gap#1": [
+        {
+          "Name": "wait",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 5000,
+          "VarFloats": [],
+          "NextMtn": "ws_action_ready#1"
+        }
+      ],
+      "ws_action_ready#1": [
+        {
+          "Name": "ready",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_action_ready",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ]
+        }
+      ],
+      "ws_voice_finished_1#2": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_voice_gap#2"
+        }
+      ],
+      "ws_voice_finished_2#2": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 2"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_voice_gap#2"
+        }
+      ],
+      "ws_voice_finished_3#2": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 3"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_voice_gap#2"
+        }
+      ],
+      "ws_voice_finished_4#2": [
+        {
+          "Name": "run",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "selected_costume",
+              "Type": 1,
+              "Code": "equal 4"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 2,
+              "Code": "assign 0"
+            },
+            {
+              "Name": "ws_voice_busy",
+              "Type": 1,
+              "Code": "equal 1"
+            },
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 0"
+            }
+          ],
+          "NextMtn": "ws_voice_gap#2"
+        }
+      ],
+      "ws_voice_gap#2": [
+        {
+          "Name": "wait",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 10000,
+          "VarFloats": [],
+          "NextMtn": "ws_voice_ready#2"
+        }
+      ],
+      "ws_voice_ready#2": [
+        {
+          "Name": "ready",
+          "Priority": 9,
+          "Interruptable": true,
+          "MotionDuration": 1,
+          "VarFloats": [
+            {
+              "Name": "ws_voice_ready",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ]
+        }
+      ],
+      "ws_pick_action_1#1": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 0"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 1"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 2"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 3"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 4"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 5"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 6"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 7"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 8"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 9"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 10"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 11"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 12"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 13"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 14"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 15"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 16"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 17"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 18"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 19"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 20"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 21"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 22"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 23"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 24"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 25"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 26"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 27"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 28"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 29"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 30"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_29"},
+        {"Name":"30","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 30"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 31"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_30"},
+        {"Name":"31","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 31"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 32"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_31"},
+        {"Name":"32","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 32"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 33"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_32"},
+        {"Name":"33","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 33"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 34"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_33"},
+        {"Name":"34","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 34"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 35"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_34"},
+        {"Name":"35","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 35"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 36"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_35"},
+        {"Name":"36","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 36"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 37"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_36"},
+        {"Name":"37","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 37"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 38"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_37"},
+        {"Name":"38","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 38"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 39"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_38"},
+        {"Name":"39","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 39"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 40"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_39"},
+        {"Name":"40","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 40"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 41"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_40"},
+        {"Name":"41","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 41"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 42"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_41"},
+        {"Name":"42","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 42"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 43"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_42"},
+        {"Name":"43","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 43"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 44"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_43"},
+        {"Name":"44","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 44"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 45"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_44"},
+        {"Name":"45","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 45"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 46"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_45"},
+        {"Name":"46","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 46"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 47"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_46"},
+        {"Name":"47","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 47"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 48"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_47"},
+        {"Name":"48","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 48"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 49"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_48"},
+        {"Name":"49","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 49"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 50"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_49"},
+        {"Name":"50","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 50"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 51"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_50"},
+        {"Name":"51","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 51"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 52"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_51"},
+        {"Name":"52","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 52"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 53"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_52"},
+        {"Name":"53","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 53"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 54"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_53"},
+        {"Name":"54","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 54"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 55"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_54"},
+        {"Name":"55","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 55"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 56"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_55"},
+        {"Name":"56","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 56"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 57"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_56"},
+        {"Name":"57","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 57"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 58"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_57"},
+        {"Name":"58","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 58"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 59"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_58"},
+        {"Name":"59","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 59"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 60"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_59"},
+        {"Name":"60","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 60"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 61"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_60"},
+        {"Name":"61","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 61"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 62"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_61"},
+        {"Name":"62","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 62"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 63"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_62"},
+        {"Name":"63","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 63"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 64"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_63"},
+        {"Name":"64","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 64"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 65"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_64"},
+        {"Name":"65","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"equal 65"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 66"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_65"},
+        {"Name":"66","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_1","Type":1,"Code":"greater_equal 66"},{"Name":"ws_next_action_1","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_action_run:action_source_66"}
+      ],
+      "ws_pick_voice_1#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_1_1#2:voice_29"}
+      ],
+      "ws_pick_silent_1#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_001 ws_voice_0_1#2:voice_29"}
+      ],
+      "ws_pick_action_2#1": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_2","Type":1,"Code":"equal 0"},{"Name":"ws_next_action_2","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_action_run:action_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_2","Type":1,"Code":"equal 1"},{"Name":"ws_next_action_2","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_action_run:action_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_2","Type":1,"Code":"greater_equal 2"},{"Name":"ws_next_action_2","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_action_run:action_2"}
+      ],
+      "ws_pick_voice_2#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_1_1#2:voice_29"}
+      ],
+      "ws_pick_silent_2#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_002 ws_voice_0_1#2:voice_29"}
+      ],
+      "ws_pick_action_3#1": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 0"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 1"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 2"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 3"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 4"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 5"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 6"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 7"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 8"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 9"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 10"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 11"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 12"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 13"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 14"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 15"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 16"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 17"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 18"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 19"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 20"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 21"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 22"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 23"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 24"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 25"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 26"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 27"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 28"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 29"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 30"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_29"},
+        {"Name":"30","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 30"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 31"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_30"},
+        {"Name":"31","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 31"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 32"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_31"},
+        {"Name":"32","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 32"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 33"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_32"},
+        {"Name":"33","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 33"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 34"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_33"},
+        {"Name":"34","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 34"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 35"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_34"},
+        {"Name":"35","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 35"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 36"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_35"},
+        {"Name":"36","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 36"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 37"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_36"},
+        {"Name":"37","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 37"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 38"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_37"},
+        {"Name":"38","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 38"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 39"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_38"},
+        {"Name":"39","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 39"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 40"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_39"},
+        {"Name":"40","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 40"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 41"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_40"},
+        {"Name":"41","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 41"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 42"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_41"},
+        {"Name":"42","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 42"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 43"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_42"},
+        {"Name":"43","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 43"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 44"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_43"},
+        {"Name":"44","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 44"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 45"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_44"},
+        {"Name":"45","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 45"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 46"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_45"},
+        {"Name":"46","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 46"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 47"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_46"},
+        {"Name":"47","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 47"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 48"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_47"},
+        {"Name":"48","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 48"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 49"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_48"},
+        {"Name":"49","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 49"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 50"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_49"},
+        {"Name":"50","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 50"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 51"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_50"},
+        {"Name":"51","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 51"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 52"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_51"},
+        {"Name":"52","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 52"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 53"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_52"},
+        {"Name":"53","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 53"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 54"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_53"},
+        {"Name":"54","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 54"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 55"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_54"},
+        {"Name":"55","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 55"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 56"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_55"},
+        {"Name":"56","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 56"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 57"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_56"},
+        {"Name":"57","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 57"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 58"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_57"},
+        {"Name":"58","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 58"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 59"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_58"},
+        {"Name":"59","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 59"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 60"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_59"},
+        {"Name":"60","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 60"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 61"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_60"},
+        {"Name":"61","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 61"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 62"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_61"},
+        {"Name":"62","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 62"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 63"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_62"},
+        {"Name":"63","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 63"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 64"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_63"},
+        {"Name":"64","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 64"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 65"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_64"},
+        {"Name":"65","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"equal 65"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 66"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_65"},
+        {"Name":"66","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_3","Type":1,"Code":"greater_equal 66"},{"Name":"ws_next_action_3","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_action_run:action_source_66"}
+      ],
+      "ws_pick_voice_3#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_1_1#2:voice_29"}
+      ],
+      "ws_pick_silent_3#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_003 ws_voice_0_1#2:voice_29"}
+      ],
+      "ws_pick_action_4#1": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 0"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 1"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 2"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 3"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 4"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 5"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"equal 6"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_18"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_action_4","Type":1,"Code":"greater_equal 7"},{"Name":"ws_next_action_4","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_action_run:action_19"}
+      ],
+      "ws_pick_voice_4#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_1_1#2:voice_29"}
+      ],
+      "ws_pick_silent_4#2": [
+        {"Name":"0","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 0"},{"Name":"ws_next_voice","Type":2,"Code":"assign 1"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_0"},
+        {"Name":"1","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 1"},{"Name":"ws_next_voice","Type":2,"Code":"assign 2"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_1"},
+        {"Name":"2","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 2"},{"Name":"ws_next_voice","Type":2,"Code":"assign 3"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_2"},
+        {"Name":"3","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 3"},{"Name":"ws_next_voice","Type":2,"Code":"assign 4"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_3"},
+        {"Name":"4","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 4"},{"Name":"ws_next_voice","Type":2,"Code":"assign 5"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_4"},
+        {"Name":"5","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 5"},{"Name":"ws_next_voice","Type":2,"Code":"assign 6"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_5"},
+        {"Name":"6","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 6"},{"Name":"ws_next_voice","Type":2,"Code":"assign 7"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_6"},
+        {"Name":"7","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 7"},{"Name":"ws_next_voice","Type":2,"Code":"assign 8"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_7"},
+        {"Name":"8","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 8"},{"Name":"ws_next_voice","Type":2,"Code":"assign 9"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_8"},
+        {"Name":"9","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 9"},{"Name":"ws_next_voice","Type":2,"Code":"assign 10"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_9"},
+        {"Name":"10","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 10"},{"Name":"ws_next_voice","Type":2,"Code":"assign 11"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_10"},
+        {"Name":"11","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 11"},{"Name":"ws_next_voice","Type":2,"Code":"assign 12"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_11"},
+        {"Name":"12","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 12"},{"Name":"ws_next_voice","Type":2,"Code":"assign 13"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_12"},
+        {"Name":"13","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 13"},{"Name":"ws_next_voice","Type":2,"Code":"assign 14"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_13"},
+        {"Name":"14","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 14"},{"Name":"ws_next_voice","Type":2,"Code":"assign 15"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_14"},
+        {"Name":"15","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 15"},{"Name":"ws_next_voice","Type":2,"Code":"assign 16"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_15"},
+        {"Name":"16","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 16"},{"Name":"ws_next_voice","Type":2,"Code":"assign 17"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_16"},
+        {"Name":"17","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 17"},{"Name":"ws_next_voice","Type":2,"Code":"assign 18"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_17"},
+        {"Name":"18","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 18"},{"Name":"ws_next_voice","Type":2,"Code":"assign 19"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_18"},
+        {"Name":"19","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 19"},{"Name":"ws_next_voice","Type":2,"Code":"assign 20"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_19"},
+        {"Name":"20","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 20"},{"Name":"ws_next_voice","Type":2,"Code":"assign 21"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_20"},
+        {"Name":"21","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 21"},{"Name":"ws_next_voice","Type":2,"Code":"assign 22"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_21"},
+        {"Name":"22","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 22"},{"Name":"ws_next_voice","Type":2,"Code":"assign 23"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_22"},
+        {"Name":"23","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 23"},{"Name":"ws_next_voice","Type":2,"Code":"assign 24"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_23"},
+        {"Name":"24","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 24"},{"Name":"ws_next_voice","Type":2,"Code":"assign 25"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_24"},
+        {"Name":"25","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 25"},{"Name":"ws_next_voice","Type":2,"Code":"assign 26"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_25"},
+        {"Name":"26","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 26"},{"Name":"ws_next_voice","Type":2,"Code":"assign 27"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_26"},
+        {"Name":"27","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 27"},{"Name":"ws_next_voice","Type":2,"Code":"assign 28"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_27"},
+        {"Name":"28","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"equal 28"},{"Name":"ws_next_voice","Type":2,"Code":"assign 29"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_28"},
+        {"Name":"29","Priority":9,"Interruptable":true,"MotionDuration":1,"VarFloats":[{"Name":"ws_next_voice","Type":1,"Code":"greater_equal 29"},{"Name":"ws_next_voice","Type":2,"Code":"assign 0"}],"Command":"start_mtn ournotes_l2d_carrier_hotaru_costume_004 ws_voice_0_1#2:voice_29"}
       ]
     }
   },

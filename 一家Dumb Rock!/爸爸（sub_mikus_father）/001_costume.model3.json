@@ -346,7 +346,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -358,7 +358,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -370,7 +370,7 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#1",
           "WrapMode": 0
         },
         {
@@ -382,17 +382,8 @@
           "FadeOut": 0,
           "FadeInLoop": 1000,
           "FileLoop": false,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#9; start_mtn ws_action_gap#8",
+          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_finished_1#1",
           "WrapMode": 0
-        }
-      ],
-      "ws_action_gap#8": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 12000,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_action_ready_1#9"
         }
       ],
       "ws_voice_1_0#2": [
@@ -438,7 +429,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_061.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -446,7 +437,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_135.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -454,7 +445,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_139.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         },
@@ -462,7 +453,7 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_137.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true
         }
@@ -472,7 +463,7 @@
           "Name": "voice_0",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_061.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "……对不起啊，心玖。\n爸爸的吉他，就留在这儿了"
@@ -481,7 +472,7 @@
           "Name": "voice_1",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_135.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "——那接下来，写首什么样的歌呢"
@@ -490,7 +481,7 @@
           "Name": "voice_2",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_139.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "唔……心玖，可真会戳爸爸痛处啊……！"
@@ -499,29 +490,10 @@
           "Name": "voice_3",
           "Sound": "assets/voices/curated_adv_voice_kadan_005_1_05_137.wav",
           "Command": "lip_sync enforce",
-          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#9; start_mtn ws_voice_gap#7",
+          "PostCommand": "lip_sync enable; start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_finished_1#2",
           "Priority": 9,
           "Interruptable": true,
           "Text": "好！来咯～"
-        }
-      ],
-      "ws_voice_run#6": [
-        {
-          "Name": "menu_0",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 1,
-          "VarFloats": [],
-          "NextMtn": "ws_voice_1_1#2"
-        }
-      ],
-      "ws_voice_gap#7": [
-        {
-          "Name": "run",
-          "Priority": 9,
-          "Interruptable": true,
-          "MotionDuration": 2500,
-          "PostCommand": "start_mtn ournotes_l2d_carrier_sub_mikus_father ws_voice_ready_1#9"
         }
       ]
     }

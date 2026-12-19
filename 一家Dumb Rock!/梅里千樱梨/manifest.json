@@ -14,13 +14,13 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model3.json": "deeb7e090d442950f8d4eaec4523e8892f279447c918b6e1503887c1164bf948",
-    "002_costume.model3.json": "a68615791c3fd44f6f1b441213a270a9233ab3b4222ceb167f123b0a333e89c4",
-    "003_costume.model3.json": "234dc9007fcc5e8076c293fc7c1dda67f54b9d1c0f068ea245d82a1273cf943f",
-    "004_costume.model3.json": "8dc515a205f848671a6b26ea262b8d4a8de49e261a1c46cc4e9e5dd6f624e334",
-    "005_costume.model3.json": "d2873878b5e4cd4707509f0c2f8b95b38a7b1893e192f3fc0cc272c0e27126d1",
-    "006_costume.model3.json": "65c67f875b71265039bb271f89e56c67bb9c94de888715e97d5c02d7d826d1cc",
-    "00_integrated.model3.json": "423eec85801ec92f6874f79f92a83206095708b04d616b786bb0fd02a891ee9a",
+    "001_costume.model3.json": "9adacc89428835f9afa6ffb4e766da4b57db49c94d45853e0d07238ba7c8c8d4",
+    "002_costume.model3.json": "3bd75560ad9913cc6e103a92f0f5c0d89f57c3c6669696a3633cdb3f5299bfb3",
+    "003_costume.model3.json": "e8f8bcfcb88b522b4fa2ffe0c06c15981fe0bc5c0a96f00612f9ffb14a549a97",
+    "004_costume.model3.json": "2b7679b27feea2741f21214e652a77e08804593444effe6f2238b3c3ece994e5",
+    "005_costume.model3.json": "0530d93ff7b0dfa92c2ae7fe9744ca4f4007b69949952c8269b0347ca23f5613",
+    "006_costume.model3.json": "4e7ed4ed580056d119dc05f98643c8456ab5c1ef477443a20a4bb46594c7e4a4",
+    "00_integrated.model3.json": "ae6b1a0eddd141eec1f485743e9d11e4ac0ed519248ff7bf46a06ee83edc1d16",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/005d3e5318b63a06e532b8394d40992e.exp3.json": "8b959b5033764ddc1cef9e91c55f85181bbe0f61777fbf714481eca6bbd244cd",
     "assets/expressions/03abfe15093cc6b14145db50da3f7b97.exp3.json": "a1a51c0cd4b0a1d9f4e58f5d29303eb2489fb0125e39e12c87ed5aada0c51f41",
@@ -32672,5 +32672,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }
